@@ -1,0 +1,136 @@
+{
+  "release": "Transformer-in-Paper | v2.0.0",
+  "date": "19 November 2026",
+  "source_hashes": {
+    "content/source-card-answers.json": "2468ecdd2f8732a99a455b7fb9b0e9eb40e65eefb4976fed718bc27ed798d38e",
+    "content/source-second-example-answers.json": "6b4f6549e5942faba7ea775325497460c096cef7b56c4dde7558ec6e7e4f9c76",
+    "content/source-story.txt": "bafd57257510aad74003e95b61289c7b4e1442abb059f4ff06c5ebb377277992"
+  },
+  "first_example": {
+    "input": [
+      "Once",
+      "upon",
+      "a"
+    ],
+    "known_next": "time",
+    "token_numbers": [
+      1,
+      2,
+      3
+    ],
+    "saved_query_weight_wQ": 1,
+    "saved_key_weight_wK": 0.5,
+    "calculated_query_Q": 3,
+    "calculated_keys_K": [
+      0.5,
+      1,
+      1.5
+    ],
+    "matching_scores": [
+      1.5,
+      3,
+      4.5
+    ],
+    "attention_exact": [
+      0.039112573270687456,
+      0.1752903921400367,
+      0.7855970345892759
+    ],
+    "attention_worksheet_fractions": [
+      0.04,
+      0.18,
+      0.78
+    ],
+    "summary": 2.74,
+    "output_candidates": [
+      "time",
+      "little",
+      "store"
+    ],
+    "initial_output_weights": [
+      0.2,
+      0.5,
+      -0.1
+    ],
+    "candidate_logits": [
+      0.548,
+      1.37,
+      -0.274
+    ],
+    "output_probabilities_exact": [
+      0.26920820369214027,
+      0.6124608804006422,
+      0.11833091590721766
+    ],
+    "output_worksheet_fractions": [
+      0.27,
+      0.61,
+      0.12
+    ],
+    "learning_rate": 0.1,
+    "new_output_weights": [
+      0.40002,
+      0.33286,
+      -0.13288
+    ]
+  },
+  "second_example": {
+    "input": [
+      "there",
+      "was",
+      "a"
+    ],
+    "known_next": "little",
+    "token_numbers": [
+      1,
+      2,
+      3
+    ],
+    "summary": 2.74,
+    "probabilities_full_precision": [
+      0.48446728436548314,
+      0.40303826367404466,
+      0.11249445196047207
+    ],
+    "new_output_weights": [
+      0.26727596408385756,
+      0.4964275157533118,
+      -0.16370347983716935
+    ],
+    "rounding": "Rounded attention only; full precision output softmax."
+  },
+  "answer_fields": {
+    "q": 3,
+    "k0": 0.5,
+    "k1": 1,
+    "k2": 1.5,
+    "match0": 1.5,
+    "match1": 3,
+    "match2": 4.5,
+    "share0": 0.04,
+    "share1": 0.18,
+    "share2": 0.78,
+    "mix0": 0.04,
+    "mix1": 0.36,
+    "mix2": 2.34,
+    "h": 2.74,
+    "score0": 0.548,
+    "score1": 1.37,
+    "score2": -0.274,
+    "p0": 0.27,
+    "p1": 0.61,
+    "p2": 0.12,
+    "percent0": "27%",
+    "percent1": "61%",
+    "percent2": "12%",
+    "best": "little",
+    "sourcefavored": "No; little has the largest probability.",
+    "delta0": 0.20002,
+    "delta1": -0.16714,
+    "delta2": -0.03288,
+    "new0": 0.40002,
+    "new1": 0.33286,
+    "new2": -0.13288
+  },
+  "teaching_boundary": "Cards 1-4 calculate with current saved weights. Card 5 alone adjusts three output weights; token numbers and query/key weights are held fixed in this restricted example. No per-stretch model rows are stored."
+}

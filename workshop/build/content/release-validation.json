@@ -1,0 +1,117 @@
+{
+  "status": "PASS",
+  "scope": "Static release/numerical validation; PDF visual review remains separate; public portability verification records describe the rendered comparison.",
+  "pdfs": [
+    {
+      "path": "handouts/generation-and-seeds.pdf",
+      "pages": 1
+    },
+    {
+      "path": "handouts/glossary.pdf",
+      "pages": 2
+    },
+    {
+      "path": "handouts/numbers-and-bridge.pdf",
+      "pages": 2
+    },
+    {
+      "path": "handouts/scientific-checks.pdf",
+      "pages": 2
+    },
+    {
+      "path": "handouts/take-home.pdf",
+      "pages": 1
+    },
+    {
+      "path": "instructor-guide.pdf",
+      "pages": 15
+    },
+    {
+      "path": "instructor-keys/completed-cards.pdf",
+      "pages": 5
+    },
+    {
+      "path": "instructor-keys/second-example.pdf",
+      "pages": 1
+    },
+    {
+      "path": "participant/card-1.pdf",
+      "pages": 1
+    },
+    {
+      "path": "participant/card-2.pdf",
+      "pages": 1
+    },
+    {
+      "path": "participant/card-3.pdf",
+      "pages": 1
+    },
+    {
+      "path": "participant/card-4.pdf",
+      "pages": 1
+    },
+    {
+      "path": "participant/card-5.pdf",
+      "pages": 1
+    },
+    {
+      "path": "participant/cards-1-to-5.pdf",
+      "pages": 5
+    },
+    {
+      "path": "participant/participant-pack.pdf",
+      "pages": 13
+    },
+    {
+      "path": "participant/starting-story.pdf",
+      "pages": 2
+    },
+    {
+      "path": "planning/90-minute-agenda.pdf",
+      "pages": 1
+    },
+    {
+      "path": "planning/preparation-checklist.pdf",
+      "pages": 2
+    },
+    {
+      "path": "planning/printing-and-packing.pdf",
+      "pages": 1
+    },
+    {
+      "path": "planning/troubleshooting.pdf",
+      "pages": 2
+    }
+  ],
+  "pdf_files": 20,
+  "pdf_pages_including_packets": 60,
+  "html_files": 21,
+  "local_links_checked": 85,
+  "javascript_scripts_syntax_checked": 15,
+  "node_available": true,
+  "interaction_tests": [
+    {
+      "test": "scripts/tests/test_companions.cjs",
+      "status": "PASS",
+      "output": "PASS: 96 companion interaction/numerical checks"
+    },
+    {
+      "test": "scripts/tests/test_manual.cjs",
+      "status": "PASS",
+      "output": "PASS: offline file:// print totals, 15 guide sections, navigation, keyboard, show-all, answer reveal, timer, catalogue print totals, paired quantities and local checklist state."
+    },
+    {
+      "test": "scripts/tests/test_portal.cjs",
+      "status": "PASS",
+      "output": "{\n  \"status\": \"PASS\",\n  \"date\": \"2026-11-19\",\n  \"test_count\": 39,\n  \"catalogue_files\": 46,\n  \"network_calls\": 0,\n  \"coverage\": [\n    \"initial catalogue rendering\",\n    \"search and combined filters\",\n    \"filter reset and empty result\",\n    \"expand/collapse\",\n    \"file-link event isolation\",\n    \"22 packs x13=286 and22 staged second-example copies\",\n    \"instructor keys separate from blank participant pack\",\n    \"invalid print quantities\",\n    \"browser-local checklist save/restore/clear\",\n    \"storage-blocked resilience\"\n  ],\n  \"limitation\": \"Minimal-DOM/offline logic tests. No browser rendering test was performed; file:// browser navigation was disallowed by the browser security policy.\"\n}"
+    }
+  ],
+  "story_bytes_identical": true,
+  "first_and_second_weight_updates_checked": true,
+  "python": "3.12.16",
+  "limitations": [
+    "No participant outcome evaluation of this revision.",
+    "No target deployment capacity test.",
+    "No claim of visual browser testing from static/DOM tests."
+  ]
+}

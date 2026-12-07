@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+type: software
+title: "Transformer-in-Paper and The Next Word Lab"
+message: "Please cite Transformer-in-Paper and The Next Word Lab and the accompanying manuscript."
+authors:
+  - family-names: Nagarajan
+    given-names: Vijayaraj
+    affiliation: "Laboratory of Immunology, National Eye Institute, National Institutes of Health, Bethesda, MD, United States"
+  - family-names: Jittayasothorn
+    given-names: Yingyos
+    affiliation: "Laboratory of Immunology, National Eye Institute, National Institutes of Health, Bethesda, MD, United States"
+  - family-names: Caspi
+    given-names: Rachel R.
+    affiliation: "Laboratory of Immunology, National Eye Institute, National Institutes of Health, Bethesda, MD, United States"
+repository-code: "https://github.com/graphanalytics/next-word-lab"
+url: "https://github.com/graphanalytics/next-word-lab"
+license: CC0-1.0
+abstract: "An educational resource connecting manual paper calculations to a 1.1-million-parameter transformer, model training and uveitis adaptation of SmolLM2-360M. Includes printable worksheets, calculators, a visual bridge, a Docker application and an instructor's guide for users without programming or advanced mathematics."
+keywords:
+  - language models
+  - scientific literacy
+  - hands-on education
+  - transformers
+  - fine-tuning

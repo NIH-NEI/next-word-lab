@@ -1,0 +1,18 @@
+{
+  "pass": 6,
+  "updates": 444,
+  "practice_error_nats": 2.1428137417302393,
+  "target_tokens": 75586,
+  "validation": {
+    "sum_nll_nats": 22397.26708984375,
+    "tokens": 9477,
+    "utf8_bytes": 38591,
+    "cross_entropy_nats": 2.3633288055126886,
+    "bits_per_byte": 0.8373047124972963,
+    "top1_accuracy": 0.5026907249129471,
+    "records": 58,
+    "execution_batch_size": 8
+  },
+  "adapter_sha256": "f705f980857070b21c758d4d1fc9130425bfadd442efd582a9059d815c0f003a",
+  "elapsed_seconds": 392.6182285419927
+}

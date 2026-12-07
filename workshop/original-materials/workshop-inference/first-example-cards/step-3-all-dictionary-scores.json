@@ -1,0 +1,566 @@
+{
+  "summary": 2.74,
+  "source_model": "step-3-starting-weights.json",
+  "phase": "initial weights; pre-training",
+  "rows": [
+    {
+      "token": "little",
+      "initial_weight": 0.5,
+      "score": 1.37,
+      "rank": 1
+    },
+    {
+      "token": "time",
+      "initial_weight": 0.2,
+      "score": 0.548,
+      "rank": 2
+    },
+    {
+      "token": "to",
+      "initial_weight": 0.0994651555978322,
+      "score": 0.27253452633806025,
+      "rank": 3
+    },
+    {
+      "token": "buy",
+      "initial_weight": 0.09706427578876245,
+      "score": 0.26595611566120914,
+      "rank": 4
+    },
+    {
+      "token": "course",
+      "initial_weight": 0.09559689873546684,
+      "score": 0.26193550253517917,
+      "rank": 5
+    },
+    {
+      "token": "he",
+      "initial_weight": 0.09437761977402287,
+      "score": 0.25859467818082266,
+      "rank": 6
+    },
+    {
+      "token": "your",
+      "initial_weight": 0.09287258120149106,
+      "score": 0.2544708724920855,
+      "rank": 7
+    },
+    {
+      "token": "said",
+      "initial_weight": 0.09069994953070057,
+      "score": 0.24851786171411958,
+      "rank": 8
+    },
+    {
+      "token": "take",
+      "initial_weight": 0.08936973594099817,
+      "score": 0.244873076478335,
+      "rank": 9
+    },
+    {
+      "token": "vases",
+      "initial_weight": 0.08848617227596198,
+      "score": 0.24245211203613584,
+      "rank": 10
+    },
+    {
+      "token": "friends",
+      "initial_weight": 0.08578269860043539,
+      "score": 0.23504459416519297,
+      "rank": 11
+    },
+    {
+      "token": "\u201c",
+      "initial_weight": 0.08448681612365494,
+      "score": 0.23149387617881456,
+      "rank": 12
+    },
+    {
+      "token": "Wow",
+      "initial_weight": 0.08369869887914047,
+      "score": 0.22933443492884492,
+      "rank": 13
+    },
+    {
+      "token": "called",
+      "initial_weight": 0.0799228169285891,
+      "score": 0.21898851838433417,
+      "rank": 14
+    },
+    {
+      "token": "on",
+      "initial_weight": 0.07695769002582181,
+      "score": 0.21086407067075177,
+      "rank": 15
+    },
+    {
+      "token": "a",
+      "initial_weight": 0.0769366307773405,
+      "score": 0.210806368329913,
+      "rank": 16
+    },
+    {
+      "token": "around",
+      "initial_weight": 0.07222058193333317,
+      "score": 0.1978843944973329,
+      "rank": 17
+    },
+    {
+      "token": "vase",
+      "initial_weight": 0.06833386963449342,
+      "score": 0.18723480279851198,
+      "rank": 18
+    },
+    {
+      "token": "Of",
+      "initial_weight": 0.0632046506840177,
+      "score": 0.17318074287420854,
+      "rank": 19
+    },
+    {
+      "token": "?",
+      "initial_weight": 0.06135496095942575,
+      "score": 0.16811259302882656,
+      "rank": 20
+    },
+    {
+      "token": "in",
+      "initial_weight": 0.0537197465314892,
+      "score": 0.14719210549628042,
+      "rank": 21
+    },
+    {
+      "token": "came",
+      "initial_weight": 0.052392439810412944,
+      "score": 0.14355528508053148,
+      "rank": 22
+    },
+    {
+      "token": "world",
+      "initial_weight": 0.05115643150674756,
+      "score": 0.14016862232848834,
+      "rank": 23
+    },
+    {
+      "token": "how",
+      "initial_weight": 0.0510530393271611,
+      "score": 0.13988532775642143,
+      "rank": 24
+    },
+    {
+      "token": "display",
+      "initial_weight": 0.050175559918321955,
+      "score": 0.13748103417620217,
+      "rank": 25
+    },
+    {
+      "token": "named",
+      "initial_weight": 0.04940276233045157,
+      "score": 0.13536356878543732,
+      "rank": 26
+    },
+    {
+      "token": "and",
+      "initial_weight": 0.04638151896892556,
+      "score": 0.12708536197485604,
+      "rank": 27
+    },
+    {
+      "token": "through",
+      "initial_weight": 0.04441841226198215,
+      "score": 0.1217064495978311,
+      "rank": 28
+    },
+    {
+      "token": "when",
+      "initial_weight": 0.04393613377718483,
+      "score": 0.12038500654948645,
+      "rank": 29
+    },
+    {
+      "token": "took",
+      "initial_weight": 0.04258979456382436,
+      "score": 0.11669603710487876,
+      "rank": 30
+    },
+    {
+      "token": "believe",
+      "initial_weight": 0.041568189309690806,
+      "score": 0.11389683870855281,
+      "rank": 31
+    },
+    {
+      "token": "So",
+      "initial_weight": 0.0379735264199243,
+      "score": 0.10404746239059258,
+      "rank": 32
+    },
+    {
+      "token": "saw",
+      "initial_weight": 0.036096242699265424,
+      "score": 0.09890370499598727,
+      "rank": 33
+    },
+    {
+      "token": "that",
+      "initial_weight": 0.03605668205130369,
+      "score": 0.09879530882057212,
+      "rank": 34
+    },
+    {
+      "token": "proud",
+      "initial_weight": 0.03433739192765661,
+      "score": 0.09408445388177912,
+      "rank": 35
+    },
+    {
+      "token": "You",
+      "initial_weight": 0.03195016454947347,
+      "score": 0.08754345086555732,
+      "rank": 36
+    },
+    {
+      "token": "special",
+      "initial_weight": 0.025060038713283495,
+      "score": 0.06866450607439678,
+      "rank": 37
+    },
+    {
+      "token": "all",
+      "initial_weight": 0.021318783496525787,
+      "score": 0.058413466780480656,
+      "rank": 38
+    },
+    {
+      "token": "is",
+      "initial_weight": 0.019788916892045802,
+      "score": 0.0542216322842055,
+      "rank": 39
+    },
+    {
+      "token": "many",
+      "initial_weight": 0.01928180614639477,
+      "score": 0.052832148841121675,
+      "rank": 40
+    },
+    {
+      "token": "things",
+      "initial_weight": 0.019177685672225622,
+      "score": 0.05254685874189821,
+      "rank": 41
+    },
+    {
+      "token": "thought",
+      "initial_weight": 0.017688022882070206,
+      "score": 0.04846518269687237,
+      "rank": 42
+    },
+    {
+      "token": ".",
+      "initial_weight": 0.016706584989131246,
+      "score": 0.045776042870219615,
+      "rank": 43
+    },
+    {
+      "token": "shopkeeper",
+      "initial_weight": 0.013471388737782003,
+      "score": 0.03691160514152269,
+      "rank": 44
+    },
+    {
+      "token": "All",
+      "initial_weight": 0.010784304484895951,
+      "score": 0.02954899428861491,
+      "rank": 45
+    },
+    {
+      "token": "beautiful",
+      "initial_weight": 0.010645179243057495,
+      "score": 0.02916779112597754,
+      "rank": 46
+    },
+    {
+      "token": "boy",
+      "initial_weight": 0.00779545793345808,
+      "score": 0.021359554737675143,
+      "rank": 47
+    },
+    {
+      "token": "you",
+      "initial_weight": 0.006541233905903138,
+      "score": 0.017922980902174597,
+      "rank": 48
+    },
+    {
+      "token": "show",
+      "initial_weight": 0.005534757483650801,
+      "score": 0.015165235505203196,
+      "rank": 49
+    },
+    {
+      "token": "an",
+      "initial_weight": 0.002831223961717824,
+      "score": 0.007757553655106839,
+      "rank": 50
+    },
+    {
+      "token": "across",
+      "initial_weight": 0.0015363349208650512,
+      "score": 0.004209557683170241,
+      "rank": 51
+    },
+    {
+      "token": "When",
+      "initial_weight": 0.0015325763955268412,
+      "score": 0.004199259323743545,
+      "rank": 52
+    },
+    {
+      "token": "upon",
+      "initial_weight": -0.0001537481015445319,
+      "score": -0.0004212697982320174,
+      "rank": 53
+    },
+    {
+      "token": "the",
+      "initial_weight": -0.0012968330220737984,
+      "score": -0.0035533224804822077,
+      "rank": 54
+    },
+    {
+      "token": "really",
+      "initial_weight": -0.002278858394210423,
+      "score": -0.006244072000136559,
+      "rank": 55
+    },
+    {
+      "token": ",",
+      "initial_weight": -0.0063900224430645525,
+      "score": -0.017508661493996876,
+      "rank": 56
+    },
+    {
+      "token": "his",
+      "initial_weight": -0.009702771721774056,
+      "score": -0.026585594517660915,
+      "rank": 57
+    },
+    {
+      "token": "Ben",
+      "initial_weight": -0.01431323454108406,
+      "score": -0.03921826264257033,
+      "rank": 58
+    },
+    {
+      "token": "so",
+      "initial_weight": -0.020201540000514176,
+      "score": -0.05535221960140885,
+      "rank": 59
+    },
+    {
+      "token": "amazing",
+      "initial_weight": -0.02304653766509998,
+      "score": -0.06314751320237395,
+      "rank": 60
+    },
+    {
+      "token": "amazed",
+      "initial_weight": -0.02521722948177041,
+      "score": -0.06909520878005093,
+      "rank": 61
+    },
+    {
+      "token": "of",
+      "initial_weight": -0.025315899494141245,
+      "score": -0.06936556461394701,
+      "rank": 62
+    },
+    {
+      "token": "I",
+      "initial_weight": -0.027403846563813297,
+      "score": -0.07508653958484844,
+      "rank": 63
+    },
+    {
+      "token": "loved",
+      "initial_weight": -0.02760071125727781,
+      "score": -0.07562594884494121,
+      "rank": 64
+    },
+    {
+      "token": "found",
+      "initial_weight": -0.03391430218390026,
+      "score": -0.09292518798388673,
+      "rank": 65
+    },
+    {
+      "token": "One",
+      "initial_weight": -0.041299974270514773,
+      "score": -0.11316192950121048,
+      "rank": 66
+    },
+    {
+      "token": "like",
+      "initial_weight": -0.04971717600363737,
+      "score": -0.13622506224996642,
+      "rank": 67
+    },
+    {
+      "token": "over",
+      "initial_weight": -0.05041887726679842,
+      "score": -0.13814772371102768,
+      "rank": 68
+    },
+    {
+      "token": "The",
+      "initial_weight": -0.05182568151055338,
+      "score": -0.14200236733891627,
+      "rank": 69
+    },
+    {
+      "token": "\u201d",
+      "initial_weight": -0.05210953793238824,
+      "score": -0.14278013393474379,
+      "rank": 70
+    },
+    {
+      "token": "Once",
+      "initial_weight": -0.05747469118917188,
+      "score": -0.15748065385833096,
+      "rank": 71
+    },
+    {
+      "token": "it",
+      "initial_weight": -0.060217779647053396,
+      "score": -0.1649967162329263,
+      "rank": 72
+    },
+    {
+      "token": "home",
+      "initial_weight": -0.06697460820517448,
+      "score": -0.18351042648217808,
+      "rank": 73
+    },
+    {
+      "token": "!",
+      "initial_weight": -0.06769019284936934,
+      "score": -0.18547112840727198,
+      "rank": 74
+    },
+    {
+      "token": "He",
+      "initial_weight": -0.06800359965550995,
+      "score": -0.18632986305609728,
+      "rank": 75
+    },
+    {
+      "token": "day",
+      "initial_weight": -0.06836844913106606,
+      "score": -0.18732955061912102,
+      "rank": 76
+    },
+    {
+      "token": "him",
+      "initial_weight": -0.0694317361303478,
+      "score": -0.19024295699715296,
+      "rank": 77
+    },
+    {
+      "token": "there",
+      "initial_weight": -0.07142568191158748,
+      "score": -0.1957063684377497,
+      "rank": 78
+    },
+    {
+      "token": "was",
+      "initial_weight": -0.07207393609489875,
+      "score": -0.19748258490002257,
+      "rank": 79
+    },
+    {
+      "token": "explore",
+      "initial_weight": -0.07233365102182883,
+      "score": -0.198194203799811,
+      "rank": 80
+    },
+    {
+      "token": "can",
+      "initial_weight": -0.07484789769591174,
+      "score": -0.20508323968679817,
+      "rank": 81
+    },
+    {
+      "token": "were",
+      "initial_weight": -0.07708965140326268,
+      "score": -0.21122564484493977,
+      "rank": 82
+    },
+    {
+      "token": "Can",
+      "initial_weight": -0.07762645493582099,
+      "score": -0.21269648652414952,
+      "rank": 83
+    },
+    {
+      "token": "very",
+      "initial_weight": -0.07871783544045902,
+      "score": -0.21568686910685772,
+      "rank": 84
+    },
+    {
+      "token": "smiled",
+      "initial_weight": -0.08424859034172678,
+      "score": -0.2308411375363314,
+      "rank": 85
+    },
+    {
+      "token": "And",
+      "initial_weight": -0.0865199343779385,
+      "score": -0.23706462019555152,
+      "rank": 86
+    },
+    {
+      "token": "showed",
+      "initial_weight": -0.08719482073473102,
+      "score": -0.23891380881316301,
+      "rank": 87
+    },
+    {
+      "token": "lucky",
+      "initial_weight": -0.08822524662473533,
+      "score": -0.2417371757517748,
+      "rank": 88
+    },
+    {
+      "token": "that's",
+      "initial_weight": -0.09371740838939638,
+      "score": -0.2567856989869461,
+      "rank": 89
+    },
+    {
+      "token": "them",
+      "initial_weight": -0.09579314799858824,
+      "score": -0.2624732255161318,
+      "rank": 90
+    },
+    {
+      "token": "couldn't",
+      "initial_weight": -0.0985618322029813,
+      "score": -0.2700594202361688,
+      "rank": 91
+    },
+    {
+      "token": "walking",
+      "initial_weight": -0.09935093677965415,
+      "score": -0.27222156677625237,
+      "rank": 92
+    },
+    {
+      "token": "store",
+      "initial_weight": -0.1,
+      "score": -0.274,
+      "rank": 93
+    }
+  ],
+  "probabilities_not_included": true
+}

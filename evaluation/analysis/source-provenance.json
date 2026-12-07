@@ -1,0 +1,7 @@
+{
+  "source": "manuscript-analysis/analyze_workshop_data.R",
+  "sha256": "01d32634ceb4b209d57baca50da237851215dbe0f4f9b434589e3c6540f52edb",
+  "adaptation": "Portable input/output arguments, explicit dependencies, dynamic cohort denominators, neutral display labels and synthetic-data checks; historical scoring keys retained. Historical participant data excluded.",
+  "portable_sha256": "9b0b3a246c74de52f501435f2452b6a55a456baf811b804260f9e3a3a65c8f29",
+  "historical_participant_analysis_rerun": false
+}

@@ -1,0 +1,192 @@
+[
+  {
+    "path": "participant/card-1.pdf",
+    "title": "Card 1: Start with saved model numbers",
+    "audience": "participants",
+    "generated_by": "scripts/02_build_cards.py",
+    "source": [
+      "workshop-inference/first-example-cards/build_cards.py",
+      "workshop-inference/first-example-cards/answers.json"
+    ],
+    "how_used": "Use in sequence with the first-example calculator and the instructor walkthrough.",
+    "pages": 1
+  },
+  {
+    "path": "participant/card-2.pdf",
+    "title": "Card 2: Calculate attention and mix",
+    "audience": "participants",
+    "generated_by": "scripts/02_build_cards.py",
+    "source": [
+      "workshop-inference/first-example-cards/build_cards.py",
+      "workshop-inference/first-example-cards/answers.json"
+    ],
+    "how_used": "Use in sequence with the first-example calculator and the instructor walkthrough.",
+    "pages": 1
+  },
+  {
+    "path": "participant/card-3.pdf",
+    "title": "Card 3: Score possible next tokens",
+    "audience": "participants",
+    "generated_by": "scripts/02_build_cards.py",
+    "source": [
+      "workshop-inference/first-example-cards/build_cards.py",
+      "workshop-inference/first-example-cards/answers.json"
+    ],
+    "how_used": "Use in sequence with the first-example calculator and the instructor walkthrough.",
+    "pages": 1
+  },
+  {
+    "path": "participant/card-4.pdf",
+    "title": "Card 4: Calculate probabilities; then check",
+    "audience": "participants",
+    "generated_by": "scripts/02_build_cards.py",
+    "source": [
+      "workshop-inference/first-example-cards/build_cards.py",
+      "workshop-inference/first-example-cards/answers.json"
+    ],
+    "how_used": "Use in sequence with the first-example calculator and the instructor walkthrough.",
+    "pages": 1
+  },
+  {
+    "path": "participant/card-5.pdf",
+    "title": "Card 5: Adjust and save output weights",
+    "audience": "participants",
+    "generated_by": "scripts/02_build_cards.py",
+    "source": [
+      "workshop-inference/first-example-cards/build_cards.py",
+      "workshop-inference/first-example-cards/answers.json"
+    ],
+    "how_used": "Use in sequence with the first-example calculator and the instructor walkthrough.",
+    "pages": 1
+  },
+  {
+    "path": "participant/cards-1-to-5.pdf",
+    "title": "Five blank model-building cards",
+    "audience": "participants",
+    "generated_by": "scripts/02_build_cards.py",
+    "source": [
+      "workshop-inference/first-example-cards/build_cards.py",
+      "workshop-inference/first-example-cards/answers.json"
+    ],
+    "how_used": "Use in sequence with the first-example calculator and the instructor walkthrough.",
+    "pages": 5
+  },
+  {
+    "path": "participant/cards.html",
+    "title": "Interactive blank model-building cards",
+    "audience": "participants",
+    "generated_by": "scripts/02_build_cards.py",
+    "source": [
+      "workshop-inference/first-example-cards/build_cards.py",
+      "workshop-inference/first-example-cards/answers.json"
+    ],
+    "how_used": "Step through with Previous/Next or keyboard arrows, enter your calculations, and print all five. Browser entries are stored locally; clear them before sharing a device. Correct results remain in the separate instructor key."
+  },
+  {
+    "path": "instructor-keys/completed-cards.pdf",
+    "title": "Completed first-example answer key",
+    "audience": "instructors",
+    "generated_by": "scripts/02_build_cards.py",
+    "source": [
+      "workshop-inference/first-example-cards/build_cards.py",
+      "workshop-inference/first-example-cards/answers.json"
+    ],
+    "how_used": "Keep apart from participant cards; refer to each matching numbered page after participants calculate.",
+    "pages": 5
+  },
+  {
+    "path": "instructor-keys/completed-cards.html",
+    "title": "Interactive completed first-example key",
+    "audience": "instructors",
+    "generated_by": "scripts/02_build_cards.py",
+    "source": [
+      "workshop-inference/first-example-cards/build_cards.py",
+      "workshop-inference/first-example-cards/answers.json"
+    ],
+    "how_used": "Reveal completed cards for debriefing; includes a teacher-only scope note below the five cards."
+  },
+  {
+    "path": "participant/starting-story.pdf",
+    "title": "Complete Ben-and-the-vase source story",
+    "audience": "participants",
+    "generated_by": "scripts/02_build_cards.py",
+    "source": [
+      "workshop-full-story/story.txt"
+    ],
+    "how_used": "Read the complete story on page 1; page 2 supplies cut-out Once/upon/a tokens and a saved-model storage card with blank updated output weights. The TXT file preserves exact original source bytes.",
+    "pages": 2
+  },
+  {
+    "path": "participant/starting-story.html",
+    "title": "Complete Ben-and-the-vase source story",
+    "audience": "participants",
+    "generated_by": "scripts/02_build_cards.py",
+    "source": [
+      "workshop-full-story/story.txt"
+    ],
+    "how_used": "Read the complete story on page 1; page 2 supplies cut-out Once/upon/a tokens and a saved-model storage card with blank updated output weights. The TXT file preserves exact original source bytes."
+  },
+  {
+    "path": "participant/starting-story.txt",
+    "title": "Complete Ben-and-the-vase source story",
+    "audience": "participants",
+    "generated_by": "scripts/02_build_cards.py",
+    "source": [
+      "workshop-full-story/story.txt"
+    ],
+    "how_used": "Read the complete story on page 1; page 2 supplies cut-out Once/upon/a tokens and a saved-model storage card with blank updated output weights. The TXT file preserves exact original source bytes."
+  },
+  {
+    "path": "instructor-keys/second-example.pdf",
+    "title": "Completed second stretch: there was a",
+    "audience": "instructors",
+    "generated_by": "scripts/02_build_cards.py",
+    "source": [
+      "workshop-step-6/answers.json",
+      "workshop-step-6/step-6-instructor-key.html"
+    ],
+    "how_used": "Distribute or show after the first stretch. Compare reuse of saved weights with fresh working calculations and the new training target little. No extra model row is created.",
+    "pages": 1
+  },
+  {
+    "path": "instructor-keys/second-example.html",
+    "title": "Completed second stretch: there was a",
+    "audience": "instructors",
+    "generated_by": "scripts/02_build_cards.py",
+    "source": [
+      "workshop-step-6/answers.json",
+      "workshop-step-6/step-6-instructor-key.html"
+    ],
+    "how_used": "Distribute or show after the first stretch. Compare reuse of saved weights with fresh working calculations and the new training target little. No extra model row is created."
+  },
+  {
+    "path": "content/source-card-answers.json",
+    "title": "Preserved calculation/source snapshot: source-card-answers.json",
+    "audience": "maintainers",
+    "generated_by": "scripts/02_build_cards.py",
+    "source": [
+      "workshop-inference/first-example-cards/answers.json"
+    ],
+    "how_used": "Byte-for-byte input snapshot bundled for portable script reruns; never edits the original workshop source."
+  },
+  {
+    "path": "content/source-second-example-answers.json",
+    "title": "Preserved calculation/source snapshot: source-second-example-answers.json",
+    "audience": "maintainers",
+    "generated_by": "scripts/02_build_cards.py",
+    "source": [
+      "workshop-step-6/answers.json"
+    ],
+    "how_used": "Byte-for-byte input snapshot bundled for portable script reruns; never edits the original workshop source."
+  },
+  {
+    "path": "content/source-story.txt",
+    "title": "Preserved calculation/source snapshot: source-story.txt",
+    "audience": "maintainers",
+    "generated_by": "scripts/02_build_cards.py",
+    "source": [
+      "workshop-full-story/story.txt"
+    ],
+    "how_used": "Byte-for-byte input snapshot bundled for portable script reruns; never edits the original workshop source."
+  }
+]

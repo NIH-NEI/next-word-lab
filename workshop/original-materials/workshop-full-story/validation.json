@@ -1,0 +1,20 @@
+{
+  "status": "PASS",
+  "tasks": 164,
+  "dictionary": 93,
+  "pdf_pages": {
+    "all-story-stretches.pdf": 1,
+    "final-model-card.pdf": 1
+  },
+  "mean_training_loss_before": 4.625675656458533,
+  "mean_training_loss_after": 4.456559171353626,
+  "always_top_candidate": "the",
+  "gradient_check_error": 6.262601548456814e-11,
+  "source_sha256": "bafd57257510aad74003e95b61289c7b4e1442abb059f4ff06c5ebb377277992",
+  "browser_checks": [
+    "Default known input calculates",
+    "Ben saw a gives changed summary and same top word",
+    "Unknown word rejected explicitly",
+    "Weights fixed during calculator use"
+  ]
+}

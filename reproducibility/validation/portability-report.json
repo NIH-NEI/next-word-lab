@@ -1,0 +1,40 @@
+{
+  "status": "PASS",
+  "date": "2026-12-07",
+  "checks": {
+    "all_cli_help_without_ml_imports": true,
+    "all_recovered_math_functions_ast_identical_except_path_loader": true,
+    "prepared_chunk_hash_comparison_accepts_identity_and_rejects_text_change": true,
+    "historical_metadata_has_no_article_text_completions_or_author_paths": true,
+    "no_publication_pdfs_or_model_weights_in_research_source": true,
+    "no_author_or_prior_study_runtime_paths": true,
+    "readme_local_links_exist": true
+  },
+  "cli_entrypoints": [
+    "tiny-story-model/scripts/01_prepare_stories.py",
+    "tiny-story-model/scripts/02_train_model.py",
+    "uveitis-adaptation/scripts/01_inventory_pdfs.py",
+    "uveitis-adaptation/scripts/01b_ocr_1990_paper.py",
+    "uveitis-adaptation/scripts/02_prepare_corpus.py",
+    "uveitis-adaptation/scripts/02b_compare_preparation.py",
+    "uveitis-adaptation/scripts/03_train_and_evaluate.py",
+    "uveitis-adaptation/scripts/04_validate_run.py",
+    "uveitis-adaptation/scripts/05_prepare_reference.py",
+    "uveitis-adaptation/tests/check_numerics.py"
+  ],
+  "numerical_fixtures": 14,
+  "extraction": "PASS",
+  "base_file_hash_check": "PASS: all files of original locally available base matched recovered manifest.",
+  "full_retraining_performed": false,
+  "participant_evaluation_performed": false,
+  "publication_or_git_push_performed": false,
+  "remaining_external_inputs": [
+    "14 lawfully obtained exact source PDFs for corpus regeneration",
+    "Pinned SmolLM2 base for full adaptation",
+    "Matching optional Wikipedia test snapshot / original prompts for exact optional historical comparisons"
+  ],
+  "limits": [
+    "Historical model metrics are recorded prior results, not freshly rerun training results.",
+    "RNG/tokenizer/hardware limitations of exact tiny-model replay are documented."
+  ]
+}

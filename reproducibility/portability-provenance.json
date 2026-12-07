@@ -1,0 +1,83 @@
+{
+  "recorded": "2026-12-07",
+  "purpose": "Portable copies only; original project files and trained weights unchanged. Historical metrics do not certify a fresh retraining.",
+  "files": [
+    {
+      "source": "recovered-prior-study/scripts/experiment_common.py",
+      "destination": "uveitis-adaptation/scripts/experiment_common.py",
+      "original_sha256": "c6127cae0d7908886a5acd254fd65e0c99bd5978e6b88324771017a87d25f184",
+      "portable_sha256": "880d09ecc39e5ca6ee3ea9f627157a4cf1a7bcb4ec3baecd35d599fc9e78e70e",
+      "changes": "Recovered original helper. Only model-path resolution is replaced with explicit local base directory; block/pack/evaluation/LoRA/generation calculations unchanged."
+    },
+    {
+      "source": "google-ai-studio-handoff/reproducibility/uveitis/scripts/01_inventory_pdfs.py",
+      "destination": "uveitis-adaptation/scripts/01_inventory_pdfs.py",
+      "original_sha256": "7f60e37e0517205ecdb017e0fa7754bad653fa388128cb69085ff1ee10de129e",
+      "portable_sha256": "dcdf8e43d5380d0f9083b87a8088f1794836838814ec2c44308f0aad028268b2",
+      "changes": "Explicit required --work-dir; inventory also requires --source-dir. Extraction, OCR, filtering, grouping and split calculations unchanged. Inventory prints metadata, not source excerpts."
+    },
+    {
+      "source": "google-ai-studio-handoff/reproducibility/uveitis/scripts/01b_ocr_1990_paper.py",
+      "destination": "uveitis-adaptation/scripts/01b_ocr_1990_paper.py",
+      "original_sha256": "7cfcb92f556fdd220f15209109122a8eb1287217c7af7b6408fd4152403c26d0",
+      "portable_sha256": "5f9e53d3e6afe7ada9425d887e192949d1f6176cc4ae73600736e3bf07369e17",
+      "changes": "Explicit required --work-dir; inventory also requires --source-dir. Extraction, OCR, filtering, grouping and split calculations unchanged. Inventory prints metadata, not source excerpts."
+    },
+    {
+      "source": "google-ai-studio-handoff/reproducibility/uveitis/scripts/02_prepare_corpus.py",
+      "destination": "uveitis-adaptation/scripts/02_prepare_corpus.py",
+      "original_sha256": "a14cc6b2cc3254784ff80e9f10fc6c5f3563bd00c69fb76f76381e9da210340a",
+      "portable_sha256": "e43703005167689c742a001b26c884af4a33cf48d04c81725fd702dd79ca9575",
+      "changes": "Explicit required --work-dir; inventory also requires --source-dir. Extraction, OCR, filtering, grouping and split calculations unchanged. Inventory prints metadata, not source excerpts."
+    },
+    {
+      "source": "google-ai-studio-handoff/reproducibility/uveitis/scripts/03_train_and_evaluate.py",
+      "destination": "uveitis-adaptation/scripts/03_train_and_evaluate.py",
+      "original_sha256": "4fe7620ca1c01aaa8865cdf6f6c1e7177b724eb89713a9705b4c125e0e7cb559",
+      "portable_sha256": "3964966c43892021966f2e68abd462f76c0d36a649720fcd6a803e665d4335cd",
+      "changes": "Original seed, target weighting, optimizer, schedule, validation selection and test-after-selection sequence retained. Explicit work/base paths; no hidden sibling study. Optional local reference/prompts evaluation records omissions rather than substituting text."
+    },
+    {
+      "source": "google-ai-studio-handoff/reference-source/our_model.py",
+      "destination": "tiny-story-model/scripts/our_model.py",
+      "original_sha256": "371e521da6fe04e40d9f6cc194bb04cd34177d61da5162044b95770b5e80c8f0",
+      "portable_sha256": "371e521da6fe04e40d9f6cc194bb04cd34177d61da5162044b95770b5e80c8f0",
+      "changes": "Unchanged architecture implementation."
+    },
+    {
+      "source": "google-ai-studio-handoff/reference-source/prepare_our_model.py",
+      "destination": "tiny-story-model/scripts/01_prepare_stories.py",
+      "original_sha256": "c8b38bbd75bf83739d7ff78ef043efa5b319842b812bbd73eb1165cbde31d2f2",
+      "portable_sha256": "0d7881015aedfaddca3ed6424fdda1cb2d31c79b4e485da048d304d485888d9d",
+      "changes": "Explicit --data-dir, optional --source-file and expected SHA-256 check. Source filtering, splitting and tokenizer recipe unchanged."
+    },
+    {
+      "source": "google-ai-studio-handoff/reference-source/train_our_model.py",
+      "destination": "tiny-story-model/scripts/02_train_model.py",
+      "original_sha256": "830080245bda01e97dff08d1d4f973a1e1d2f66ff4465260dad898d8f9a68d9c",
+      "portable_sha256": "46f69ce0dbd3766afb8512d1d766d534071e7f3b56cd035e6ed0aece6a04b04f",
+      "changes": "Explicit data/device options. Original 3000-step default retained; documented released route resumes that run to10000. Initialization, batch16/context256, objective, optimizer and schedules unchanged. Historical reset-RNG resume semantics are disclosed."
+    },
+    {
+      "source": "recovered-prior-study/scripts/01b_check_numerics.py",
+      "destination": "uveitis-adaptation/tests/check_numerics.py",
+      "original_sha256": "f7a4fb5577f2b9d94a3e14056d19f7a2c6e614380e544fb616b1eafba39e89a6",
+      "portable_sha256": "77d27d77528f60d34434fcbb04138da7ae8aa7623fa635d4191b6d9165857f58",
+      "changes": "Original independent numerical fixtures; only path/import/CLI/output handling changed."
+    }
+  ],
+  "recovered_optional_input_files": [
+    {
+      "purpose": "General-English reference",
+      "local_file_recovered": true,
+      "text_redistributed": false,
+      "source_sha256": "484a561fad2d2f603564461ed4014460198f42309e4309859a2bab2986c17f19"
+    },
+    {
+      "purpose": "Original base preparation metadata",
+      "local_file_recovered": true,
+      "public_replacement": "uveitis-adaptation/historical/base-manifest.json",
+      "former_study_dependency_removed": true
+    }
+  ]
+}

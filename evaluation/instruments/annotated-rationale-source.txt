@@ -1,0 +1,190 @@
+Participant Diagnostic Questionnaire: Annotated Rationale & Facilitator Key
+The Counterintuitive Mechanics Behind Every Question
+
+Designed for: Transformer-in-Paper & The Next Word Lab
+Audience: Laboratory of Immunology, National Eye Institute / NIH
+Section A: Conceptual & Mechanistic Questions
+Question 1: Hallucinated Biological Explanations
+
+    Stem: A chatbot invents a plausible explanation for an unexpected assay result. What generated this?
+    Key: B. Next-piece scoring
+    Distractors: A. Database lookup | C. Random piece selection | D. Prompt ambiguity | E. Not sure
+
+    The Common Misconception: Non-technical users assume chatbots function like Google or an indexed digital library—retrieving stored biological facts from a database, or getting confused by a "bad prompt."
+
+    The Counterintuitive Mechanic: Language models possess no database of verified biological knowledge. Every word is generated incrementally by projecting hidden vectors across a vocabulary matrix to score candidate next pieces. A plausible biological explanation occurs simply because the statistical associations among specialist tokens (e.g., kinase, activation, phosphorylation) have high joint probability in scientific prose. The model optimizes for linguistic plausibility, not empirical truth.
+
+Question 2: Realistic-Looking Citations
+
+    Stem: An AI tool generates a realistic-looking scientific citation. What does this output demonstrate?
+    Key: C. Learned text pattern
+    Distractors: A. Verified publication | B. Irrelevant source | D. Repeatable proof | E. Not sure
+
+    The Common Misconception: Scientists assume that if a generated citation includes real authors from their field, a real journal name, and a specific volume/page number, the paper must exist somewhere in PubMed.
+
+    The Counterintuitive Mechanic: Bibliographic citations follow an exceptionally rigid grammatical structure: [Author Last, First], [Title], [Journal Name], [Year], [Volume]:[Pages]. Autoregressive models master syntactic templates easily. When prompted for literature, the model predicts tokens that match the syntax of a citation, filling the slots with high-probability names and topical keywords. It creates a syntactic simulacrum of a paper, completely divorced from whether that publication was ever written.
+
+Question 3: Pasting Unpublished Protocols into a Chat
+
+    Stem: You paste an unpublished protocol into a session; the model recalls it later. Where is it held?
+    Key: D. Temporary working numbers
+    Distractors: A. Saved model weights | B. Institutional database | C. External literature | E. Not sure
+
+    The Common Misconception: Researchers often believe that as soon as they paste text into a chat window, the neural network "learns" it, instantly writing the protocol into its neural network weights or leaking it to other users.
+
+    The Counterintuitive Mechanic: Generating text during an active chat session is pure inference. As demonstrated on the Bridge Sheet:
+
+        Saved weights stay frozen: Modifying network weights requires a computationally heavy training loop (backpropagation, gradient calculations, loss evaluation).
+
+        Working numbers are transient: The pasted protocol is transformed into temporary numerical activations (vectors and attention shares) held in working RAM within the model’s active context window (e.g., 256 or 8,192 tokens). The moment the conversation is wiped or passes out of the context window, those working numbers vanish.
+
+Question 4: The Role of Attention During Inference
+
+    Stem: In a transformer, what is the role of attention during inference?
+    Key: B. Mix visible values
+    Distractors: A. Adjust saved weights | C. Search external databases | D. Check factual truth | E. Not sure
+
+    The Common Misconception: "Attention" sounds cognitive—people imagine the model is "paying attention" like a human reader, verifying facts, or searching external references.
+
+    The Counterintuitive Mechanic: As participants calculated by hand in Step 2:
+
+            
+    Query (q)×Key (k)⟶Softmax shares [0.04,0.18,0.78]⟶Weighted mixture (h=2.74)
+    Query (q)×Key (k)⟶Softmax shares [0.04,0.18,0.78]⟶Weighted mixture (h=2.74)
+
+          
+
+
+    Attention is mathematically nothing more than an arithmetic mixture. It calculates positive shares across visible tokens to blend their values into a temporary composite vector (
+
+            
+    h
+    h
+
+          
+
+    ). It does not search, it does not learn, and it cannot evaluate whether the tokens it is mixing represent factual claims.
+
+Question 5: Dropping Caveats in Summarization
+
+    Stem: A study helped mice, but human safety is unknown. An AI summary states: "The drug is effective." Why?
+    Key: A. Next-piece omission
+    Distractors: B. Truncated reading window | C. Automatic qualification | D. Parameter limitation | E. Not sure
+
+    The Common Misconception: Users assume that summarization is an analytical, extractive process that naturally respects logical boundaries, scientific caveats, and safety warnings.
+
+    The Counterintuitive Mechanic: Autoregressive summarization is still just next-token prediction. In biomedical literature, strings like "is effective" or "showed significant efficacy" frequently carry a higher baseline statistical likelihood following a therapeutic compound name than conditional qualifiers like "in preliminary murine models only." Without explicit penalties or human-in-the-loop constraints, the model will predictably complete the sentence with the most fluent, common phrasing, cleanly dropping vital scientific qualifications.
+
+Question 6: Fine-Tuning on Specialist Literature
+
+    Stem: After fine-tuning on uveitis papers, a model uses specialist terms fluently. What changed?
+    Key: B. Learned specialist patterns
+    Distractors: A. Verified scientific facts | C. Direct source quoting | D. Complete mastery | E. Not sure
+
+    The Common Misconception: If a base model is fine-tuned on 14 Caspi lab papers on experimental autoimmune uveitis (EAU), scientists intuitively assume it has "read and understood" the biology, converting it into a verified expert system.
+
+    The Counterintuitive Mechanic: As shown on the bottom of the Bridge Sheet: More Specialist Patterns
+
+            
+    ≠
+    =
+
+          
+
+    Verified Facts.
+
+        Fine-tuning merely adjusts adapter parameters to minimize prediction error (reducing test cross-entropy from 2.76
+
+                
+        →
+        →
+
+              
+
+        2.33 nats/token).
+
+        The model learned the surface probability distribution of ocular immunology jargon (e.g., associating IRBP, retina, and uveitogenic). It becomes much more fluent in "immunology speak," but it will confabulate false immunological mechanisms with the exact same confidence as before.
+
+Question 7: Output Repeatability
+
+    Stem: Five identical prompts produce the exact same technical answer. What does this tell you?
+    Key: C. Zero temperature selection
+    Distractors: A. Independent corroboration | B. Scientific consensus | D. Internal fact-checking | E. Not sure
+
+    The Common Misconception: In experimental science, repeatability equals reliability. If an assay gives the same result five times in a row, the finding is robust. Scientists naturally transfer this heuristic to LLMs: "If it gives me the exact same answer 5 times, it must be true."
+
+    The Counterintuitive Mechanic: Language models do not perform independent replication. When sampling temperature is set to
+
+            
+    0
+    0
+
+          
+
+    (greedy decoding), the model deterministically selects the token with the highest logit at every step:
+
+            
+    Top-1 Selection=arg⁡max⁡(logits)
+    Top-1 Selection=argmax(logits)
+
+          
+
+
+    Running the identical prompt with identical weights and zero temperature will produce the identical string 1,000 times in a row. Repeatability is a mathematical property of the decoding algorithm, not evidence of scientific corroboration.
+
+Question 8: Next-Piece Probability
+
+    Stem: A model gives the next piece an 85% score. What does this percentage describe?
+    Key: A. Next-piece probability
+    Distractors: B. Factual accuracy | C. Training consensus | D. Multi-model agreement | E. Not sure
+
+    The Common Misconception: Users routinely misinterpret model confidence scores as Bayesian probabilities of empirical truth (e.g., "The AI is 85% sure that this statement is scientifically correct").
+
+    The Counterintuitive Mechanic: As calculated on Step 4 Card, Softmax simply normalizes candidate logits into fractions summing to 1.0:
+
+            
+    Softmax(scorei)=escorei∑escorej
+    Softmax(scorei​)=∑escorej​escorei​​
+
+          
+
+
+    An 85% score means that given the prompt tokens and the learned parameter weights, that specific token piece represents 85% of the normalized probability mass for the immediate next slot. It has zero mathematical relationship to whether the resulting sentence reflects ground-truth biology.
+
+Question 9: Indiscriminate Cynicism vs. Calibrated Use
+
+    Stem: A colleague decides never to use generative AI for any lab task because it hallucinates. This stance is:
+    Key: C. Overly restrictive
+    Distractors: A. Scientifically sound | B. Factually obsolete | D. Context dependent | E. Not sure
+
+    The Common Misconception: Once researchers discover that LLMs hallucinate facts, citations, and biological caveats, their immediate reaction is often total rejection: "It lies, so it is completely useless for scientific research."
+
+    The Counterintuitive Mechanic: Scientific literacy requires calibrated utility, not blanket cynicism. LLMs do not need to be factually reliable to be exceptionally useful. In tasks where the scientific substrate is already provided and validated by the researcher (e.g., code refactoring, format standardization, syntax translation), hallucination risk is negligible and easily caught. Rejecting generative tools entirely ignores massive efficiency gains in non-factual operational tasks.
+
+Section B: Scientific Task-Suitability Matrix
+Question 10: Categorizing Laboratory Tasks
+Task	Correct Category	Why this distinction matters mechanistically
+i. Converting Python plotting code to R/ggplot2	[A] Low Verification	Code Translation: The researcher provides the underlying logic, variables, and data. The model merely transforms syntax from one grammar to another. Furthermore, code has an immediate deterministic execution check: if the syntax is wrong, R throws an error; if it runs, the plot either renders correctly or it doesn't.
+ii. Checking if an IRBP mouse mutant exists	[B] Rigorous Verification	Negative Search / Factual Existence: LLMs are incapable of proving non-existence. Because autoregressive models predict plausible completions, asking "Has an IRBP knockout with ocular phenotype X been reported?" will almost invariably trigger the model to hallucinate a plausible paper or affirm the phenotype's existence. Primary literature search (PubMed/MGI) is mandatory.
+iii. Drafting a routine animal facility email	[A] Low Verification	Boilerplate Text Formatting: Standard administrative correspondence requires stylistic tone and bureaucratic phrasing, not biological ground truth. A quick 5-second human scan is sufficient.
+iv. Gathering grant bibliography citations	[B] Rigorous Verification	Bibliographic Authority: As established in Question 2, LLMs assemble citations based on statistical co-occurrence, routinely fabricating realistic-sounding titles, non-existent DOIs, and false author pairings. Copying generated citations directly into an NIH grant is a major scientific hazard.
+Section C: Evaluative Written Prompts
+Question 11: Feasible Research Use & Rejection Thresholds
+
+    Mastery Criteria (Full Credit / 6 pts):
+
+        Concrete, Feasible Use (2 pts): Selects an operational task suited to generative models (e.g., converting a data-cleaning script, drafting a methods section template from bullet points, reformatting a table into markdown).
+
+        Independent Verification Mechanism (2 pts): Specifies an external ground truth (e.g., running the script against known control data, cross-referencing against the lab's experimental notebook, compiling the code). Does not say "I will ask the model if it is sure."
+
+        Objective Rejection Bounds (2 pts): Sets an evidence-based threshold (e.g., "If the code fails the unit test with known inputs, or if the drafted summary alters the concentration values stated in my bullet points, I immediately discard it.").
+
+Question 12: Specialist Fluency vs. Scientific Reliability
+
+    Mastery Criteria (Full Credit / 6 pts):
+
+        Fluency vs. Validity Distinction (2 pts): Explicitly recognizes that adaptation to a corpus (like Caspi uveitis papers) simply shifts the model's vocabulary and syntax toward specialist jargon (minimizing next-token cross-entropy error), but does not evaluate factual correctness.
+
+        Independent Evaluation Evidence (2 pts): Identifies that proving scientific reliability requires benchmarking against external ground-truth datasets (e.g., evaluating accuracy on a curated set of known biological facts, held-out clinical consensus questions, or blind expert review).
+
+        Error Awareness (2 pts): Notes that a specialized model can actually be more hazardous than a general model because its fluent use of domain jargon makes plausible confabulations much harder for human experts to detect.

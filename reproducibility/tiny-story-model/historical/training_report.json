@@ -1,0 +1,637 @@
+{
+  "name": "Little English · 1M",
+  "step": 10000,
+  "target_steps": 10000,
+  "parameters": 1088256,
+  "config": {
+    "vocab_size": 2048,
+    "width": 128,
+    "layers": 4,
+    "heads": 4,
+    "context": 256
+  },
+  "history": [
+    {
+      "step": 0,
+      "train": 7.653975407282512,
+      "validation": 7.65053915977478,
+      "seconds": 0.9
+    },
+    {
+      "step": 100,
+      "train": 4.698266983032227,
+      "validation": 4.730839729309082,
+      "seconds": 8.7
+    },
+    {
+      "step": 200,
+      "train": 4.0959034363428755,
+      "validation": 4.129411220550537,
+      "seconds": 10.9
+    },
+    {
+      "step": 300,
+      "train": 3.823082685470581,
+      "validation": 3.872445901234945,
+      "seconds": 12.7
+    },
+    {
+      "step": 400,
+      "train": 3.610026756922404,
+      "validation": 3.644538243611654,
+      "seconds": 14.6
+    },
+    {
+      "step": 500,
+      "train": 3.4433339834213257,
+      "validation": 3.4806747436523438,
+      "seconds": 16.4
+    },
+    {
+      "step": 600,
+      "train": 3.302822748819987,
+      "validation": 3.3381441036860147,
+      "seconds": 18.6
+    },
+    {
+      "step": 700,
+      "train": 3.18826961517334,
+      "validation": 3.230344812075297,
+      "seconds": 20.5
+    },
+    {
+      "step": 800,
+      "train": 3.0985393126805625,
+      "validation": 3.1386160055796304,
+      "seconds": 22.3
+    },
+    {
+      "step": 900,
+      "train": 3.0201177994410195,
+      "validation": 3.0461477438608804,
+      "seconds": 24.2
+    },
+    {
+      "step": 1000,
+      "train": 2.9459348917007446,
+      "validation": 2.9810797770818076,
+      "seconds": 26.0
+    },
+    {
+      "step": 1100,
+      "train": 2.883897582689921,
+      "validation": 2.9190184275309243,
+      "seconds": 28.2
+    },
+    {
+      "step": 1200,
+      "train": 2.8388185501098633,
+      "validation": 2.8742701609929404,
+      "seconds": 30.0
+    },
+    {
+      "step": 1300,
+      "train": 2.776268641153971,
+      "validation": 2.8200757106145224,
+      "seconds": 31.9
+    },
+    {
+      "step": 1400,
+      "train": 2.7362053791681924,
+      "validation": 2.7837346394856772,
+      "seconds": 33.7
+    },
+    {
+      "step": 1500,
+      "train": 2.690983613332113,
+      "validation": 2.736430803934733,
+      "seconds": 35.6
+    },
+    {
+      "step": 1600,
+      "train": 2.6556790272394815,
+      "validation": 2.70819620291392,
+      "seconds": 38.0
+    },
+    {
+      "step": 1700,
+      "train": 2.632687489191691,
+      "validation": 2.6750733455022178,
+      "seconds": 40.0
+    },
+    {
+      "step": 1800,
+      "train": 2.5959678093592324,
+      "validation": 2.6436362266540527,
+      "seconds": 41.8
+    },
+    {
+      "step": 1900,
+      "train": 2.561155398686727,
+      "validation": 2.6191991170247397,
+      "seconds": 43.7
+    },
+    {
+      "step": 2000,
+      "train": 2.5452553033828735,
+      "validation": 2.5972079038619995,
+      "seconds": 45.5
+    },
+    {
+      "step": 2100,
+      "train": 2.5286813974380493,
+      "validation": 2.5771929820378623,
+      "seconds": 47.7
+    },
+    {
+      "step": 2200,
+      "train": 2.509768088658651,
+      "validation": 2.5610400438308716,
+      "seconds": 49.6
+    },
+    {
+      "step": 2300,
+      "train": 2.4858479499816895,
+      "validation": 2.5348618030548096,
+      "seconds": 51.4
+    },
+    {
+      "step": 2400,
+      "train": 2.471330245335897,
+      "validation": 2.5178502003351846,
+      "seconds": 53.3
+    },
+    {
+      "step": 2500,
+      "train": 2.460710604985555,
+      "validation": 2.5073924462000527,
+      "seconds": 55.4
+    },
+    {
+      "step": 2600,
+      "train": 2.445957620938619,
+      "validation": 2.5038288831710815,
+      "seconds": 57.6
+    },
+    {
+      "step": 2700,
+      "train": 2.434737960497538,
+      "validation": 2.4934818744659424,
+      "seconds": 59.8
+    },
+    {
+      "step": 2800,
+      "train": 2.4256916443506875,
+      "validation": 2.48272176583608,
+      "seconds": 61.9
+    },
+    {
+      "step": 2900,
+      "train": 2.4194966554641724,
+      "validation": 2.477508544921875,
+      "seconds": 64.0
+    },
+    {
+      "step": 3000,
+      "train": 2.4139339923858643,
+      "validation": 2.4708997011184692,
+      "seconds": 65.8
+    },
+    {
+      "step": 3000,
+      "train": 2.4139339923858643,
+      "validation": 2.4708997011184692,
+      "seconds": 0.3
+    },
+    {
+      "step": 3100,
+      "train": 2.517433842023214,
+      "validation": 2.566395401954651,
+      "seconds": 3.8
+    },
+    {
+      "step": 3200,
+      "train": 2.4993407328923545,
+      "validation": 2.5533198515574136,
+      "seconds": 7.9
+    },
+    {
+      "step": 3300,
+      "train": 2.494259317715963,
+      "validation": 2.548296888669332,
+      "seconds": 10.7
+    },
+    {
+      "step": 3400,
+      "train": 2.468358357747396,
+      "validation": 2.535403291384379,
+      "seconds": 13.6
+    },
+    {
+      "step": 3500,
+      "train": 2.4574614763259888,
+      "validation": 2.5184651613235474,
+      "seconds": 16.6
+    },
+    {
+      "step": 3600,
+      "train": 2.4350101550420127,
+      "validation": 2.491700371106466,
+      "seconds": 19.5
+    },
+    {
+      "step": 3700,
+      "train": 2.415721376736959,
+      "validation": 2.473966360092163,
+      "seconds": 22.3
+    },
+    {
+      "step": 3800,
+      "train": 2.4078534841537476,
+      "validation": 2.470113197962443,
+      "seconds": 25.2
+    },
+    {
+      "step": 3900,
+      "train": 2.389090140660604,
+      "validation": 2.445778568585714,
+      "seconds": 28.1
+    },
+    {
+      "step": 4000,
+      "train": 2.361724336942037,
+      "validation": 2.434786558151245,
+      "seconds": 31.0
+    },
+    {
+      "step": 4100,
+      "train": 2.353315512339274,
+      "validation": 2.4280759493509927,
+      "seconds": 33.8
+    },
+    {
+      "step": 4200,
+      "train": 2.3420559962590537,
+      "validation": 2.4045156637827554,
+      "seconds": 36.7
+    },
+    {
+      "step": 4300,
+      "train": 2.3228832880655923,
+      "validation": 2.3965875705083213,
+      "seconds": 39.7
+    },
+    {
+      "step": 4400,
+      "train": 2.306085228919983,
+      "validation": 2.3868436415990195,
+      "seconds": 42.6
+    },
+    {
+      "step": 4500,
+      "train": 2.2955187559127808,
+      "validation": 2.3729531367619834,
+      "seconds": 45.8
+    },
+    {
+      "step": 4600,
+      "train": 2.2819367249806723,
+      "validation": 2.3540835777918496,
+      "seconds": 48.9
+    },
+    {
+      "step": 4700,
+      "train": 2.2789583603541055,
+      "validation": 2.3563233613967896,
+      "seconds": 52.0
+    },
+    {
+      "step": 4800,
+      "train": 2.2657568057378135,
+      "validation": 2.336245536804199,
+      "seconds": 54.9
+    },
+    {
+      "step": 4900,
+      "train": 2.243562420209249,
+      "validation": 2.3237455685933432,
+      "seconds": 57.8
+    },
+    {
+      "step": 5000,
+      "train": 2.2476065158843994,
+      "validation": 2.31924307346344,
+      "seconds": 60.7
+    },
+    {
+      "step": 5100,
+      "train": 2.235402305920919,
+      "validation": 2.3166718085606894,
+      "seconds": 63.6
+    },
+    {
+      "step": 5200,
+      "train": 2.234362324078878,
+      "validation": 2.3086400429407754,
+      "seconds": 66.5
+    },
+    {
+      "step": 5300,
+      "train": 2.2197609742482505,
+      "validation": 2.3000181913375854,
+      "seconds": 69.4
+    },
+    {
+      "step": 5400,
+      "train": 2.2134947379430137,
+      "validation": 2.2832909425099692,
+      "seconds": 72.3
+    },
+    {
+      "step": 5500,
+      "train": 2.21031125386556,
+      "validation": 2.2808266480763755,
+      "seconds": 75.1
+    },
+    {
+      "step": 5600,
+      "train": 2.188545346260071,
+      "validation": 2.2820893128712973,
+      "seconds": 78.0
+    },
+    {
+      "step": 5700,
+      "train": 2.1807252566019693,
+      "validation": 2.27615495522817,
+      "seconds": 80.7
+    },
+    {
+      "step": 5800,
+      "train": 2.175329049428304,
+      "validation": 2.262962261835734,
+      "seconds": 83.6
+    },
+    {
+      "step": 5900,
+      "train": 2.165406107902527,
+      "validation": 2.2508341868718467,
+      "seconds": 86.4
+    },
+    {
+      "step": 6000,
+      "train": 2.1603371699651084,
+      "validation": 2.2437121868133545,
+      "seconds": 89.3
+    },
+    {
+      "step": 6100,
+      "train": 2.1597851514816284,
+      "validation": 2.2433558305104575,
+      "seconds": 92.1
+    },
+    {
+      "step": 6200,
+      "train": 2.1393372615178428,
+      "validation": 2.2287714083989463,
+      "seconds": 95.0
+    },
+    {
+      "step": 6300,
+      "train": 2.1403236786524453,
+      "validation": 2.22759211063385,
+      "seconds": 98.0
+    },
+    {
+      "step": 6400,
+      "train": 2.124948422114054,
+      "validation": 2.2174909114837646,
+      "seconds": 101.0
+    },
+    {
+      "step": 6500,
+      "train": 2.1257864435513816,
+      "validation": 2.2159496943155923,
+      "seconds": 103.9
+    },
+    {
+      "step": 6600,
+      "train": 2.1165622671445212,
+      "validation": 2.2088800271352134,
+      "seconds": 106.7
+    },
+    {
+      "step": 6700,
+      "train": 2.110359271367391,
+      "validation": 2.1988670428593955,
+      "seconds": 109.6
+    },
+    {
+      "step": 6800,
+      "train": 2.1126150290171304,
+      "validation": 2.198934276898702,
+      "seconds": 112.4
+    },
+    {
+      "step": 6900,
+      "train": 2.1047216256459556,
+      "validation": 2.193605065345764,
+      "seconds": 115.3
+    },
+    {
+      "step": 7000,
+      "train": 2.0927836100260415,
+      "validation": 2.1883699893951416,
+      "seconds": 118.1
+    },
+    {
+      "step": 7100,
+      "train": 2.0790622234344482,
+      "validation": 2.1801464955012,
+      "seconds": 121.3
+    },
+    {
+      "step": 7200,
+      "train": 2.0827333132425943,
+      "validation": 2.1825987895329795,
+      "seconds": 124.6
+    },
+    {
+      "step": 7300,
+      "train": 2.076045791308085,
+      "validation": 2.1706007719039917,
+      "seconds": 127.9
+    },
+    {
+      "step": 7400,
+      "train": 2.0781819025675454,
+      "validation": 2.17286749680837,
+      "seconds": 130.9
+    },
+    {
+      "step": 7500,
+      "train": 2.0670228401819863,
+      "validation": 2.169085383415222,
+      "seconds": 133.8
+    },
+    {
+      "step": 7600,
+      "train": 2.0616811513900757,
+      "validation": 2.1685680548350015,
+      "seconds": 136.6
+    },
+    {
+      "step": 7700,
+      "train": 2.060921370983124,
+      "validation": 2.165614207585653,
+      "seconds": 139.5
+    },
+    {
+      "step": 7800,
+      "train": 2.0534589886665344,
+      "validation": 2.1540720065434775,
+      "seconds": 142.3
+    },
+    {
+      "step": 7900,
+      "train": 2.0493887861569724,
+      "validation": 2.1505490144093833,
+      "seconds": 145.2
+    },
+    {
+      "step": 8000,
+      "train": 2.0450580517450967,
+      "validation": 2.149036407470703,
+      "seconds": 148.1
+    },
+    {
+      "step": 8100,
+      "train": 2.0406461358070374,
+      "validation": 2.142739415168762,
+      "seconds": 150.8
+    },
+    {
+      "step": 8200,
+      "train": 2.036776542663574,
+      "validation": 2.141748785972595,
+      "seconds": 153.7
+    },
+    {
+      "step": 8300,
+      "train": 2.03904660542806,
+      "validation": 2.1382123629252114,
+      "seconds": 156.5
+    },
+    {
+      "step": 8400,
+      "train": 2.03459225098292,
+      "validation": 2.1362088123957315,
+      "seconds": 159.3
+    },
+    {
+      "step": 8500,
+      "train": 2.0307623147964478,
+      "validation": 2.137105147043864,
+      "seconds": 162.2
+    },
+    {
+      "step": 8600,
+      "train": 2.0268284678459167,
+      "validation": 2.1295245885849,
+      "seconds": 165.0
+    },
+    {
+      "step": 8700,
+      "train": 2.0256723960240683,
+      "validation": 2.129008690516154,
+      "seconds": 167.8
+    },
+    {
+      "step": 8800,
+      "train": 2.02442330121994,
+      "validation": 2.128401597340902,
+      "seconds": 170.5
+    },
+    {
+      "step": 8900,
+      "train": 2.016796867052714,
+      "validation": 2.123541275660197,
+      "seconds": 173.3
+    },
+    {
+      "step": 9000,
+      "train": 2.016516149044037,
+      "validation": 2.1185378233591714,
+      "seconds": 176.2
+    },
+    {
+      "step": 9100,
+      "train": 2.0120671590169272,
+      "validation": 2.1217267910639444,
+      "seconds": 179.0
+    },
+    {
+      "step": 9200,
+      "train": 2.0087955395380654,
+      "validation": 2.116626024246216,
+      "seconds": 181.8
+    },
+    {
+      "step": 9300,
+      "train": 2.004527489344279,
+      "validation": 2.1181873877843223,
+      "seconds": 184.8
+    },
+    {
+      "step": 9400,
+      "train": 2.0033671657244363,
+      "validation": 2.117446025212606,
+      "seconds": 187.7
+    },
+    {
+      "step": 9500,
+      "train": 2.004962603251139,
+      "validation": 2.115135113398234,
+      "seconds": 190.6
+    },
+    {
+      "step": 9600,
+      "train": 1.9983647465705872,
+      "validation": 2.1128542025883994,
+      "seconds": 193.5
+    },
+    {
+      "step": 9700,
+      "train": 1.9926987687746684,
+      "validation": 2.110605080922445,
+      "seconds": 196.7
+    },
+    {
+      "step": 9800,
+      "train": 1.9967288374900818,
+      "validation": 2.110704859097799,
+      "seconds": 200.1
+    },
+    {
+      "step": 9900,
+      "train": 1.9982771674791973,
+      "validation": 2.1127730210622153,
+      "seconds": 203.5
+    },
+    {
+      "step": 10000,
+      "train": 1.9918413758277893,
+      "validation": 2.106109857559204,
+      "seconds": 206.3
+    }
+  ],
+  "device": "mps",
+  "training": false,
+  "quality": "Basic English continuations emerge, but grammar, repetition and story consistency remain unreliable. Not instruction-tuned or scientifically knowledgeable.",
+  "test_loss": 2.0626395543416343,
+  "training_commands": [
+    "python prepare_our_model.py",
+    "python train_our_model.py --steps 3000",
+    "python train_our_model.py --steps 10000 --resume"
+  ],
+  "training_recipe_note": "Two phases: 3000 steps, then resumed to 10000 with a revised cosine schedule. Fixed seed 42. Exact GPU training reproduction may vary across hardware and library versions."
+}

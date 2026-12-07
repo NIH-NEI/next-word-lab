@@ -1,0 +1,534 @@
+{
+  "release": {
+    "title": "Run Your Own Transformer-in-Paper Workshop: An Instructor’s Guide",
+    "version": "2.0.0",
+    "date": "2026-11-19"
+  },
+  "files": [
+    {
+      "path": "README.txt",
+      "title": "How to use this workshop kit",
+      "description": "Open the guide, prepare print materials and choose the available equipment.",
+      "audience": "Instructors",
+      "kind": "TXT",
+      "folder": "root",
+      "pages": null,
+      "used_for": "Open the guide, prepare print materials and choose the available equipment.",
+      "print_stage": "Instructor preparation / reference"
+    },
+    {
+      "path": "guide.html",
+      "title": "Run Your Own Transformer-in-Paper Workshop: An Instructor's Guide",
+      "description": "Interactive instructor walkthrough with fifteen teaching sections, collapsible worked answers, section timer, print estimator and practical facilitation prompts.",
+      "audience": "Instructor",
+      "kind": "HTML",
+      "folder": "root",
+      "pages": null,
+      "used_for": "Read before teaching, then follow the guided delivery route.",
+      "print_stage": "Instructor preparation / reference"
+    },
+    {
+      "path": "handouts/generation-and-seeds.html",
+      "title": "Repeatability, temperature and seeds",
+      "description": "Run a short controlled selection demonstration; separate repetition from scientific corroboration.",
+      "audience": "Participants with instructor facilitation",
+      "kind": "HTML",
+      "folder": "handouts",
+      "pages": null,
+      "used_for": "Print the PDF or open the matching HTML; optional details expand on screen.",
+      "print_stage": "Give to participants at the relevant activity"
+    },
+    {
+      "path": "handouts/generation-and-seeds.pdf",
+      "title": "Repeatability, temperature and seeds",
+      "description": "Run a short controlled selection demonstration; separate repetition from scientific corroboration.",
+      "audience": "Participants with instructor facilitation",
+      "kind": "PDF",
+      "folder": "handouts",
+      "pages": 1,
+      "used_for": "Print the PDF or open the matching HTML; optional details expand on screen.",
+      "print_stage": "Give to participants at the relevant activity"
+    },
+    {
+      "path": "handouts/glossary.html",
+      "title": "Plain words for the moving parts",
+      "description": "Look up brief definitions and examples without interrupting the main workshop.",
+      "audience": "Participants and instructors",
+      "kind": "HTML",
+      "folder": "handouts",
+      "pages": null,
+      "used_for": "Print the PDF or open the matching HTML; optional details expand on screen.",
+      "print_stage": "Give to participants at the relevant activity"
+    },
+    {
+      "path": "handouts/glossary.pdf",
+      "title": "Plain words for the moving parts",
+      "description": "Look up brief definitions and examples without interrupting the main workshop.",
+      "audience": "Participants and instructors",
+      "kind": "PDF",
+      "folder": "handouts",
+      "pages": 2,
+      "used_for": "Print the PDF or open the matching HTML; optional details expand on screen.",
+      "print_stage": "Give to participants at the relevant activity"
+    },
+    {
+      "path": "handouts/numbers-and-bridge.html",
+      "title": "Saved numbers and the bridge to real models",
+      "description": "Distinguish saved weights from temporary calculations and compare the paper, tiny and larger models.",
+      "audience": "Participants and instructors",
+      "kind": "HTML",
+      "folder": "handouts",
+      "pages": null,
+      "used_for": "Print the PDF or open the matching HTML; optional details expand on screen.",
+      "print_stage": "Give to participants at the relevant activity"
+    },
+    {
+      "path": "handouts/numbers-and-bridge.pdf",
+      "title": "Saved numbers and the bridge to real models",
+      "description": "Distinguish saved weights from temporary calculations and compare the paper, tiny and larger models.",
+      "audience": "Participants and instructors",
+      "kind": "PDF",
+      "folder": "handouts",
+      "pages": 2,
+      "used_for": "Print the PDF or open the matching HTML; optional details expand on screen.",
+      "print_stage": "Give to participants at the relevant activity"
+    },
+    {
+      "path": "handouts/scientific-checks.html",
+      "title": "Scientific checks: qualifications, adaptation and evidence",
+      "description": "Discuss a constructed caveat example and a recorded adapted continuation with a source check.",
+      "audience": "Participants with instructor facilitation",
+      "kind": "HTML",
+      "folder": "handouts",
+      "pages": null,
+      "used_for": "Print the PDF or open the matching HTML; optional details expand on screen.",
+      "print_stage": "Give to participants at the relevant activity"
+    },
+    {
+      "path": "handouts/scientific-checks.pdf",
+      "title": "Scientific checks: qualifications, adaptation and evidence",
+      "description": "Discuss a constructed caveat example and a recorded adapted continuation with a source check.",
+      "audience": "Participants with instructor facilitation",
+      "kind": "PDF",
+      "folder": "handouts",
+      "pages": 2,
+      "used_for": "Print the PDF or open the matching HTML; optional details expand on screen.",
+      "print_stage": "Give to participants at the relevant activity"
+    },
+    {
+      "path": "handouts/take-home.html",
+      "title": "A model computes. You check.",
+      "description": "Take away a one-page mechanism recap and practical verification prompts.",
+      "audience": "Participants",
+      "kind": "HTML",
+      "folder": "handouts",
+      "pages": null,
+      "used_for": "Print the PDF or open the matching HTML; optional details expand on screen.",
+      "print_stage": "Give to participants at the relevant activity"
+    },
+    {
+      "path": "handouts/take-home.pdf",
+      "title": "A model computes. You check.",
+      "description": "Take away a one-page mechanism recap and practical verification prompts.",
+      "audience": "Participants",
+      "kind": "PDF",
+      "folder": "handouts",
+      "pages": 1,
+      "used_for": "Print the PDF or open the matching HTML; optional details expand on screen.",
+      "print_stage": "Give to participants at the relevant activity"
+    },
+    {
+      "path": "index.html",
+      "title": "Instructor starting page",
+      "description": "Plan the workshop, open teaching resources and find the right handouts.",
+      "audience": "Instructors",
+      "kind": "HTML",
+      "folder": "root",
+      "pages": null,
+      "used_for": "Plan the workshop, open teaching resources and find the right handouts.",
+      "print_stage": "Instructor preparation / reference"
+    },
+    {
+      "path": "instructor-guide.pdf",
+      "title": "Complete instructor manual",
+      "description": "Fifteen-page printable guide covering setup, logistics, every activity, worked explanations, fallbacks and 60/90/120-minute routes.",
+      "audience": "Instructor",
+      "kind": "PDF",
+      "folder": "root",
+      "pages": 15,
+      "used_for": "Preparation and facilitator reference.",
+      "print_stage": "Instructor preparation / reference"
+    },
+    {
+      "path": "instructor-keys/completed-cards.html",
+      "title": "Interactive completed first-example key",
+      "description": "Reveal completed cards for debriefing; includes a teacher-only scope note below the five cards.",
+      "audience": "instructors",
+      "kind": "HTML",
+      "folder": "instructor-keys",
+      "pages": null,
+      "used_for": "Reveal completed cards for debriefing; includes a teacher-only scope note below the five cards.",
+      "print_stage": "After participants complete the first example"
+    },
+    {
+      "path": "instructor-keys/completed-cards.pdf",
+      "title": "Completed first-example answer key",
+      "description": "Keep apart from participant cards; refer to each matching numbered page after participants calculate.",
+      "audience": "instructors",
+      "kind": "PDF",
+      "folder": "instructor-keys",
+      "pages": 5,
+      "used_for": "Keep apart from participant cards; refer to each matching numbered page after participants calculate.",
+      "print_stage": "After participants complete the first example"
+    },
+    {
+      "path": "instructor-keys/second-example.html",
+      "title": "Completed second stretch: there was a",
+      "description": "Distribute or show after the first stretch. Compare reuse of saved weights with fresh working calculations and the new training target little. No extra model row is created.",
+      "audience": "instructors",
+      "kind": "HTML",
+      "folder": "instructor-keys",
+      "pages": null,
+      "used_for": "Distribute or show after the first stretch. Compare reuse of saved weights with fresh working calculations and the new training target little. No extra model row is created.",
+      "print_stage": "After participants complete the first example"
+    },
+    {
+      "path": "instructor-keys/second-example.pdf",
+      "title": "Completed second stretch: there was a",
+      "description": "Distribute or show after the first stretch. Compare reuse of saved weights with fresh working calculations and the new training target little. No extra model row is created.",
+      "audience": "instructors",
+      "kind": "PDF",
+      "folder": "instructor-keys",
+      "pages": 1,
+      "used_for": "Distribute or show after the first stretch. Compare reuse of saved weights with fresh working calculations and the new training target little. No extra model row is created.",
+      "print_stage": "After participants complete the first example"
+    },
+    {
+      "path": "participant/card-1.pdf",
+      "title": "Card 1: Start with saved model numbers",
+      "description": "Use in sequence with the first-example calculator and the instructor walkthrough.",
+      "audience": "participants",
+      "kind": "PDF",
+      "folder": "participant",
+      "pages": 1,
+      "used_for": "Use in sequence with the first-example calculator and the instructor walkthrough.",
+      "print_stage": "Give to participants at the relevant activity"
+    },
+    {
+      "path": "participant/card-2.pdf",
+      "title": "Card 2: Calculate attention and mix",
+      "description": "Use in sequence with the first-example calculator and the instructor walkthrough.",
+      "audience": "participants",
+      "kind": "PDF",
+      "folder": "participant",
+      "pages": 1,
+      "used_for": "Use in sequence with the first-example calculator and the instructor walkthrough.",
+      "print_stage": "Give to participants at the relevant activity"
+    },
+    {
+      "path": "participant/card-3.pdf",
+      "title": "Card 3: Score possible next tokens",
+      "description": "Use in sequence with the first-example calculator and the instructor walkthrough.",
+      "audience": "participants",
+      "kind": "PDF",
+      "folder": "participant",
+      "pages": 1,
+      "used_for": "Use in sequence with the first-example calculator and the instructor walkthrough.",
+      "print_stage": "Give to participants at the relevant activity"
+    },
+    {
+      "path": "participant/card-4.pdf",
+      "title": "Card 4: Calculate probabilities; then check",
+      "description": "Use in sequence with the first-example calculator and the instructor walkthrough.",
+      "audience": "participants",
+      "kind": "PDF",
+      "folder": "participant",
+      "pages": 1,
+      "used_for": "Use in sequence with the first-example calculator and the instructor walkthrough.",
+      "print_stage": "Give to participants at the relevant activity"
+    },
+    {
+      "path": "participant/card-5.pdf",
+      "title": "Card 5: Adjust and save output weights",
+      "description": "Use in sequence with the first-example calculator and the instructor walkthrough.",
+      "audience": "participants",
+      "kind": "PDF",
+      "folder": "participant",
+      "pages": 1,
+      "used_for": "Use in sequence with the first-example calculator and the instructor walkthrough.",
+      "print_stage": "Give to participants at the relevant activity"
+    },
+    {
+      "path": "participant/cards-1-to-5.pdf",
+      "title": "Five blank model-building cards",
+      "description": "Use in sequence with the first-example calculator and the instructor walkthrough.",
+      "audience": "participants",
+      "kind": "PDF",
+      "folder": "participant",
+      "pages": 5,
+      "used_for": "Use in sequence with the first-example calculator and the instructor walkthrough.",
+      "print_stage": "Give to participants at the relevant activity"
+    },
+    {
+      "path": "participant/cards.html",
+      "title": "Interactive blank model-building cards",
+      "description": "Step through with Previous/Next or keyboard arrows, enter your calculations, and print all five. Browser entries are stored locally; clear them before sharing a device. Correct results remain in the separate instructor key.",
+      "audience": "participants",
+      "kind": "HTML",
+      "folder": "participant",
+      "pages": null,
+      "used_for": "Step through with Previous/Next or keyboard arrows, enter your calculations, and print all five. Browser entries are stored locally; clear them before sharing a device. Correct results remain in the separate instructor key.",
+      "print_stage": "Give to participants at the relevant activity"
+    },
+    {
+      "path": "participant/participant-pack.pdf",
+      "title": "Participant print pack / 13 pages",
+      "description": "Story and cut-outs, five blank cards and essential reference handouts; no completed keys.",
+      "audience": "Participants",
+      "kind": "PDF",
+      "folder": "participant",
+      "pages": 13,
+      "used_for": "Story and cut-outs, five blank cards and essential reference handouts; no completed keys.",
+      "print_stage": "Give to participants at the relevant activity"
+    },
+    {
+      "path": "participant/starting-story.html",
+      "title": "Complete Ben-and-the-vase source story",
+      "description": "Read the complete story on page 1; page 2 supplies cut-out Once/upon/a tokens and a saved-model storage card with blank updated output weights. The TXT file preserves exact original source bytes.",
+      "audience": "participants",
+      "kind": "HTML",
+      "folder": "participant",
+      "pages": null,
+      "used_for": "Read the complete story on page 1; page 2 supplies cut-out Once/upon/a tokens and a saved-model storage card with blank updated output weights. The TXT file preserves exact original source bytes.",
+      "print_stage": "Give to participants at the relevant activity"
+    },
+    {
+      "path": "participant/starting-story.pdf",
+      "title": "Complete Ben-and-the-vase source story",
+      "description": "Read the complete story on page 1; page 2 supplies cut-out Once/upon/a tokens and a saved-model storage card with blank updated output weights. The TXT file preserves exact original source bytes.",
+      "audience": "participants",
+      "kind": "PDF",
+      "folder": "participant",
+      "pages": 2,
+      "used_for": "Read the complete story on page 1; page 2 supplies cut-out Once/upon/a tokens and a saved-model storage card with blank updated output weights. The TXT file preserves exact original source bytes.",
+      "print_stage": "Give to participants at the relevant activity"
+    },
+    {
+      "path": "participant/starting-story.txt",
+      "title": "Complete Ben-and-the-vase source story",
+      "description": "Read the complete story on page 1; page 2 supplies cut-out Once/upon/a tokens and a saved-model storage card with blank updated output weights. The TXT file preserves exact original source bytes.",
+      "audience": "participants",
+      "kind": "TXT",
+      "folder": "participant",
+      "pages": null,
+      "used_for": "Read the complete story on page 1; page 2 supplies cut-out Once/upon/a tokens and a saved-model storage card with blank updated output weights. The TXT file preserves exact original source bytes.",
+      "print_stage": "Give to participants at the relevant activity"
+    },
+    {
+      "path": "planning/90-minute-agenda.html",
+      "title": "90-minute instructor agenda",
+      "description": "One-page 90-minute workshop agenda, with 60/120-minute alternatives and time-saving priorities.",
+      "audience": "Instructor",
+      "kind": "HTML",
+      "folder": "planning",
+      "pages": null,
+      "used_for": "Keep beside the teaching computer.",
+      "print_stage": "Instructor preparation / reference"
+    },
+    {
+      "path": "planning/90-minute-agenda.pdf",
+      "title": "90-minute instructor agenda",
+      "description": "One-page 90-minute workshop agenda, with 60/120-minute alternatives and time-saving priorities.",
+      "audience": "Instructor",
+      "kind": "PDF",
+      "folder": "planning",
+      "pages": 1,
+      "used_for": "Keep beside the teaching computer.",
+      "print_stage": "Instructor preparation / reference"
+    },
+    {
+      "path": "planning/invitation.txt",
+      "title": "Workshop invitation text",
+      "description": "Adapt the date, location and laptop request, then send through your usual channel.",
+      "audience": "Instructors",
+      "kind": "TXT",
+      "folder": "planning",
+      "pages": null,
+      "used_for": "Adapt the date, location and laptop request, then send through your usual channel.",
+      "print_stage": "Instructor preparation / reference"
+    },
+    {
+      "path": "planning/preparation-checklist.html",
+      "title": "Preparation checklist",
+      "description": "Two-page staged preparation and on-the-day checklist; HTML checkboxes are saved in this browser.",
+      "audience": "Instructor",
+      "kind": "HTML",
+      "folder": "planning",
+      "pages": null,
+      "used_for": "Use before and on the day.",
+      "print_stage": "Instructor preparation / reference"
+    },
+    {
+      "path": "planning/preparation-checklist.pdf",
+      "title": "Preparation checklist",
+      "description": "Two-page staged preparation and on-the-day checklist; HTML checkboxes are saved in this browser.",
+      "audience": "Instructor",
+      "kind": "PDF",
+      "folder": "planning",
+      "pages": 2,
+      "used_for": "Use before and on the day.",
+      "print_stage": "Instructor preparation / reference"
+    },
+    {
+      "path": "planning/printing-and-packing.html",
+      "title": "Printing and packing sheet",
+      "description": "One-page printing quantities, pack order, access resources and supplies checklist.",
+      "audience": "Instructor",
+      "kind": "HTML",
+      "folder": "planning",
+      "pages": null,
+      "used_for": "Print and assemble materials.",
+      "print_stage": "Instructor preparation / reference"
+    },
+    {
+      "path": "planning/printing-and-packing.pdf",
+      "title": "Printing and packing sheet",
+      "description": "One-page printing quantities, pack order, access resources and supplies checklist.",
+      "audience": "Instructor",
+      "kind": "PDF",
+      "folder": "planning",
+      "pages": 1,
+      "used_for": "Print and assemble materials.",
+      "print_stage": "Instructor preparation / reference"
+    },
+    {
+      "path": "planning/troubleshooting.html",
+      "title": "Troubleshooting: numbers and explanations",
+      "description": "Two-page practical response guide for numerical confusion, app access, slow generation, accessibility and limited time.",
+      "audience": "Instructor",
+      "kind": "HTML",
+      "folder": "planning",
+      "pages": null,
+      "used_for": "Resolve confusion or switch to the offline route.",
+      "print_stage": "Instructor preparation / reference"
+    },
+    {
+      "path": "planning/troubleshooting.pdf",
+      "title": "Troubleshooting: numbers and explanations",
+      "description": "Two-page practical response guide for numerical confusion, app access, slow generation, accessibility and limited time.",
+      "audience": "Instructor",
+      "kind": "PDF",
+      "folder": "planning",
+      "pages": 2,
+      "used_for": "Resolve confusion or switch to the offline route.",
+      "print_stage": "Instructor preparation / reference"
+    },
+    {
+      "path": "references/CREDITS.txt",
+      "title": "Teaching sources and credits",
+      "description": "Source acknowledgements for the story, models and visual inspiration.",
+      "audience": "Instructors",
+      "kind": "TXT",
+      "folder": "references",
+      "pages": null,
+      "used_for": "Source acknowledgements for the story, models and visual inspiration.",
+      "print_stage": "Instructor preparation / reference"
+    },
+    {
+      "path": "references/app-setup.html",
+      "title": "App access and fallback plan",
+      "description": "Prepare a working app URL, test participant access and choose an offline fallback.",
+      "audience": "Instructors",
+      "kind": "HTML",
+      "folder": "references",
+      "pages": null,
+      "used_for": "Prepare a working app URL, test participant access and choose an offline fallback.",
+      "print_stage": "Instructor preparation / reference"
+    },
+    {
+      "path": "references/interactive-bridge.html",
+      "title": "Recorded bridge: paper to model numbers",
+      "description": "Inspect saved patterns and calculated values for three recorded inputs and different heads/layers.",
+      "audience": "Instructors and participants",
+      "kind": "HTML",
+      "folder": "references",
+      "pages": null,
+      "used_for": "Inspect saved patterns and calculated values for three recorded inputs and different heads/layers.",
+      "print_stage": "Instructor preparation / reference"
+    },
+    {
+      "path": "tools/calculators.html",
+      "title": "Two-tab workshop calculator",
+      "description": "Use the first tab for the three-candidate activity; the second uses the full-story saved model.",
+      "audience": "Everyone",
+      "kind": "HTML",
+      "folder": "tools",
+      "pages": null,
+      "used_for": "Use the first tab for the three-candidate activity; the second uses the full-story saved model.",
+      "print_stage": "Instructor preparation / reference"
+    },
+    {
+      "path": "tools/first-example-calculator.html",
+      "title": "First-example calculator / direct link",
+      "description": "Enter matching or candidate scores for the five activity cards.",
+      "audience": "Everyone",
+      "kind": "HTML",
+      "folder": "tools",
+      "pages": null,
+      "used_for": "Enter matching or candidate scores for the five activity cards.",
+      "print_stage": "Instructor preparation / reference"
+    },
+    {
+      "path": "tools/full-story-calculator.html",
+      "title": "Full-story inference calculator / direct link",
+      "description": "Explore the fixed 93-piece paper model after the first example.",
+      "audience": "Everyone",
+      "kind": "HTML",
+      "folder": "tools",
+      "pages": null,
+      "used_for": "Explore the fixed 93-piece paper model after the first example.",
+      "print_stage": "Instructor preparation / reference"
+    },
+    {
+      "path": "tools/sampling-lab.html",
+      "title": "Temperature and seed activity",
+      "description": "Guide the prepared highest-score, repeated-seed and changed-seed comparisons.",
+      "audience": "Everyone",
+      "kind": "HTML",
+      "folder": "tools",
+      "pages": null,
+      "used_for": "Guide the prepared highest-score, repeated-seed and changed-seed comparisons.",
+      "print_stage": "Instructor preparation / reference"
+    }
+  ],
+  "folders": [
+    {
+      "path": "participant/",
+      "description": "Blank activity cards, complete story, cut-outs and the assembled participant print pack."
+    },
+    {
+      "path": "instructor-keys/",
+      "description": "Completed calculations. Keep separate until participants finish the corresponding activity."
+    },
+    {
+      "path": "planning/",
+      "description": "Schedules, preparation, printing quantities, invitation text and troubleshooting."
+    },
+    {
+      "path": "handouts/",
+      "description": "Short teaching references and take-home sheets."
+    },
+    {
+      "path": "tools/",
+      "description": "Offline calculators and the guided temperature/seed activity."
+    },
+    {
+      "path": "references/",
+      "description": "Recorded model-number bridge, simple app-access guidance and source credits."
+    },
+    {
+      "path": "assets/",
+      "description": "Page styles and the resource list used by this guide."
+    }
+  ]
+}

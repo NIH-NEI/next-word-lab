@@ -1,0 +1,100 @@
+[
+  {
+    "id": "P01",
+    "original_name": "1-s2.0-S0896841103001434-main.pdf",
+    "sha256": "5b164e539b5633bb2686f519ef48c3960d7a5e4828dafb726365d97c9fe4b981",
+    "bytes": 397257,
+    "pages": 10
+  },
+  {
+    "id": "P02",
+    "original_name": "7g1103004805.pdf",
+    "sha256": "912b249d8d2033a6d478fb529ce8c9acc760c87ba70d306dd236d646f29ad3d2",
+    "bytes": 325090,
+    "pages": 8
+  },
+  {
+    "id": "P03",
+    "original_name": "2314.pdf",
+    "sha256": "f2655d41a12d922e63c1a46b705b1e11e150f41e4562901a98d21b9ff2cc2e45",
+    "bytes": 481803,
+    "pages": 7
+  },
+  {
+    "id": "P04",
+    "original_name": "Experimental Autoimmune Uveoretinitis in the Rat and Mouse - Caspi - 2003 - Current Protocols in Immunology - Wiley Online Library.pdf",
+    "sha256": "73bdf40c327ca5fa4b5464ae74a1c5d8e37d9f801006254c0d32484b8f969cde",
+    "bytes": 1558790,
+    "pages": 36
+  },
+  {
+    "id": "P05",
+    "original_name": "JCI0315155.pdf",
+    "sha256": "ef28262fccb3243f0b2af8e498d9479a5defb90c8f70a9c65a007c43037d7d82",
+    "bytes": 849164,
+    "pages": 10
+  },
+  {
+    "id": "P06",
+    "original_name": "IR_27_2-3_149.pdf",
+    "sha256": "4fdf0805dded1802ece73486ca6f7524ef6a7a381af3ca3cf413597c0a157ad2",
+    "bytes": 99190,
+    "pages": 11
+  },
+  {
+    "id": "P07",
+    "original_name": "jlb0057.pdf",
+    "sha256": "f93b390abbf7dca641c0e1539090a39ada6ae2eba24443183cd564e7abd830da",
+    "bytes": 360984,
+    "pages": 8
+  },
+  {
+    "id": "P08",
+    "original_name": "1-s2.0-S0165572802002035-main.pdf",
+    "sha256": "4fa3b0c80f711d249375bb49ca1b837f95f3e21531fe25aed2a3b29760b50bbc",
+    "bytes": 217728,
+    "pages": 8
+  },
+  {
+    "id": "P09",
+    "original_name": "TH1 AND TH2 RESPONSES IN PATHOGENESIS AND REGULATION OF EXPERIMENTAL AUTOIMMUNE UVEORETINITIS.pdf",
+    "sha256": "efc8054ee837ef609bc6413a16807d419b3711d9fd327e9deb397c2647df4f0e",
+    "bytes": 295700,
+    "pages": 13
+  },
+  {
+    "id": "P10",
+    "original_name": "GENETIC CONTROL OF SUSCEPTIBILITY IN CLINICAL AND EXPERIMENTAL UVEITIS.pdf",
+    "sha256": "d499c344ebd71cf5937f57854d425c7736f205a75f358ed8042eadbec980cbe0",
+    "bytes": 343837,
+    "pages": 23
+  },
+  {
+    "id": "P11",
+    "original_name": "nihms-2011526.pdf",
+    "sha256": "fa54a95861db233802e276bc3bf8875372d94551826a89cb3e22d11804c58f8e",
+    "bytes": 1299837,
+    "pages": 15
+  },
+  {
+    "id": "P12",
+    "original_name": "nihms520450.pdf",
+    "sha256": "54efbf6bbf36fba482af9011151f3da14e3984b9133a6c0363cdca7b54aff300",
+    "bytes": 1125450,
+    "pages": 28
+  },
+  {
+    "id": "P13",
+    "original_name": "The mouse as a model of experimental autoimmune uveoretinitis  EAU .pdf",
+    "sha256": "47e4798c4b3edae19545370c55d2a0015369a472ee3815cce714c16038f4bf0d",
+    "bytes": 814991,
+    "pages": 7
+  },
+  {
+    "id": "P14",
+    "original_name": "nihms139829.pdf",
+    "sha256": "a141ff0b02a6bbb00d03f125842c5d1798fe97eaf136e166a30ccb801693099f",
+    "bytes": 250247,
+    "pages": 9
+  }
+]

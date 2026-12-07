@@ -1,0 +1,923 @@
+{
+  "status": "Preserved pre-revision source candidates; exact pilot-delivery correspondence requires author confirmation.",
+  "originals_outside_repository_modified": false,
+  "original_pdfs_byte_identical": 27,
+  "records": [
+    {
+      "path": "index.html",
+      "original_sha256": "aaa414d0d280932c57c12073eb60a7e31936829920da3511f199cae726b63bd4",
+      "public_sha256": "37ca576d54c8b75c609bb321139c4349f112b3905ca63d09ab3c1727ec415b5f",
+      "modified_for_portability": true
+    },
+    {
+      "path": "paper-transformer-current/.DS_Store",
+      "original_sha256": "7e8c895f49037e321d7a7571b686f7538da084f201c1eb70019535e6124c6a35",
+      "public_sha256": "7e8c895f49037e321d7a7571b686f7538da084f201c1eb70019535e6124c6a35",
+      "modified_for_portability": false
+    },
+    {
+      "path": "paper-transformer-current/README.txt",
+      "original_sha256": "79a329e7170e8f5e39d45093bea8c2dfa76129f2a6968f659c240112c6c35405",
+      "public_sha256": "79a329e7170e8f5e39d45093bea8c2dfa76129f2a6968f659c240112c6c35405",
+      "modified_for_portability": false
+    },
+    {
+      "path": "paper-transformer-current/bridge/01_extract_tiny.py",
+      "original_sha256": "2815c7b07f566b0cc71697ccd98dc81e0795c73182be545214c30c406443053b",
+      "public_sha256": "8eb8d9abcec80f2b56cffa33d45b362bf1cce247d8b0908832fef76935118f83",
+      "modified_for_portability": true
+    },
+    {
+      "path": "paper-transformer-current/bridge/02_extract_larger.py",
+      "original_sha256": "e6b092aef5ca056875d2aa467b4db6b4d0de1e3174f46244b60b5ea0f0a2e4b9",
+      "public_sha256": "f86cfa5cd5339e787b9c8e9fc15e32e6c6ee4c6cec65da6f1a8445a1a1b2fdc8",
+      "modified_for_portability": true
+    },
+    {
+      "path": "paper-transformer-current/bridge/03_build_bridge.py",
+      "original_sha256": "362d47ffbb5abb67958d030f498dbb70b6c2081edad4ae6617f38482697a71c6",
+      "public_sha256": "362d47ffbb5abb67958d030f498dbb70b6c2081edad4ae6617f38482697a71c6",
+      "modified_for_portability": false
+    },
+    {
+      "path": "paper-transformer-current/bridge/04_validate_bridge.py",
+      "original_sha256": "94715f8c90794b352eb2bc91f8f79f825988f44e2708f95e2e9584a546fa0c26",
+      "public_sha256": "94715f8c90794b352eb2bc91f8f79f825988f44e2708f95e2e9584a546fa0c26",
+      "modified_for_portability": false
+    },
+    {
+      "path": "paper-transformer-current/bridge/05_build_visual_pdf.py",
+      "original_sha256": "934ae2527fc60aa82c74693f7bcd0a77e0baa82a011d9e5ea71c8f4705b66934",
+      "public_sha256": "934ae2527fc60aa82c74693f7bcd0a77e0baa82a011d9e5ea71c8f4705b66934",
+      "modified_for_portability": false
+    },
+    {
+      "path": "paper-transformer-current/bridge/README.txt",
+      "original_sha256": "94d82d44bc15135fc23f34faa79694957ec6c6838c3d080b673364f17731c77d",
+      "public_sha256": "ff5848c98011a6e0f9b47ea99060af71e95680c3cca26c784b32b3e489799436",
+      "modified_for_portability": true
+    },
+    {
+      "path": "paper-transformer-current/bridge/bridge.js",
+      "original_sha256": "488b85094211b715891ae27a6c4e31fbb560fedbf87b1b2d0a170ab90e5dee6c",
+      "public_sha256": "488b85094211b715891ae27a6c4e31fbb560fedbf87b1b2d0a170ab90e5dee6c",
+      "modified_for_portability": false
+    },
+    {
+      "path": "paper-transformer-current/bridge/bridge_template.html",
+      "original_sha256": "afdec8a642d787f6ffbdf696aec3ed1f4d0e3a9ca6f9c6cf479a77e1fafebca9",
+      "public_sha256": "afdec8a642d787f6ffbdf696aec3ed1f4d0e3a9ca6f9c6cf479a77e1fafebca9",
+      "modified_for_portability": false
+    },
+    {
+      "path": "paper-transformer-current/bridge/dom-controls.json",
+      "original_sha256": "62b2190971ec907a90669fe66a0272a2992327df7a254e6dc97fc3110c3dc232",
+      "public_sha256": "62b2190971ec907a90669fe66a0272a2992327df7a254e6dc97fc3110c3dc232",
+      "modified_for_portability": false
+    },
+    {
+      "path": "paper-transformer-current/bridge/index.html",
+      "original_sha256": "bc0bd1f4a6e66d8cdbf28ef6f3d928350d58b968feab88cb236e79c41e46b991",
+      "public_sha256": "bc0bd1f4a6e66d8cdbf28ef6f3d928350d58b968feab88cb236e79c41e46b991",
+      "modified_for_portability": false
+    },
+    {
+      "path": "paper-transformer-current/bridge/larger-recordings.json",
+      "original_sha256": "f8752c827a8d65b224b419ff65b7859d1733421a33f6e5d75fa74dcc19e5153f",
+      "public_sha256": "f8752c827a8d65b224b419ff65b7859d1733421a33f6e5d75fa74dcc19e5153f",
+      "modified_for_portability": false
+    },
+    {
+      "path": "paper-transformer-current/bridge/paper-to-transformer-visual-bridge.pdf",
+      "original_sha256": "230d67c5e1112013b249a2e8504757d5bf75867e281c6851a7e9724dc3b96485",
+      "public_sha256": "230d67c5e1112013b249a2e8504757d5bf75867e281c6851a7e9724dc3b96485",
+      "modified_for_portability": false
+    },
+    {
+      "path": "paper-transformer-current/bridge/source-content.txt",
+      "original_sha256": "9b8ed4c66730f271118f8d7fd59c16e96e8ed10a6c991cfb1be6ad6ba777f6c7",
+      "public_sha256": "9b8ed4c66730f271118f8d7fd59c16e96e8ed10a6c991cfb1be6ad6ba777f6c7",
+      "modified_for_portability": false
+    },
+    {
+      "path": "paper-transformer-current/bridge/test_bridge.cjs",
+      "original_sha256": "e9b176a008e54f7726fba734be4dfec80a94f6b177d2de33e0de83062800e36a",
+      "public_sha256": "e9b176a008e54f7726fba734be4dfec80a94f6b177d2de33e0de83062800e36a",
+      "modified_for_portability": false
+    },
+    {
+      "path": "paper-transformer-current/bridge/tiny-recordings.json",
+      "original_sha256": "59a4a8dc62978c017c77b44e9b9af4c0a9e4d5a6fadf831a992b41520c72f6cd",
+      "public_sha256": "59a4a8dc62978c017c77b44e9b9af4c0a9e4d5a6fadf831a992b41520c72f6cd",
+      "modified_for_portability": false
+    },
+    {
+      "path": "paper-transformer-current/build_walkthrough.py",
+      "original_sha256": "0ddf5f8830f7c4a34530dc59b6ded48c38211020cc2e332289e6361feeb3accf",
+      "public_sha256": "0ddf5f8830f7c4a34530dc59b6ded48c38211020cc2e332289e6361feeb3accf",
+      "modified_for_portability": false
+    },
+    {
+      "path": "paper-transformer-current/dom-test-input.json",
+      "original_sha256": "c61da4f4cbee6fec7b6c1ca7a6f7362c2cb4b1f52ea67fad193f83e1fa5f4fed",
+      "public_sha256": "c61da4f4cbee6fec7b6c1ca7a6f7362c2cb4b1f52ea67fad193f83e1fa5f4fed",
+      "modified_for_portability": false
+    },
+    {
+      "path": "paper-transformer-current/index.html",
+      "original_sha256": "8a11d01ef675e9cf8e515d9996d22489f521f35992fa77350e1f84716c99650e",
+      "public_sha256": "8a11d01ef675e9cf8e515d9996d22489f521f35992fa77350e1f84716c99650e",
+      "modified_for_portability": false
+    },
+    {
+      "path": "paper-transformer-current/model-empty.bin",
+      "original_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "public_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "modified_for_portability": false
+    },
+    {
+      "path": "paper-transformer-current/paper-model-after-first-update.json",
+      "original_sha256": "958ee102a696d29f1fe2dbf81469079f2c784390746fd639cce2cf1a16ee10fd",
+      "public_sha256": "958ee102a696d29f1fe2dbf81469079f2c784390746fd639cce2cf1a16ee10fd",
+      "modified_for_portability": false
+    },
+    {
+      "path": "paper-transformer-current/test_walkthrough.cjs",
+      "original_sha256": "f843d9be7c2be452567bf63bef395f860a4ab914fe80e033ff078cec43b86b0a",
+      "public_sha256": "f843d9be7c2be452567bf63bef395f860a4ab914fe80e033ff078cec43b86b0a",
+      "modified_for_portability": false
+    },
+    {
+      "path": "paper-transformer-current/validation.json",
+      "original_sha256": "1f70d178eabd98107b55b3107f17319ec202bd47d5f6d3b24ab6e5ca9b8c66cd",
+      "public_sha256": "1f70d178eabd98107b55b3107f17319ec202bd47d5f6d3b24ab6e5ca9b8c66cd",
+      "modified_for_portability": false
+    },
+    {
+      "path": "paper-transformer-current/walkthrough.js",
+      "original_sha256": "99274ed4f929a655d0559f5ac22aa5d8149fa1cf6d14826538986af6360db14b",
+      "public_sha256": "99274ed4f929a655d0559f5ac22aa5d8149fa1cf6d14826538986af6360db14b",
+      "modified_for_portability": false
+    },
+    {
+      "path": "portability-validation.json",
+      "original_sha256": null,
+      "public_sha256": "28b2ff5358a2fbb9fb4815269f1e472d280ba91d174ef0935afb8d8358b08c08",
+      "modified_for_portability": false
+    },
+    {
+      "path": "workshop-evaluation/annotated-rationale-source.txt",
+      "original_sha256": "e7ff87778c8401f222008ec3deca8dbd623ca9f4f57cb099f925231b56e2d4d5",
+      "public_sha256": "e7ff87778c8401f222008ec3deca8dbd623ca9f4f57cb099f925231b56e2d4d5",
+      "modified_for_portability": false
+    },
+    {
+      "path": "workshop-evaluation/annotated-rationale-validation.json",
+      "original_sha256": "62045f02d92792081d764225fa4a6904fc792d78488d13dba48d15da3f361a0c",
+      "public_sha256": "62045f02d92792081d764225fa4a6904fc792d78488d13dba48d15da3f361a0c",
+      "modified_for_portability": false
+    },
+    {
+      "path": "workshop-evaluation/build_annotated_rationale.py",
+      "original_sha256": "036af75b9352c384890973f1950d1ac4c2a7f60aac686c9ec9f824d4cdb9bd36",
+      "public_sha256": "036af75b9352c384890973f1950d1ac4c2a7f60aac686c9ec9f824d4cdb9bd36",
+      "modified_for_portability": false
+    },
+    {
+      "path": "workshop-evaluation/build_questionnaire.py",
+      "original_sha256": "b05038a2e2fb6c374b83eba970c629b4950783c1b4adc2fb6b964e29a4c94f4b",
+      "public_sha256": "b05038a2e2fb6c374b83eba970c629b4950783c1b4adc2fb6b964e29a4c94f4b",
+      "modified_for_portability": false
+    },
+    {
+      "path": "workshop-evaluation/questionnaire-annotated-rationale.pdf",
+      "original_sha256": "d60a885b1af2716746262cd1289b49be856ffc02e259ea68c94bab4fae6f61a5",
+      "public_sha256": "d60a885b1af2716746262cd1289b49be856ffc02e259ea68c94bab4fae6f61a5",
+      "modified_for_portability": false
+    },
+    {
+      "path": "workshop-evaluation/revised-questionnaire-source.txt",
+      "original_sha256": "06fd4fc4f6bd1ad632aead9e583eae872880eead53c181c616b5836f8c5ad6e3",
+      "public_sha256": "06fd4fc4f6bd1ad632aead9e583eae872880eead53c181c616b5836f8c5ad6e3",
+      "modified_for_portability": false
+    },
+    {
+      "path": "workshop-evaluation/revised-questionnaire-validation.json",
+      "original_sha256": "c71af5a0b95fdeba4d1e30b0ec1dc2a207ef8d088986bb8ef806c7f254176ad7",
+      "public_sha256": "c71af5a0b95fdeba4d1e30b0ec1dc2a207ef8d088986bb8ef806c7f254176ad7",
+      "modified_for_portability": false
+    },
+    {
+      "path": "workshop-evaluation/workshop-questionnaire.pdf",
+      "original_sha256": "798a6fd9bb93d62851ae55d40859149d8642ef12fdd17ec021512da1bea28e0c",
+      "public_sha256": "798a6fd9bb93d62851ae55d40859149d8642ef12fdd17ec021512da1bea28e0c",
+      "modified_for_portability": false
+    },
+    {
+      "path": "workshop-full-story/README.txt",
+      "original_sha256": "2a809b5de876061a69ce35f6d7a466e796c03ff75d6611e789dd4c5b0dde9b6e",
+      "public_sha256": "2a809b5de876061a69ce35f6d7a466e796c03ff75d6611e789dd4c5b0dde9b6e",
+      "modified_for_portability": false
+    },
+    {
+      "path": "workshop-full-story/all-story-stretches.pdf",
+      "original_sha256": "ed9157e01a0a8c07f314f54fff15be501ea34a55e7534c030d2b5a3a900dd021",
+      "public_sha256": "ed9157e01a0a8c07f314f54fff15be501ea34a55e7534c030d2b5a3a900dd021",
+      "modified_for_portability": false
+    },
+    {
+      "path": "workshop-full-story/all-tasks.csv",
+      "original_sha256": "85f06dee525b9b85a9b793c0a3fe9cd7c389e7a406a7c689d1be2d5e9156a70e",
+      "public_sha256": "85f06dee525b9b85a9b793c0a3fe9cd7c389e7a406a7c689d1be2d5e9156a70e",
+      "modified_for_portability": false
+    },
+    {
+      "path": "workshop-full-story/build_full_story.py",
+      "original_sha256": "85aeb861db24fe9c39ea49317bf8c025fb24402f63dfffdb061fbebb2aed34b0",
+      "public_sha256": "11282fc55e52fd6df8c3a58c57b0891ff22374e3525ed1f0c770d57d0c728704",
+      "modified_for_portability": true
+    },
+    {
+      "path": "workshop-full-story/calculator-preview.png",
+      "original_sha256": "aa41864c984758d55f85b178efdbe5410d40bca85aa8950f261b901d42fd59fd",
+      "public_sha256": "aa41864c984758d55f85b178efdbe5410d40bca85aa8950f261b901d42fd59fd",
+      "modified_for_portability": false
+    },
+    {
+      "path": "workshop-full-story/final-model-card.pdf",
+      "original_sha256": "42bd81ae9c49de8908102831ed226b266c39891d4ca8982258b3d12b099604e3",
+      "public_sha256": "42bd81ae9c49de8908102831ed226b266c39891d4ca8982258b3d12b099604e3",
+      "modified_for_portability": false
+    },
+    {
+      "path": "workshop-full-story/index.html",
+      "original_sha256": "d231e009f5be34ebd14be69738efca69d537d76ae2a5e8fc7ad4ae072ad97aef",
+      "public_sha256": "d231e009f5be34ebd14be69738efca69d537d76ae2a5e8fc7ad4ae072ad97aef",
+      "modified_for_portability": false
+    },
+    {
+      "path": "workshop-full-story/model-final.json",
+      "original_sha256": "902cd78aa002cb57ccc3d40e52b284c667ea5a3595efe19fb3a28bb2268616c7",
+      "public_sha256": "902cd78aa002cb57ccc3d40e52b284c667ea5a3595efe19fb3a28bb2268616c7",
+      "modified_for_portability": false
+    },
+    {
+      "path": "workshop-full-story/model-initial.json",
+      "original_sha256": "9246346c215940bcb3f763598a7f826bffbf42c12959d5c544c53a286cc82467",
+      "public_sha256": "9246346c215940bcb3f763598a7f826bffbf42c12959d5c544c53a286cc82467",
+      "modified_for_portability": false
+    },
+    {
+      "path": "workshop-full-story/model-preview.png",
+      "original_sha256": "6dd6bd998e909a437408fdbcdc0cd926fb318d8bfdf9c72f7afd9e8148323258",
+      "public_sha256": "6dd6bd998e909a437408fdbcdc0cd926fb318d8bfdf9c72f7afd9e8148323258",
+      "modified_for_portability": false
+    },
+    {
+      "path": "workshop-full-story/story.txt",
+      "original_sha256": "bafd57257510aad74003e95b61289c7b4e1442abb059f4ff06c5ebb377277992",
+      "public_sha256": "bafd57257510aad74003e95b61289c7b4e1442abb059f4ff06c5ebb377277992",
+      "modified_for_portability": false
+    },
+    {
+      "path": "workshop-full-story/tasks-preview.png",
+      "original_sha256": "1a8dae015649de75ff466ba292f0cf6eaa03a20c74d5fc040d127c0d05150b60",
+      "public_sha256": "1a8dae015649de75ff466ba292f0cf6eaa03a20c74d5fc040d127c0d05150b60",
+      "modified_for_portability": false
+    },
+    {
+      "path": "workshop-full-story/training-record.json",
+      "original_sha256": "90ace5c22d7e56a55c7d1ecde36df05431b9f167e83b5d42714e208e0a7c2a57",
+      "public_sha256": "90ace5c22d7e56a55c7d1ecde36df05431b9f167e83b5d42714e208e0a7c2a57",
+      "modified_for_portability": false
+    },
+    {
+      "path": "workshop-full-story/validation.json",
+      "original_sha256": "95728a2c6482c347b0467ecec46eec221f8c524c54821de859aa7646671b7e0c",
+      "public_sha256": "95728a2c6482c347b0467ecec46eec221f8c524c54821de859aa7646671b7e0c",
+      "modified_for_portability": false
+    },
+    {
+      "path": "workshop-inference/.DS_Store",
+      "original_sha256": "45c63d1889011fc72e4dffa3c10a34890f349a13baa9a323162d2e2a6046d98f",
+      "public_sha256": "45c63d1889011fc72e4dffa3c10a34890f349a13baa9a323162d2e2a6046d98f",
+      "modified_for_portability": false
+    },
+    {
+      "path": "workshop-inference/README.txt",
+      "original_sha256": "0b1fb0e7097d9a1566cb98f23b8b7683ea83a2d0d3c06d81674178c2f0865795",
+      "public_sha256": "0b1fb0e7097d9a1566cb98f23b8b7683ea83a2d0d3c06d81674178c2f0865795",
+      "modified_for_portability": false
+    },
+    {
+      "path": "workshop-inference/answers.json",
+      "original_sha256": "9b28c50267aaafec83cb91b2f75ae72fda8b88d53f717707b5fc211d58d3e623",
+      "public_sha256": "9b28c50267aaafec83cb91b2f75ae72fda8b88d53f717707b5fc211d58d3e623",
+      "modified_for_portability": false
+    },
+    {
+      "path": "workshop-inference/ben-came-across-continuation-instructor-key.pdf",
+      "original_sha256": "5a3875f7c87d450c63a94b60068346a7860dc30b1e0590da81c7d5d6f3278b55",
+      "public_sha256": "5a3875f7c87d450c63a94b60068346a7860dc30b1e0590da81c7d5d6f3278b55",
+      "modified_for_portability": false
+    },
+    {
+      "path": "workshop-inference/ben-came-across-continuation-worksheet.pdf",
+      "original_sha256": "67bbeac8a84a4ccee624e05b7a68f955d37475cdb9970f7ab541a79a07113c85",
+      "public_sha256": "67bbeac8a84a4ccee624e05b7a68f955d37475cdb9970f7ab541a79a07113c85",
+      "modified_for_portability": false
+    },
+    {
+      "path": "workshop-inference/ben-came-across-instructor-key.pdf",
+      "original_sha256": "299d3fa14f2413d796e9080e0b48a08b9d0dd8e55a886fd2bf529e2ae2ee1b95",
+      "public_sha256": "299d3fa14f2413d796e9080e0b48a08b9d0dd8e55a886fd2bf529e2ae2ee1b95",
+      "modified_for_portability": false
+    },
+    {
+      "path": "workshop-inference/ben-came-across-worksheet.pdf",
+      "original_sha256": "f1f19adfbb68af6df8e573e3f5b3b293bd968177333fead6aafd90822a29d7d0",
+      "public_sha256": "f1f19adfbb68af6df8e573e3f5b3b293bd968177333fead6aafd90822a29d7d0",
+      "modified_for_portability": false
+    },
+    {
+      "path": "workshop-inference/build_continuation.py",
+      "original_sha256": "0269e72181be58cc9638f575d09bbb7030d467599455e661b1ded6052dd122e4",
+      "public_sha256": "0269e72181be58cc9638f575d09bbb7030d467599455e661b1ded6052dd122e4",
+      "modified_for_portability": false
+    },
+    {
+      "path": "workshop-inference/build_inference.py",
+      "original_sha256": "643ad0c4debdb7eb5eff781792acdfb2f86d8e9164897fa97493e6fd8653178e",
+      "public_sha256": "643ad0c4debdb7eb5eff781792acdfb2f86d8e9164897fa97493e6fd8653178e",
+      "modified_for_portability": false
+    },
+    {
+      "path": "workshop-inference/calculator.html",
+      "original_sha256": "d1ace1a75c91e263279e000df8ab8021f07555ced95e3cc922a79f6aeb5203b3",
+      "public_sha256": "d1ace1a75c91e263279e000df8ab8021f07555ced95e3cc922a79f6aeb5203b3",
+      "modified_for_portability": false
+    },
+    {
+      "path": "workshop-inference/continuation-answers.json",
+      "original_sha256": "0b6d0f5f11d1d4214d036b231c528c7b643161e9c740fd65e04c6b90320e59d6",
+      "public_sha256": "0b6d0f5f11d1d4214d036b231c528c7b643161e9c740fd65e04c6b90320e59d6",
+      "modified_for_portability": false
+    },
+    {
+      "path": "workshop-inference/final-model-card.pdf",
+      "original_sha256": "42bd81ae9c49de8908102831ed226b266c39891d4ca8982258b3d12b099604e3",
+      "public_sha256": "42bd81ae9c49de8908102831ed226b266c39891d4ca8982258b3d12b099604e3",
+      "modified_for_portability": false
+    },
+    {
+      "path": "workshop-inference/first-example-calculator.html",
+      "original_sha256": "2387dd4f409e02d6a72383cd7b8be53fb32db2d8ba6f8f128056255b00709702",
+      "public_sha256": "2387dd4f409e02d6a72383cd7b8be53fb32db2d8ba6f8f128056255b00709702",
+      "modified_for_portability": false
+    },
+    {
+      "path": "workshop-inference/first-example-cards/README.txt",
+      "original_sha256": "7c44b0c59c54db7f956488f793d6455ca8f8095883bde49d167aa7b60795dbc1",
+      "public_sha256": "7c44b0c59c54db7f956488f793d6455ca8f8095883bde49d167aa7b60795dbc1",
+      "modified_for_portability": false
+    },
+    {
+      "path": "workshop-inference/first-example-cards/answers.json",
+      "original_sha256": "2468ecdd2f8732a99a455b7fb9b0e9eb40e65eefb4976fed718bc27ed798d38e",
+      "public_sha256": "2468ecdd2f8732a99a455b7fb9b0e9eb40e65eefb4976fed718bc27ed798d38e",
+      "modified_for_portability": false
+    },
+    {
+      "path": "workshop-inference/first-example-cards/blank-calculation-preview-3.png",
+      "original_sha256": "99497fa10f91947018f4cea9dc470db7e498b71bcc749bc8509db3f170886775",
+      "public_sha256": "99497fa10f91947018f4cea9dc470db7e498b71bcc749bc8509db3f170886775",
+      "modified_for_portability": false
+    },
+    {
+      "path": "workshop-inference/first-example-cards/blank-calculation-preview-4.png",
+      "original_sha256": "dd1eb972d19d14b363d75cfb7f4c3620c4aa650e65e6e94245660fedbc9c6d68",
+      "public_sha256": "dd1eb972d19d14b363d75cfb7f4c3620c4aa650e65e6e94245660fedbc9c6d68",
+      "modified_for_portability": false
+    },
+    {
+      "path": "workshop-inference/first-example-cards/blank-calculation-preview-5.png",
+      "original_sha256": "81771f3fb8c1f9440b032129136a6ec2beb73c9f817a4c5b5bc59d709ca4027e",
+      "public_sha256": "81771f3fb8c1f9440b032129136a6ec2beb73c9f817a4c5b5bc59d709ca4027e",
+      "modified_for_portability": false
+    },
+    {
+      "path": "workshop-inference/first-example-cards/build_cards.py",
+      "original_sha256": "077e70cdc544e7fb1bd2c02b98c3bfc1f4c0e6697f024fde16b74341de90f631",
+      "public_sha256": "077e70cdc544e7fb1bd2c02b98c3bfc1f4c0e6697f024fde16b74341de90f631",
+      "modified_for_portability": false
+    },
+    {
+      "path": "workshop-inference/first-example-cards/build_overview.py",
+      "original_sha256": "8219b41d878c82ea70a67f76352e29af690b57f53c9309e886c13af45efb97c5",
+      "public_sha256": "8219b41d878c82ea70a67f76352e29af690b57f53c9309e886c13af45efb97c5",
+      "modified_for_portability": false
+    },
+    {
+      "path": "workshop-inference/first-example-cards/build_score_reference.py",
+      "original_sha256": "55182cffd888c2be3aa06fc790f7fe29adbd0ab2860446adc80284cbfe747c57",
+      "public_sha256": "9a00b0a4ed20289c5aecb3a72b2d89b8021824ba4bb5a4f022e4d4a4d95f25cd",
+      "modified_for_portability": true
+    },
+    {
+      "path": "workshop-inference/first-example-cards/card-preview-1.png",
+      "original_sha256": "c188de7d58910574e3896e45461f7bcef5e11834d8f159e966f70d899c775dd5",
+      "public_sha256": "c188de7d58910574e3896e45461f7bcef5e11834d8f159e966f70d899c775dd5",
+      "modified_for_portability": false
+    },
+    {
+      "path": "workshop-inference/first-example-cards/card-preview-2.png",
+      "original_sha256": "2bcdbb1fd0bc2f05fc5b407a943b8e534cf901a49c27c9670fdfd9ae7e9e3135",
+      "public_sha256": "2bcdbb1fd0bc2f05fc5b407a943b8e534cf901a49c27c9670fdfd9ae7e9e3135",
+      "modified_for_portability": false
+    },
+    {
+      "path": "workshop-inference/first-example-cards/card-preview-3.png",
+      "original_sha256": "8f16e42552d5019f8b4f5570e282ec61f0ea952b1b976a0a0b78c8cc4604258e",
+      "public_sha256": "8f16e42552d5019f8b4f5570e282ec61f0ea952b1b976a0a0b78c8cc4604258e",
+      "modified_for_portability": false
+    },
+    {
+      "path": "workshop-inference/first-example-cards/card-preview-4.png",
+      "original_sha256": "0772032f6cf9f4ad53073f8043980d3eaffb1f9a91618885db660419b893ec1a",
+      "public_sha256": "0772032f6cf9f4ad53073f8043980d3eaffb1f9a91618885db660419b893ec1a",
+      "modified_for_portability": false
+    },
+    {
+      "path": "workshop-inference/first-example-cards/card-preview-5.png",
+      "original_sha256": "607aaa1a3c666a9882470ce4c10893e1d52efb972824e5ad66c86640e12d298e",
+      "public_sha256": "607aaa1a3c666a9882470ce4c10893e1d52efb972824e5ad66c86640e12d298e",
+      "modified_for_portability": false
+    },
+    {
+      "path": "workshop-inference/first-example-cards/first-example-instructor-key.pdf",
+      "original_sha256": "1daa2363b8439e0bfa0f8a602d7156bcea8ecb2a50e3c9fa6d3bbe845bbf492b",
+      "public_sha256": "1daa2363b8439e0bfa0f8a602d7156bcea8ecb2a50e3c9fa6d3bbe845bbf492b",
+      "modified_for_portability": false
+    },
+    {
+      "path": "workshop-inference/first-example-cards/first-example-participant-cards.pdf",
+      "original_sha256": "ea97629fe1a6b091b5bf0d05558f13e4f29a0144a5c295ede03b7953f02f2975",
+      "public_sha256": "ea97629fe1a6b091b5bf0d05558f13e4f29a0144a5c295ede03b7953f02f2975",
+      "modified_for_portability": false
+    },
+    {
+      "path": "workshop-inference/first-example-cards/first-example-with-introduction.pdf",
+      "original_sha256": "46e705d426460ad3e818d27215350aed8fd0c22a3c30a91827698b5eae773608",
+      "public_sha256": "46e705d426460ad3e818d27215350aed8fd0c22a3c30a91827698b5eae773608",
+      "modified_for_portability": false
+    },
+    {
+      "path": "workshop-inference/first-example-cards/index.html",
+      "original_sha256": "4d460cd443f03867a340c170556aafe923ef291b330238317f8e5c562eca6efa",
+      "public_sha256": "4d460cd443f03867a340c170556aafe923ef291b330238317f8e5c562eca6efa",
+      "modified_for_portability": false
+    },
+    {
+      "path": "workshop-inference/first-example-cards/introduction-preview.png",
+      "original_sha256": "ebb7ebfb7ecb1c0502b30029f013a16b8654624863818a823e9b8a31d184cb42",
+      "public_sha256": "ebb7ebfb7ecb1c0502b30029f013a16b8654624863818a823e9b8a31d184cb42",
+      "modified_for_portability": false
+    },
+    {
+      "path": "workshop-inference/first-example-cards/key-preview-1.png",
+      "original_sha256": "4d4521c65a7f2b25b7cf11c118b2f800b0cfd94b55bbf428d8d4f62d8a30faa1",
+      "public_sha256": "4d4521c65a7f2b25b7cf11c118b2f800b0cfd94b55bbf428d8d4f62d8a30faa1",
+      "modified_for_portability": false
+    },
+    {
+      "path": "workshop-inference/first-example-cards/key-preview-2.png",
+      "original_sha256": "2cbfbe71d630b7b6450fc80165feae5b4f601afa16930274768a0913ed0b1e0c",
+      "public_sha256": "2cbfbe71d630b7b6450fc80165feae5b4f601afa16930274768a0913ed0b1e0c",
+      "modified_for_portability": false
+    },
+    {
+      "path": "workshop-inference/first-example-cards/key-preview-3.png",
+      "original_sha256": "2d5acde33e2dc7c6c0d8c048f784004811a0789dd3947b5ff0418d0ab16d6827",
+      "public_sha256": "2d5acde33e2dc7c6c0d8c048f784004811a0789dd3947b5ff0418d0ab16d6827",
+      "modified_for_portability": false
+    },
+    {
+      "path": "workshop-inference/first-example-cards/key-preview-4.png",
+      "original_sha256": "24149f6926e8488aff109f0fd9da49da30f5b9e9d6aa51597c76e77951fa4aa4",
+      "public_sha256": "24149f6926e8488aff109f0fd9da49da30f5b9e9d6aa51597c76e77951fa4aa4",
+      "modified_for_portability": false
+    },
+    {
+      "path": "workshop-inference/first-example-cards/key-preview-5.png",
+      "original_sha256": "eca948f65a8e24968f80b9c334575666af796e5a50f9afc7b7e57426073d5338",
+      "public_sha256": "eca948f65a8e24968f80b9c334575666af796e5a50f9afc7b7e57426073d5338",
+      "modified_for_portability": false
+    },
+    {
+      "path": "workshop-inference/first-example-cards/score-reference-preview.png",
+      "original_sha256": "c1792bfc5d5fea2f95ad221ed3ab2b57aa830f456f1a5c55e9ec17e03ca17fd5",
+      "public_sha256": "c1792bfc5d5fea2f95ad221ed3ab2b57aa830f456f1a5c55e9ec17e03ca17fd5",
+      "modified_for_portability": false
+    },
+    {
+      "path": "workshop-inference/first-example-cards/start-here-model-building.pdf",
+      "original_sha256": "f3ba83a12a14c00fb9e3ccce06f5dbcbf627439e8ba3aad099d1ba4d4c03d422",
+      "public_sha256": "f3ba83a12a14c00fb9e3ccce06f5dbcbf627439e8ba3aad099d1ba4d4c03d422",
+      "modified_for_portability": false
+    },
+    {
+      "path": "workshop-inference/first-example-cards/step-1.pdf",
+      "original_sha256": "b950e93b728d25e161d5a02603d00e78a10313a22d31b96ccaabfa3ebb6328fb",
+      "public_sha256": "b950e93b728d25e161d5a02603d00e78a10313a22d31b96ccaabfa3ebb6328fb",
+      "modified_for_portability": false
+    },
+    {
+      "path": "workshop-inference/first-example-cards/step-2-revised-preview.png",
+      "original_sha256": "d1d4204f9b077e393f6a7bdc3a6d0eb6e14dceff833206b107ae87bfe912128f",
+      "public_sha256": "d1d4204f9b077e393f6a7bdc3a6d0eb6e14dceff833206b107ae87bfe912128f",
+      "modified_for_portability": false
+    },
+    {
+      "path": "workshop-inference/first-example-cards/step-2.pdf",
+      "original_sha256": "abce7ba42d8697ed855a17f2881ab99fb49da16600e00627e932954d1bdd811d",
+      "public_sha256": "abce7ba42d8697ed855a17f2881ab99fb49da16600e00627e932954d1bdd811d",
+      "modified_for_portability": false
+    },
+    {
+      "path": "workshop-inference/first-example-cards/step-3-all-dictionary-scores.csv",
+      "original_sha256": "37cbd9479c6e6a8b63457337ec62883a35607e67f5b46e8594026e278d559169",
+      "public_sha256": "37cbd9479c6e6a8b63457337ec62883a35607e67f5b46e8594026e278d559169",
+      "modified_for_portability": false
+    },
+    {
+      "path": "workshop-inference/first-example-cards/step-3-all-dictionary-scores.json",
+      "original_sha256": "42794b98aba636ca314b01161ffc20d7dabd5439b95b58e88b1a9a7fd180372d",
+      "public_sha256": "84571e7574a8a8c5f754b33f189daba948ba924f50b3e7ebde86b2c346aed6c9",
+      "modified_for_portability": true
+    },
+    {
+      "path": "workshop-inference/first-example-cards/step-3-all-dictionary-scores.pdf",
+      "original_sha256": "45b1ec9db8028b4057abc21676ad085e8be3d01ce300c44c8505d9d3b4cd5767",
+      "public_sha256": "45b1ec9db8028b4057abc21676ad085e8be3d01ce300c44c8505d9d3b4cd5767",
+      "modified_for_portability": false
+    },
+    {
+      "path": "workshop-inference/first-example-cards/step-3-starting-weights.json",
+      "original_sha256": "ce735ee84ef9eb8fbad1dcd0ebb3d0a742f137d201a00287b64f343dee5dd61f",
+      "public_sha256": "ce735ee84ef9eb8fbad1dcd0ebb3d0a742f137d201a00287b64f343dee5dd61f",
+      "modified_for_portability": false
+    },
+    {
+      "path": "workshop-inference/first-example-cards/step-3.pdf",
+      "original_sha256": "faa8c2eabb79fb694d58c270e46a2fbf1ecda59646e85f0a3b2ee7d548e664d5",
+      "public_sha256": "faa8c2eabb79fb694d58c270e46a2fbf1ecda59646e85f0a3b2ee7d548e664d5",
+      "modified_for_portability": false
+    },
+    {
+      "path": "workshop-inference/first-example-cards/step-4.pdf",
+      "original_sha256": "3a690b1d59208afcdc6128ec6530548048b3e97913e4d95225d0d0d2638b6a3a",
+      "public_sha256": "3a690b1d59208afcdc6128ec6530548048b3e97913e4d95225d0d0d2638b6a3a",
+      "modified_for_portability": false
+    },
+    {
+      "path": "workshop-inference/first-example-cards/step-5.pdf",
+      "original_sha256": "b8284d8252643db1359eda14c1a55b30bc2054fe4425c04d09d922be09fdd04c",
+      "public_sha256": "b8284d8252643db1359eda14c1a55b30bc2054fe4425c04d09d922be09fdd04c",
+      "modified_for_portability": false
+    },
+    {
+      "path": "workshop-inference/key-preview.png",
+      "original_sha256": "ed042eed9387b8a39036f56726f8ca2419b40cf3222855ea989e9ecd92b2138c",
+      "public_sha256": "ed042eed9387b8a39036f56726f8ca2419b40cf3222855ea989e9ecd92b2138c",
+      "modified_for_portability": false
+    },
+    {
+      "path": "workshop-inference/model-final.json",
+      "original_sha256": "902cd78aa002cb57ccc3d40e52b284c667ea5a3595efe19fb3a28bb2268616c7",
+      "public_sha256": "902cd78aa002cb57ccc3d40e52b284c667ea5a3595efe19fb3a28bb2268616c7",
+      "modified_for_portability": false
+    },
+    {
+      "path": "workshop-inference/validation.json",
+      "original_sha256": "9a0fe972e79107c5bae880ea95d1792b1527c957340cc3f8a77f20db386b185d",
+      "public_sha256": "9a0fe972e79107c5bae880ea95d1792b1527c957340cc3f8a77f20db386b185d",
+      "modified_for_portability": false
+    },
+    {
+      "path": "workshop-inference/worksheet-preview.png",
+      "original_sha256": "bf73be3d44717e0ed5712a793e41391741a0579bb664f2f2b25c2e19a6aa1bcf",
+      "public_sha256": "bf73be3d44717e0ed5712a793e41391741a0579bb664f2f2b25c2e19a6aa1bcf",
+      "modified_for_portability": false
+    },
+    {
+      "path": "workshop-step-6/README.txt",
+      "original_sha256": "dcdbc7becd520b822c3c64c1e102b894bf6585ee86c619f6d36130fbaed865f0",
+      "public_sha256": "dcdbc7becd520b822c3c64c1e102b894bf6585ee86c619f6d36130fbaed865f0",
+      "modified_for_portability": false
+    },
+    {
+      "path": "workshop-step-6/answers.json",
+      "original_sha256": "6b4f6549e5942faba7ea775325497460c096cef7b56c4dde7558ec6e7e4f9c76",
+      "public_sha256": "6b4f6549e5942faba7ea775325497460c096cef7b56c4dde7558ec6e7e4f9c76",
+      "modified_for_portability": false
+    },
+    {
+      "path": "workshop-step-6/build_first_sheet.py",
+      "original_sha256": "de93433542b5e8400a24023123b80a8e45cd658c2bf356dd95b9ed3420cccef6",
+      "public_sha256": "de93433542b5e8400a24023123b80a8e45cd658c2bf356dd95b9ed3420cccef6",
+      "modified_for_portability": false
+    },
+    {
+      "path": "workshop-step-6/build_sheet.py",
+      "original_sha256": "83b34da9357fba765233cf18e6c683006cdc12e799f3520fc5a640bd2a2f64f4",
+      "public_sha256": "83b34da9357fba765233cf18e6c683006cdc12e799f3520fc5a640bd2a2f64f4",
+      "modified_for_portability": false
+    },
+    {
+      "path": "workshop-step-6/first-stretch-answers.json",
+      "original_sha256": "d653a15059bdb4aa97db30237719593bc6f38ef2d3f57ee6a20b0f73738df5a8",
+      "public_sha256": "d653a15059bdb4aa97db30237719593bc6f38ef2d3f57ee6a20b0f73738df5a8",
+      "modified_for_portability": false
+    },
+    {
+      "path": "workshop-step-6/first-stretch-preview.png",
+      "original_sha256": "21bd47754fe34f6a64dedafc2b599e3b14b30e40b8ad24dc560add6529540dce",
+      "public_sha256": "21bd47754fe34f6a64dedafc2b599e3b14b30e40b8ad24dc560add6529540dce",
+      "modified_for_portability": false
+    },
+    {
+      "path": "workshop-step-6/preview.png",
+      "original_sha256": "e214947b59019b4da76cd4099f36c235147c9e88d2f5d71d60a5390d4a2f7a12",
+      "public_sha256": "e214947b59019b4da76cd4099f36c235147c9e88d2f5d71d60a5390d4a2f7a12",
+      "modified_for_portability": false
+    },
+    {
+      "path": "workshop-step-6/step-5-instructor-key.html",
+      "original_sha256": "80bacf72e23d30c17cd7d72a4c7cf95b560e485a9f27736e024ecd43277880e8",
+      "public_sha256": "80bacf72e23d30c17cd7d72a4c7cf95b560e485a9f27736e024ecd43277880e8",
+      "modified_for_portability": false
+    },
+    {
+      "path": "workshop-step-6/step-5-worksheet.html",
+      "original_sha256": "04d8e969c4b7f8227cc82d86ecbfe290c96bf50369615405b62c8fd1f28b2bf4",
+      "public_sha256": "04d8e969c4b7f8227cc82d86ecbfe290c96bf50369615405b62c8fd1f28b2bf4",
+      "modified_for_portability": false
+    },
+    {
+      "path": "workshop-step-6/step-6-instructor-key.html",
+      "original_sha256": "33639fddb9e3f0d595a802b492999131de94bce07af1bda0f58bc3b5c872e950",
+      "public_sha256": "33639fddb9e3f0d595a802b492999131de94bce07af1bda0f58bc3b5c872e950",
+      "modified_for_portability": false
+    },
+    {
+      "path": "workshop-step-6/step-6-worksheet.html",
+      "original_sha256": "d843982fcf027e09aeda4eea370995c8dd02d9ab968d70ee8284134c43aeb042",
+      "public_sha256": "d843982fcf027e09aeda4eea370995c8dd02d9ab968d70ee8284134c43aeb042",
+      "modified_for_portability": false
+    },
+    {
+      "path": "workshop-support/build_agenda.py",
+      "original_sha256": "b54fd98120ed4fe1d04d271d707dc2ce4dee9a485f63e064602965f67b4ab053",
+      "public_sha256": "b54fd98120ed4fe1d04d271d707dc2ce4dee9a485f63e064602965f67b4ab053",
+      "modified_for_portability": false
+    },
+    {
+      "path": "workshop-support/build_support_pack.py",
+      "original_sha256": "2bc8fc63c8ab7999ddf389760291cba19e89451e3450958f4afdddf19d8da574",
+      "public_sha256": "65684a844e73aef1d5c4438c2f9a78fac3993c6598d6c57390168249264675bf",
+      "modified_for_portability": true
+    },
+    {
+      "path": "workshop-support/calendar-invitation.html",
+      "original_sha256": "af996cdb88228e81205f4a7332ffd718a5d9f160f6b891935b9bd9102f597ff0",
+      "public_sha256": "af996cdb88228e81205f4a7332ffd718a5d9f160f6b891935b9bd9102f597ff0",
+      "modified_for_portability": false
+    },
+    {
+      "path": "workshop-support/calendar-invitation.txt",
+      "original_sha256": "1ce326327dd4f6b8681525149b1a57b23b717128a9b34a884207fb23d9078e0a",
+      "public_sha256": "1ce326327dd4f6b8681525149b1a57b23b717128a9b34a884207fb23d9078e0a",
+      "modified_for_portability": false
+    },
+    {
+      "path": "workshop-support/evaluation-recording-template.csv",
+      "original_sha256": "5bd321258a06a2fd7e8fdfeea418563b77f346a136a4024b4461bf05db226f99",
+      "public_sha256": "5bd321258a06a2fd7e8fdfeea418563b77f346a136a4024b4461bf05db226f99",
+      "modified_for_portability": false
+    },
+    {
+      "path": "workshop-support/evaluation-scoring-guide.html",
+      "original_sha256": "46de1928aad0b63f3f4000f495e946b4aebc5f210aa927323c926590fefa5439",
+      "public_sha256": "46de1928aad0b63f3f4000f495e946b4aebc5f210aa927323c926590fefa5439",
+      "modified_for_portability": false
+    },
+    {
+      "path": "workshop-support/evaluation-scoring-guide.pdf",
+      "original_sha256": "6316a4df6f44048e08228d8ce17ad7548e76b6bc1e88701737f266b27f7c4991",
+      "public_sha256": "6316a4df6f44048e08228d8ce17ad7548e76b6bc1e88701737f266b27f7c4991",
+      "modified_for_portability": false
+    },
+    {
+      "path": "workshop-support/index.html",
+      "original_sha256": "eb034b4eab2140639d0402aefbe1cdff4034cf6e4881a4bbfd74158c8e9db94e",
+      "public_sha256": "6a39fde152883895bd71bbb589cd0b404e4e14bc445ad7b075610849a3d02c38",
+      "modified_for_portability": true
+    },
+    {
+      "path": "workshop-support/instructor-agenda.html",
+      "original_sha256": "1f12925042c78050ade9cc95738c7c56e7b0b3a0521977c0994c5d1b79fb435e",
+      "public_sha256": "1f12925042c78050ade9cc95738c7c56e7b0b3a0521977c0994c5d1b79fb435e",
+      "modified_for_portability": false
+    },
+    {
+      "path": "workshop-support/instructor-agenda.pdf",
+      "original_sha256": "ad3d2ecd2c855438cebd9bc76ea3c555e3bc32836c2ed08df6d761a7c974960c",
+      "public_sha256": "ad3d2ecd2c855438cebd9bc76ea3c555e3bc32836c2ed08df6d761a7c974960c",
+      "modified_for_portability": false
+    },
+    {
+      "path": "workshop-support/instructor-run-sheet.html",
+      "original_sha256": "92b8f453172054c69e8125a54282582036f2f7cfcb1a27ce9f0b657f3a77c710",
+      "public_sha256": "92b8f453172054c69e8125a54282582036f2f7cfcb1a27ce9f0b657f3a77c710",
+      "modified_for_portability": false
+    },
+    {
+      "path": "workshop-support/instructor-run-sheet.pdf",
+      "original_sha256": "8ea74e88de25b432141e8647bb4cabda76aa82c21ccfa500169e4ed827587bb6",
+      "public_sha256": "8ea74e88de25b432141e8647bb4cabda76aa82c21ccfa500169e4ed827587bb6",
+      "modified_for_portability": false
+    },
+    {
+      "path": "workshop-support/paper-to-model-bridge.html",
+      "original_sha256": "9fcb6b1ec6ccf0fb2b0f65b01e43a9cbb6dab88cd5e2ac55d833b9002b45dd8f",
+      "public_sha256": "9fcb6b1ec6ccf0fb2b0f65b01e43a9cbb6dab88cd5e2ac55d833b9002b45dd8f",
+      "modified_for_portability": false
+    },
+    {
+      "path": "workshop-support/paper-to-model-bridge.pdf",
+      "original_sha256": "de4f2780696fd9716ed9638ef9aaa97cc206b28435fa351282a646bb6693ceea",
+      "public_sha256": "de4f2780696fd9716ed9638ef9aaa97cc206b28435fa351282a646bb6693ceea",
+      "modified_for_portability": false
+    },
+    {
+      "path": "workshop-support/participant-checklist.html",
+      "original_sha256": "029fade7aebde6351d240562508f314d8bbe64368abcfde01dc22b61c1e14256",
+      "public_sha256": "029fade7aebde6351d240562508f314d8bbe64368abcfde01dc22b61c1e14256",
+      "modified_for_portability": false
+    },
+    {
+      "path": "workshop-support/participant-checklist.pdf",
+      "original_sha256": "65da85375ccab522a9d19e1b5d5cfdfb13a417e04afb4089af4939d7c6adf0f5",
+      "public_sha256": "65da85375ccab522a9d19e1b5d5cfdfb13a417e04afb4089af4939d7c6adf0f5",
+      "modified_for_portability": false
+    },
+    {
+      "path": "workshop-support/participant-take-home.html",
+      "original_sha256": "c5b59a3d976a06699896f03d91d148e1832ed2822a30725ecf83a60a09f4d2e7",
+      "public_sha256": "c5b59a3d976a06699896f03d91d148e1832ed2822a30725ecf83a60a09f4d2e7",
+      "modified_for_portability": false
+    },
+    {
+      "path": "workshop-support/participant-take-home.pdf",
+      "original_sha256": "563062eeceadd801ab1377c3c0872fbd78c1fe8056dd733a6b7b57105ebf6cf5",
+      "public_sha256": "563062eeceadd801ab1377c3c0872fbd78c1fe8056dd733a6b7b57105ebf6cf5",
+      "modified_for_portability": false
+    },
+    {
+      "path": "workshop-support/resources.json",
+      "original_sha256": "a00ee7df6011121c40ef948087fc69f4ae03f44ead6ef1725cd47eb9e125e56b",
+      "public_sha256": "c83663ea7385365f5aef10d61f3b06afaec2bdb39a3fec535000a43a490de713",
+      "modified_for_portability": true
+    },
+    {
+      "path": "workshop-support/technical-rehearsal.html",
+      "original_sha256": "34fe9efb2e7b7aa8755508ed897d1216291059f86c988105946f34cdfab343ff",
+      "public_sha256": "34fe9efb2e7b7aa8755508ed897d1216291059f86c988105946f34cdfab343ff",
+      "modified_for_portability": false
+    },
+    {
+      "path": "workshop-support/technical-rehearsal.pdf",
+      "original_sha256": "47b214e4179cb5ab1f4be636d4cd2f736cdc2e71b9846ec6bd7c3b10b6bdfd4f",
+      "public_sha256": "47b214e4179cb5ab1f4be636d4cd2f736cdc2e71b9846ec6bd7c3b10b6bdfd4f",
+      "modified_for_portability": false
+    }
+  ],
+  "inventory_scope": "Historical source-candidate inventory, not a literal Git distribution manifest; original hashes are retained for omitted optional previews and OS metadata.",
+  "distribution_omissions": [
+    {
+      "path": "workshop-full-story/calculator-preview.png",
+      "sha256": "aa41864c984758d55f85b178efdbe5410d40bca85aa8950f261b901d42fd59fd",
+      "reason": "Optional preview thumbnail excluded from this GitHub source distribution; original source and all participant/instructor PDFs preserved."
+    },
+    {
+      "path": "workshop-full-story/model-preview.png",
+      "sha256": "6dd6bd998e909a437408fdbcdc0cd926fb318d8bfdf9c72f7afd9e8148323258",
+      "reason": "Optional preview thumbnail excluded from this GitHub source distribution; original source and all participant/instructor PDFs preserved."
+    },
+    {
+      "path": "workshop-full-story/tasks-preview.png",
+      "sha256": "1a8dae015649de75ff466ba292f0cf6eaa03a20c74d5fc040d127c0d05150b60",
+      "reason": "Optional preview thumbnail excluded from this GitHub source distribution; original source and all participant/instructor PDFs preserved."
+    },
+    {
+      "path": "workshop-inference/first-example-cards/blank-calculation-preview-3.png",
+      "sha256": "99497fa10f91947018f4cea9dc470db7e498b71bcc749bc8509db3f170886775",
+      "reason": "Optional preview thumbnail excluded from this GitHub source distribution; original source and all participant/instructor PDFs preserved."
+    },
+    {
+      "path": "workshop-inference/first-example-cards/blank-calculation-preview-4.png",
+      "sha256": "dd1eb972d19d14b363d75cfb7f4c3620c4aa650e65e6e94245660fedbc9c6d68",
+      "reason": "Optional preview thumbnail excluded from this GitHub source distribution; original source and all participant/instructor PDFs preserved."
+    },
+    {
+      "path": "workshop-inference/first-example-cards/blank-calculation-preview-5.png",
+      "sha256": "81771f3fb8c1f9440b032129136a6ec2beb73c9f817a4c5b5bc59d709ca4027e",
+      "reason": "Optional preview thumbnail excluded from this GitHub source distribution; original source and all participant/instructor PDFs preserved."
+    },
+    {
+      "path": "workshop-inference/first-example-cards/card-preview-1.png",
+      "sha256": "c188de7d58910574e3896e45461f7bcef5e11834d8f159e966f70d899c775dd5",
+      "reason": "Optional preview thumbnail excluded from this GitHub source distribution; original source and all participant/instructor PDFs preserved."
+    },
+    {
+      "path": "workshop-inference/first-example-cards/card-preview-2.png",
+      "sha256": "2bcdbb1fd0bc2f05fc5b407a943b8e534cf901a49c27c9670fdfd9ae7e9e3135",
+      "reason": "Optional preview thumbnail excluded from this GitHub source distribution; original source and all participant/instructor PDFs preserved."
+    },
+    {
+      "path": "workshop-inference/first-example-cards/card-preview-3.png",
+      "sha256": "8f16e42552d5019f8b4f5570e282ec61f0ea952b1b976a0a0b78c8cc4604258e",
+      "reason": "Optional preview thumbnail excluded from this GitHub source distribution; original source and all participant/instructor PDFs preserved."
+    },
+    {
+      "path": "workshop-inference/first-example-cards/card-preview-4.png",
+      "sha256": "0772032f6cf9f4ad53073f8043980d3eaffb1f9a91618885db660419b893ec1a",
+      "reason": "Optional preview thumbnail excluded from this GitHub source distribution; original source and all participant/instructor PDFs preserved."
+    },
+    {
+      "path": "workshop-inference/first-example-cards/card-preview-5.png",
+      "sha256": "607aaa1a3c666a9882470ce4c10893e1d52efb972824e5ad66c86640e12d298e",
+      "reason": "Optional preview thumbnail excluded from this GitHub source distribution; original source and all participant/instructor PDFs preserved."
+    },
+    {
+      "path": "workshop-inference/first-example-cards/introduction-preview.png",
+      "sha256": "ebb7ebfb7ecb1c0502b30029f013a16b8654624863818a823e9b8a31d184cb42",
+      "reason": "Optional preview thumbnail excluded from this GitHub source distribution; original source and all participant/instructor PDFs preserved."
+    },
+    {
+      "path": "workshop-inference/first-example-cards/key-preview-1.png",
+      "sha256": "4d4521c65a7f2b25b7cf11c118b2f800b0cfd94b55bbf428d8d4f62d8a30faa1",
+      "reason": "Optional preview thumbnail excluded from this GitHub source distribution; original source and all participant/instructor PDFs preserved."
+    },
+    {
+      "path": "workshop-inference/first-example-cards/key-preview-2.png",
+      "sha256": "2cbfbe71d630b7b6450fc80165feae5b4f601afa16930274768a0913ed0b1e0c",
+      "reason": "Optional preview thumbnail excluded from this GitHub source distribution; original source and all participant/instructor PDFs preserved."
+    },
+    {
+      "path": "workshop-inference/first-example-cards/key-preview-3.png",
+      "sha256": "2d5acde33e2dc7c6c0d8c048f784004811a0789dd3947b5ff0418d0ab16d6827",
+      "reason": "Optional preview thumbnail excluded from this GitHub source distribution; original source and all participant/instructor PDFs preserved."
+    },
+    {
+      "path": "workshop-inference/first-example-cards/key-preview-4.png",
+      "sha256": "24149f6926e8488aff109f0fd9da49da30f5b9e9d6aa51597c76e77951fa4aa4",
+      "reason": "Optional preview thumbnail excluded from this GitHub source distribution; original source and all participant/instructor PDFs preserved."
+    },
+    {
+      "path": "workshop-inference/first-example-cards/key-preview-5.png",
+      "sha256": "eca948f65a8e24968f80b9c334575666af796e5a50f9afc7b7e57426073d5338",
+      "reason": "Optional preview thumbnail excluded from this GitHub source distribution; original source and all participant/instructor PDFs preserved."
+    },
+    {
+      "path": "workshop-inference/first-example-cards/score-reference-preview.png",
+      "sha256": "c1792bfc5d5fea2f95ad221ed3ab2b57aa830f456f1a5c55e9ec17e03ca17fd5",
+      "reason": "Optional preview thumbnail excluded from this GitHub source distribution; original source and all participant/instructor PDFs preserved."
+    },
+    {
+      "path": "workshop-inference/first-example-cards/step-2-revised-preview.png",
+      "sha256": "d1d4204f9b077e393f6a7bdc3a6d0eb6e14dceff833206b107ae87bfe912128f",
+      "reason": "Optional preview thumbnail excluded from this GitHub source distribution; original source and all participant/instructor PDFs preserved."
+    },
+    {
+      "path": "workshop-inference/key-preview.png",
+      "sha256": "ed042eed9387b8a39036f56726f8ca2419b40cf3222855ea989e9ecd92b2138c",
+      "reason": "Optional preview thumbnail excluded from this GitHub source distribution; original source and all participant/instructor PDFs preserved."
+    },
+    {
+      "path": "workshop-inference/worksheet-preview.png",
+      "sha256": "bf73be3d44717e0ed5712a793e41391741a0579bb664f2f2b25c2e19a6aa1bcf",
+      "reason": "Optional preview thumbnail excluded from this GitHub source distribution; original source and all participant/instructor PDFs preserved."
+    },
+    {
+      "path": "workshop-step-6/first-stretch-preview.png",
+      "sha256": "21bd47754fe34f6a64dedafc2b599e3b14b30e40b8ad24dc560add6529540dce",
+      "reason": "Optional preview thumbnail excluded from this GitHub source distribution; original source and all participant/instructor PDFs preserved."
+    },
+    {
+      "path": "workshop-step-6/preview.png",
+      "sha256": "e214947b59019b4da76cd4099f36c235147c9e88d2f5d71d60a5390d4a2f7a12",
+      "reason": "Optional preview thumbnail excluded from this GitHub source distribution; original source and all participant/instructor PDFs preserved."
+    }
+  ]
+}

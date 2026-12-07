@@ -1,0 +1,30 @@
+{
+  "version": "2.0.0",
+  "date": "19 November 2026",
+  "mouse_example": {
+    "type": "constructed teaching illustration; not measured model output",
+    "source": "A drug reduced inflammation in mice. Human safety and effectiveness have not been established.",
+    "misleading_summary": "The drug is effective.",
+    "lesson": "The complete source being available does not guarantee its qualifications are preserved."
+  },
+  "uveitis_example": {
+    "type": "recorded model output; first complete sentence from a post-hoc illustrative continuation",
+    "candidate_id": "U07",
+    "prompt": "Immune privilege in the eye",
+    "generated_continuation": " is a critical component of ocular homeostasis.",
+    "complete_sentence": "Immune privilege in the eye is a critical component of ocular homeostasis.",
+    "temperature": 0,
+    "recorded_generated_pieces": 24,
+    "source_record": "google-ai-studio-handoff/reproducibility/uveitis/reports/demo-tasks/top_five.json",
+    "record_sha256": "7c2720064ecb3dc73c2b812fcf1ade15bdfc68e6eb634ab002b07c3092703350",
+    "searched_corpus": "google-ai-studio-handoff/reproducibility/uveitis/data/all-publications.txt",
+    "corpus_sha256": "c6c7a31946d36c5759330f1e2402b5a19a8befe7d371760925f00ebe0aa67985",
+    "corpus_characters": 395229,
+    "corpus_publications": 14,
+    "match_method": "Unicode NFKC, casefold, collapse whitespace, normalized exact substring; no fuzzy/semantic search",
+    "normalized_exact_sentence_match_found": false,
+    "selection": "Post-hoc illustrative selection from20 original and16 additional domain prompts; all failures retained. Not a capability/accuracy benchmark.",
+    "limits": "Absence of an exact match in extracted text does not establish originality, exclude partial copying, or verify scientific accuracy. Extraction can miss PDF content. The output was selected illustratively, not as a benchmark."
+  },
+  "source_path_status": "Historical provenance labels only; original scientific papers/corpus are not distributed and are not read by this build."
+}

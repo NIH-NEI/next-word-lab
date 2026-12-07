@@ -1,0 +1,40 @@
+{
+  "date": "2026-11-10",
+  "source": "Real forward passes from supplied checkpoints, not illustrative vector snippets",
+  "tiny_sources": [
+    {
+      "checkpoint": 0,
+      "file": "checkpoint-0.pt",
+      "sha256": "da8797bef489192af322b124731807901d74f846a554c954cffbdf55d1868499"
+    },
+    {
+      "checkpoint": 10000,
+      "file": "checkpoint-10000.pt",
+      "sha256": "2c23d9725e00389f1db2f799ab8454c93cd4f9b2954ecbb096ea53a25a46f081"
+    }
+  ],
+  "larger_base_repository": "HuggingFaceTB/SmolLM2-360M",
+  "adapter_sha256": "f705f980857070b21c758d4d1fc9130425bfadd442efd582a9059d815c0f003a",
+  "adapter_count_verified_from_tensor_shapes": 8683520,
+  "base_count_verified_from_tensor_shapes": 361821120,
+  "maximum_tiny_dot_product_error": 1.042465918033031e-06,
+  "recording_counts": {
+    "tiny": 10,
+    "larger_base": 5
+  },
+  "same_final_a_embedding_across_first_three_inputs": true,
+  "known_limits": [
+    "Offline snapshot explorer; arbitrary prompt inference is not running in this HTML.",
+    "Temperature calculations use recorded logits.",
+    "Demonstration sampling generator differs from app Python random generator.",
+    "RoPE compass and two-coordinate ranking diagram are explicitly illustrative.",
+    "Display values are rounded.",
+    "Numerical effects and text-prediction metrics are not scientific factual accuracy."
+  ],
+  "files": {
+    "tiny-recordings.json": "59a4a8dc62978c017c77b44e9b9af4c0a9e4d5a6fadf831a992b41520c72f6cd",
+    "larger-recordings.json": "f8752c827a8d65b224b419ff65b7859d1733421a33f6e5d75fa74dcc19e5153f",
+    "source-content.txt": "9b8ed4c66730f271118f8d7fd59c16e96e8ed10a6c991cfb1be6ad6ba777f6c7",
+    "bridge.js": "488b85094211b715891ae27a6c4e31fbb560fedbf87b1b2d0a170ab90e5dee6c"
+  }
+}

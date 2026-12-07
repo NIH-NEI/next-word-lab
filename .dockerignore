@@ -1,0 +1,27 @@
+# Deny everything except files explicitly required by the application image.
+**
+!Dockerfile
+!.dockerignore
+!requirements.txt
+!entrypoint.py
+!LICENSE
+!THIRD_PARTY_NOTICES.md
+!app/
+!app/index.html
+!app/lab.js
+!app/lab.css
+!app/server.py
+!app/our_model.py
+!app/smollm_bridge.py
+!app/smollm_worker.py
+!app/cloud_storage.py
+!app/publications.json
+!app/base_assets.py
+!app/base-model-manifest.json
+!runtime/
+!runtime/tiny/
+!runtime/tiny/**
+!runtime/uveitis-adapter/
+!runtime/uveitis-adapter/**
+!licences/
+!licences/**

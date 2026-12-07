@@ -1,0 +1,45 @@
+{
+  "answers": {
+    "query": 3,
+    "k0": 0.5,
+    "k1": 1,
+    "k2": 1.5,
+    "score0": 1.5,
+    "score1": 3,
+    "score2": 4.5,
+    "mix0": 0.04,
+    "mix1": 0.36,
+    "mix2": 2.34,
+    "summary": 2.74,
+    "logit0": 0.548,
+    "prob0": 0.27,
+    "delta0": 0.20002,
+    "new0": 0.40002000000000004,
+    "logit1": 1.37,
+    "prob1": 0.61,
+    "delta1": -0.16714,
+    "new1": 0.33286,
+    "logit2": -0.274,
+    "prob2": 0.12,
+    "delta2": -0.03288,
+    "new2": -0.13288
+  },
+  "probabilities": [
+    0.27,
+    0.61,
+    0.12
+  ],
+  "attention_shares_rounded": [
+    0.04,
+    0.18,
+    0.78
+  ],
+  "output_probabilities_rounded": [
+    0.27,
+    0.61,
+    0.12
+  ],
+  "learning_rate": 0.1,
+  "model_subset": "output weights only",
+  "checks": "PASS"
+}

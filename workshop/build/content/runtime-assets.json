@@ -1,0 +1,16 @@
+[
+  {
+    "title": "Multiuser app source archive",
+    "filename": "next-word-multiuser-source.zip",
+    "bytes": 18856448,
+    "sha256": "9cae9145ae200cab0634346904a26cbbfbf67fa3b16f7610377fcb3b1fe4e9a8",
+    "role": "Included operator add-on; extract on the app host with model-assets.zip."
+  },
+  {
+    "title": "Model assets",
+    "filename": "model-assets.zip",
+    "bytes": 798974942,
+    "sha256": "fee21312df58f01e44b7ef7f8eccb4ee51c9fefdd0accdf8c5748092e4112f13",
+    "role": "Separate binary download; not included in the lightweight teaching kit."
+  }
+]

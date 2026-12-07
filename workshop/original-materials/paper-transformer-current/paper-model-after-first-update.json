@@ -1,0 +1,17 @@
+{
+  "name": "First paper training update",
+  "token_values": {
+    "Once": 1,
+    "upon": 2,
+    "a": 3
+  },
+  "q_weight": 1,
+  "k_weight": 0.5,
+  "value_rule": "copy token number",
+  "output_weights": {
+    "time": 0.40002000000000004,
+    "little": 0.33286,
+    "store": -0.13288
+  },
+  "notes": "Three-candidate scalar teaching exercise; only output weights updated; rounded worksheet probabilities used. No row for each stretch."
+}

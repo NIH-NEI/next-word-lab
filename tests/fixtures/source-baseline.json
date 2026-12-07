@@ -1,0 +1,61 @@
+{
+  "baseline": "Original shared-instructor AWS workshop application; aws-ec2-deployment overlay applied to Google AI Studio handoff. Not the untested multiuser runtime.",
+  "files": [
+    {
+      "source": "aws-ec2-deployment/overlay/app/index.html",
+      "destination": "app/index.html",
+      "original_sha256": "bbcaf957e072c9c30b7f81c23eee8c09c8799e92003463466cdd06e5170fd633",
+      "release_sha256": "ee429ab43c15404d0bfc0d489418bc609d29c2a09fd3a1e7e8ee50f2b4320d18"
+    },
+    {
+      "source": "aws-ec2-deployment/overlay/app/lab.js",
+      "destination": "app/lab.js",
+      "original_sha256": "4954dd9a9819807316d226a368fa3c9cdc61827e90c87fef5b153d85d25cb457",
+      "release_sha256": "09fc75624cb9d347a4eab42bc6b0f63930228731706acdac044ec3abc6185516"
+    },
+    {
+      "source": "aws-ec2-deployment/overlay/app/lab.css",
+      "destination": "app/lab.css",
+      "original_sha256": "2dc7558e37ec84cbb17c55b0c344b8e853deaaafcdafb84306bd8d273d622001",
+      "release_sha256": "2dc7558e37ec84cbb17c55b0c344b8e853deaaafcdafb84306bd8d273d622001"
+    },
+    {
+      "source": "aws-ec2-deployment/overlay/app/server.py",
+      "destination": "app/server.py",
+      "original_sha256": "212d3ec753fd4b17b2c2486e8dcefaff68a6da09a9f54eb0f95191e4c0d0db72",
+      "release_sha256": "7581a21f339c6f646b65e7a5cc9800618259cd11c273e028d21d4d525f2c6f49"
+    },
+    {
+      "source": "aws-ec2-deployment/overlay/app/our_model.py",
+      "destination": "app/our_model.py",
+      "original_sha256": "371e521da6fe04e40d9f6cc194bb04cd34177d61da5162044b95770b5e80c8f0",
+      "release_sha256": "371e521da6fe04e40d9f6cc194bb04cd34177d61da5162044b95770b5e80c8f0"
+    },
+    {
+      "source": "aws-ec2-deployment/overlay/app/smollm_bridge.py",
+      "destination": "app/smollm_bridge.py",
+      "original_sha256": "13906b144b5e1d879a2874ebef5d2b092437ded0c41f9ffd79ae40a7cb2195d1",
+      "release_sha256": "13906b144b5e1d879a2874ebef5d2b092437ded0c41f9ffd79ae40a7cb2195d1"
+    },
+    {
+      "source": "aws-ec2-deployment/overlay/app/smollm_worker.py",
+      "destination": "app/smollm_worker.py",
+      "original_sha256": "002f3a7edd6762cc77492fcdcb204e11b2b03590fe70314b64e745aa83f973c7",
+      "release_sha256": "3d3b2063e0cba3325dd2400f735f37fb2128d5d123701bbf546cc22a2791a286"
+    },
+    {
+      "source": "aws-ec2-deployment/overlay/app/cloud_storage.py",
+      "destination": "app/cloud_storage.py",
+      "original_sha256": "2b839b70a8f3a178ddd46c3e31754a9af99bcb8f788c7d77747e6bdcb29c07a3",
+      "release_sha256": "2b839b70a8f3a178ddd46c3e31754a9af99bcb8f788c7d77747e6bdcb29c07a3"
+    }
+  ],
+  "packaging_changes": [
+    "Our tiny checkpoints, tokenizer, learning records and teaching sample are bundled in app/model.",
+    "Our selected Pass-6 uveitis adapter is bundled; tensor files are unchanged and base config paths made portable.",
+    "Full publication-text download routes disabled; UI links replaced by bibliography.",
+    "Pinned upstream SmolLM2 base downloads once to persistent user volume, is SHA-256 verified and reused offline.",
+    "One worker import and preload call added; original numerical model calculations, training, shared state and prediction rules unchanged."
+  ],
+  "licence": "CC0-1.0 for our application code and release scripts; third-party dependencies retain their licences."
+}

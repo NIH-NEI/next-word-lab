@@ -1,0 +1,214 @@
+{
+  "status": "PASS",
+  "scope": "Static release/numerical validation; PDF visual review remains separate; public portability verification records describe the rendered comparison.",
+  "pdfs": [
+    {
+      "path": "handouts/generation-and-seeds.pdf",
+      "pages": 1
+    },
+    {
+      "path": "handouts/glossary.pdf",
+      "pages": 2
+    },
+    {
+      "path": "handouts/numbers-and-bridge.pdf",
+      "pages": 2
+    },
+    {
+      "path": "handouts/scientific-checks.pdf",
+      "pages": 2
+    },
+    {
+      "path": "handouts/take-home.pdf",
+      "pages": 1
+    },
+    {
+      "path": "instructor-guide.pdf",
+      "pages": 15
+    },
+    {
+      "path": "instructor-keys/completed-cards.pdf",
+      "pages": 5
+    },
+    {
+      "path": "instructor-keys/second-example.pdf",
+      "pages": 1
+    },
+    {
+      "path": "participant/card-1.pdf",
+      "pages": 1
+    },
+    {
+      "path": "participant/card-2.pdf",
+      "pages": 1
+    },
+    {
+      "path": "participant/card-3.pdf",
+      "pages": 1
+    },
+    {
+      "path": "participant/card-4.pdf",
+      "pages": 1
+    },
+    {
+      "path": "participant/card-5.pdf",
+      "pages": 1
+    },
+    {
+      "path": "participant/cards-1-to-5.pdf",
+      "pages": 5
+    },
+    {
+      "path": "participant/participant-pack.pdf",
+      "pages": 13
+    },
+    {
+      "path": "participant/starting-story.pdf",
+      "pages": 2
+    },
+    {
+      "path": "planning/90-minute-agenda.pdf",
+      "pages": 1
+    },
+    {
+      "path": "planning/preparation-checklist.pdf",
+      "pages": 2
+    },
+    {
+      "path": "planning/printing-and-packing.pdf",
+      "pages": 1
+    },
+    {
+      "path": "planning/troubleshooting.pdf",
+      "pages": 2
+    }
+  ],
+  "pdf_files": 20,
+  "pdf_pages_including_packets": 60,
+  "html_files": 21,
+  "local_links_checked": 85,
+  "javascript_scripts_syntax_checked": 15,
+  "node_available": true,
+  "interaction_tests": [
+    {
+      "test": "scripts/tests/test_companions.cjs",
+      "status": "PASS",
+      "output": "PASS: 96 companion interaction/numerical checks"
+    },
+    {
+      "test": "scripts/tests/test_manual.cjs",
+      "status": "PASS",
+      "output": "PASS: offline file:// print totals, 15 guide sections, navigation, keyboard, show-all, answer reveal, timer, catalogue print totals, paired quantities and local checklist state."
+    },
+    {
+      "test": "scripts/tests/test_portal.cjs",
+      "status": "PASS",
+      "output": "{\n  \"status\": \"PASS\",\n  \"date\": \"2026-11-19\",\n  \"test_count\": 39,\n  \"catalogue_files\": 46,\n  \"network_calls\": 0,\n  \"coverage\": [\n    \"initial catalogue rendering\",\n    \"search and combined filters\",\n    \"filter reset and empty result\",\n    \"expand/collapse\",\n    \"file-link event isolation\",\n    \"22 packs x13=286 and22 staged second-example copies\",\n    \"instructor keys separate from blank participant pack\",\n    \"invalid print quantities\",\n    \"browser-local checklist save/restore/clear\",\n    \"storage-blocked resilience\"\n  ],\n  \"limitation\": \"Minimal-DOM/offline logic tests. No browser rendering test was performed; file:// browser navigation was disallowed by the browser security policy.\"\n}"
+    }
+  ],
+  "story_bytes_identical": true,
+  "first_and_second_weight_updates_checked": true,
+  "python": "3.12.16",
+  "limitations": [
+    "No participant outcome evaluation of this revision.",
+    "No target deployment capacity test.",
+    "No claim of visual browser testing from static/DOM tests."
+  ],
+  "validation_date": "2026-12-07",
+  "test_scope": "Public portable revised workshop source rebuilt into new outputs; also rebuilt from standalone source copy outside the author project.",
+  "clean_build_had_author_project_or_model_access": false,
+  "clean_build_catalogue_identical_to_shipped_catalogue": true,
+  "all_workshop_html_local_file_links": 176,
+  "all_workshop_html_missing_local_file_links": [],
+  "original_pdf_files_byte_identical": 27,
+  "revised_rendered_pdf_pages": 60,
+  "revised_pdf_pixels_identical": true,
+  "original_generators_isolated_validation": {
+    "isolated_folder": "Temporary standalone copy outside the project; original author directories unavailable to the copied generators.",
+    "external_author_inputs_used": false,
+    "all_scripts_passed": true,
+    "full_story_model_data_identical": true,
+    "checks": [
+      {
+        "script": "workshop-full-story/build_full_story.py",
+        "returncode": 0,
+        "output": "{\n  \"status\": \"PASS\",\n  \"tasks\": 164,\n  \"dictionary\": 93,\n  \"pdf_pages\": {\n    \"all-story-stretches.pdf\": 1,\n    \"final-model-card.pdf\": 1\n  },\n  \"mean_training_loss_before\": 4.625675656458533,\n  \"mean_training_loss_after\": 4.456559171353626,\n  \"always_top_candidate\": \"the\",\n  \"gradient_check_error\": 6.262601548456814e-11,\n  \"source_sha256\": \"bafd57257510aad74003e95b61289c7b4e1442abb059f4ff06c5ebb377277992\"\n}\n"
+      },
+      {
+        "script": "workshop-step-6/build_first_sheet.py",
+        "returncode": 0,
+        "output": "Built first-stretch sheet and key; saved weights: [0.40002000000000004, 0.33286, -0.13288]\n"
+      },
+      {
+        "script": "workshop-step-6/build_sheet.py",
+        "returncode": 0,
+        "output": "Built worksheet, instructor key and verified numerical answers.\n"
+      },
+      {
+        "script": "workshop-inference/build_inference.py",
+        "returncode": 0,
+        "output": "{\n  \"q\": 3,\n  \"keys\": [\n    2.5,\n    1.5,\n    1.5\n  ],\n  \"scores\": [\n    7.5,\n    4.5,\n    4.5\n  ],\n  \"shares\": [\n    0.9094429985127419,\n    0.04527850074362907,\n    0.04527850074362907\n  ],\n  \"summary\": 4.818885997025484,\n  \"best\": \"the\",\n  \"probability\": 0.19820834634575402\n}\n"
+      },
+      {
+        "script": "workshop-inference/build_continuation.py",
+        "returncode": 0,
+        "output": "{\n  \"summary\": 2.8446375965030364,\n  \"values\": [\n    3,\n    3,\n    2\n  ],\n  \"matches\": [\n    3.0,\n    3.0,\n    2.0\n  ],\n  \"probability\": 0.07368961038195407\n}\n"
+      },
+      {
+        "script": "workshop-inference/first-example-cards/build_cards.py",
+        "returncode": 0,
+        "output": "PASS: five one-page cards; five-page learner pack; five-page key; compatible softmax helper.\n"
+      },
+      {
+        "script": "workshop-inference/first-example-cards/build_overview.py",
+        "returncode": 0,
+        "output": "Complete story: 6.0pt; 27.60pt in unchanged 28.00pt area.\nPASS: 1-page introduction; 6-page combined pack; original five cards unchanged.\n"
+      },
+      {
+        "script": "workshop-inference/first-example-cards/build_score_reference.py",
+        "returncode": 0,
+        "output": "PASS: 93 ranked scores, one PDF page; classroom scores retained.\n"
+      },
+      {
+        "script": "paper-transformer-current/build_walkthrough.py",
+        "returncode": 0,
+        "output": "Built 9 offline sections; verified first and second training values.\n"
+      },
+      {
+        "script": "paper-transformer-current/bridge/03_build_bridge.py",
+        "returncode": 0,
+        "output": "{\n  \"status\": \"PASS\",\n  \"tiny_recordings\": 10,\n  \"larger_recordings\": 5,\n  \"max_dot_error\": 1.042465918033031e-06,\n  \"html_bytes\": 3046979,\n  \"adapter_parameters\": 8683520\n}\n"
+      },
+      {
+        "script": "paper-transformer-current/bridge/04_validate_bridge.py",
+        "returncode": 0,
+        "output": "PASS: 82 unique IDs; links and navigation anchors resolve.\n"
+      },
+      {
+        "script": "paper-transformer-current/bridge/05_build_visual_pdf.py",
+        "returncode": 0,
+        "output": "<isolated-temp>/original-materials/paper-transformer-current/bridge/paper-to-transformer-visual-bridge.pdf\n"
+      },
+      {
+        "script": "workshop-support/build_support_pack.py",
+        "returncode": 0,
+        "output": "instructor-run-sheet 2 pages\npaper-to-model-bridge 1 pages\nparticipant-checklist 1 pages\ntechnical-rehearsal 1 pages\nevaluation-scoring-guide 2 pages\nparticipant-take-home 1 pages\nBuilt 7 PDF/HTML pairs, support index and recording template.\n"
+      },
+      {
+        "script": "workshop-support/build_agenda.py",
+        "returncode": 0,
+        "output": "PASS: one-page agenda PDF, matching HTML and invitation drafts.\n"
+      },
+      {
+        "script": "workshop-evaluation/build_questionnaire.py",
+        "returncode": 0,
+        "output": "{\n  \"pages\": 2,\n  \"questions\": 12,\n  \"question_and_answer_wording_verified\": true,\n  \"source_sha256\": \"06fd4fc4f6bd1ad632aead9e583eae872880eead53c181c616b5836f8c5ad6e3\",\n  \"written_lines_per_question\": 10,\n  \"page2_bottom_y\": 50.769763779528205,\n  \"scoring_key_and_rubrics\": \"excluded from participant copy\",\n  \"version_date\": \"2026-11-11\"\n}\n"
+      },
+      {
+        "script": "workshop-evaluation/build_annotated_rationale.py",
+        "returncode": 0,
+        "output": "PASS: 6 pages; 12 question rationales; requested title phrase removed.\n"
+      }
+    ]
+  }
+}

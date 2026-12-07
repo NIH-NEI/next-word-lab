@@ -1,0 +1,142 @@
+[
+  {
+    "id": "P13",
+    "year": 1990,
+    "title": "The mouse as a model of experimental autoimmune uveoretinitis (EAU)",
+    "authors": "Caspi RR et al.",
+    "doi": "10.3109/02713689008999438",
+    "chunks_before_dedup": 29,
+    "characters_before_dedup": 11824,
+    "notes": ""
+  },
+  {
+    "id": "P08",
+    "year": 2002,
+    "title": "Pertussis toxin alters the innate and the adaptive immune responses in a pertussis-dependent model of autoimmunity",
+    "authors": "Agarwal RK et al.; Caspi RR",
+    "doi": "10.1016/S0165-5728(02)00203-5",
+    "chunks_before_dedup": 40,
+    "characters_before_dedup": 28250,
+    "notes": ""
+  },
+  {
+    "id": "P09",
+    "year": 2002,
+    "title": "Th1 and Th2 responses in pathogenesis and regulation of experimental autoimmune uveoretinitis",
+    "authors": "Caspi RR",
+    "doi": "10.1080/08830180212063",
+    "chunks_before_dedup": 25,
+    "characters_before_dedup": 22044,
+    "notes": "Cover and article DOI differ; cover DOI recorded, discrepancy preserved in raw source."
+  },
+  {
+    "id": "P10",
+    "year": 2002,
+    "title": "Genetic control of susceptibility in clinical and experimental uveitis",
+    "authors": "Pennesi G; Caspi RR",
+    "doi": "10.1080/08830180212059",
+    "chunks_before_dedup": 36,
+    "characters_before_dedup": 31820,
+    "notes": "Cover and article DOI differ; cover DOI recorded, discrepancy preserved in raw source."
+  },
+  {
+    "id": "P07",
+    "year": 2003,
+    "title": "Methimazole protects from experimental autoimmune uveitis (EAU) by inhibiting antigen presenting cell function and reducing antigen priming",
+    "authors": "Wang P et al.; Caspi RR",
+    "doi": "10.1189/jlb.0102047",
+    "chunks_before_dedup": 41,
+    "characters_before_dedup": 28471,
+    "notes": ""
+  },
+  {
+    "id": "P05",
+    "year": 2003,
+    "title": "A humanized model of experimental autoimmune uveitis in HLA class II transgenic mice",
+    "authors": "Pennesi G et al.; Caspi RR",
+    "doi": "10.1172/JCI200315155",
+    "chunks_before_dedup": 41,
+    "characters_before_dedup": 36184,
+    "notes": ""
+  },
+  {
+    "id": "P04",
+    "year": 2003,
+    "title": "Experimental Autoimmune Uveoretinitis in the Rat and Mouse",
+    "authors": "Caspi RR",
+    "doi": "10.1002/0471142735.im1506s53",
+    "chunks_before_dedup": 66,
+    "characters_before_dedup": 46568,
+    "notes": ""
+  },
+  {
+    "id": "P06",
+    "year": 2003,
+    "title": "Regulation, Counter-Regulation, and Immunotherapy of Autoimmune Responses to Immunologically Privileged Retinal Antigens",
+    "authors": "Caspi RR",
+    "doi": "",
+    "chunks_before_dedup": 33,
+    "characters_before_dedup": 29622,
+    "notes": ""
+  },
+  {
+    "id": "P03",
+    "year": 2003,
+    "title": "Dissociating the Enhancing and Inhibitory Effects of Pertussis Toxin on Autoimmune Disease",
+    "authors": "Su SB et al.; Caspi RR",
+    "doi": "",
+    "chunks_before_dedup": 37,
+    "characters_before_dedup": 23592,
+    "notes": ""
+  },
+  {
+    "id": "P01",
+    "year": 2003,
+    "title": "Interphotoreceptor retinoid-binding protein (IRBP)-deficient C57BL/6 mice have enhanced immunological and immunopathogenic responses to IRBP and an altered recognition of IRBP epitopes",
+    "authors": "Avichezer D et al.; Caspi RR",
+    "doi": "10.1016/j.jaut.2003.08.004",
+    "chunks_before_dedup": 34,
+    "characters_before_dedup": 24858,
+    "notes": ""
+  },
+  {
+    "id": "P02",
+    "year": 2003,
+    "title": "TGF-beta Inhibits Activation and Uveitogenicity of Primary but Not of Fully Polarized Retinal Antigen-Specific Memory-Effector T Cells",
+    "authors": "Xu H et al.; Caspi RR",
+    "doi": "10.1167/iovs.02-0843",
+    "chunks_before_dedup": 42,
+    "characters_before_dedup": 33713,
+    "notes": ""
+  },
+  {
+    "id": "P14",
+    "year": 2008,
+    "title": "Mouse Models of Experimental Autoimmune Uveitis",
+    "authors": "Caspi RR et al.",
+    "doi": "10.1159/000119871",
+    "chunks_before_dedup": 23,
+    "characters_before_dedup": 15807,
+    "notes": ""
+  },
+  {
+    "id": "P12",
+    "year": 2012,
+    "title": "Rodent Models of Experimental Autoimmune Uveitis",
+    "authors": "Agarwal RK; Silver PB; Caspi RR",
+    "doi": "10.1007/978-1-60761-720-4_22",
+    "chunks_before_dedup": 83,
+    "characters_before_dedup": 42927,
+    "notes": ""
+  },
+  {
+    "id": "P11",
+    "year": 2015,
+    "title": "Mouse Models of Experimental Autoimmune Uveitis: Comparative Analysis of Adjuvant-induced vs Spontaneous Models of Uveitis",
+    "authors": "Chen J et al.; Caspi RR",
+    "doi": "10.2174/1566524015666150731100318",
+    "chunks_before_dedup": 21,
+    "characters_before_dedup": 16952,
+    "notes": ""
+  }
+]

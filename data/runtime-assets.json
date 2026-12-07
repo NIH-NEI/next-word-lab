@@ -1,0 +1,152 @@
+{
+  "schema_version": 1,
+  "source_image": "tebuffer/next-word-lab@sha256:d6276a77ffc692e055aa19a64e1d7d667b20b051015274579a718f4e2e9763bb",
+  "platform": "linux/amd64",
+  "container_paths": {
+    "tiny": "/opt/next-word/app/model",
+    "uveitis-adapter": "/opt/next-word/uveitis-adapter"
+  },
+  "upstream_base_included": false,
+  "files": [
+    {
+      "path": "tiny/DATA_LICENSE.txt",
+      "bytes": 808,
+      "sha256": "35570f17b89af98021baa1509b83451bf0f9dbad7e87679f255a355186a79f44"
+    },
+    {
+      "path": "tiny/batch_example.json",
+      "bytes": 7415,
+      "sha256": "6a243e6b650a20f9197e5a0f7f7a180a2d46810892d9bbc84a2c89fb78c24d63"
+    },
+    {
+      "path": "tiny/batch_stretches.json",
+      "bytes": 54544,
+      "sha256": "6db938b436ef61bda07adec14b477c30d0a728179d333424b84ac29e809507fb"
+    },
+    {
+      "path": "tiny/checkpoint-0.pt",
+      "bytes": 4370409,
+      "sha256": "da8797bef489192af322b124731807901d74f846a554c954cffbdf55d1868499"
+    },
+    {
+      "path": "tiny/checkpoint-100.pt",
+      "bytes": 4371293,
+      "sha256": "9fe0a5155b182ba25b504af1717222c739a1f821e081dd26f3f853d77ba1aee6"
+    },
+    {
+      "path": "tiny/checkpoint-1000.pt",
+      "bytes": 4373399,
+      "sha256": "8c9a3820859f08dffa167fa48a3cf98d9fcafcfa63d71d1f92df99aabbca3d4b"
+    },
+    {
+      "path": "tiny/checkpoint-10000.pt",
+      "bytes": 4381649,
+      "sha256": "2c23d9725e00389f1db2f799ab8454c93cd4f9b2954ecbb096ea53a25a46f081"
+    },
+    {
+      "path": "tiny/checkpoint-2000.pt",
+      "bytes": 4374743,
+      "sha256": "79cd06324fedca03cf42f992f890a02802d24ab3920cbdbf9e26f64e92b438af"
+    },
+    {
+      "path": "tiny/checkpoint-3000.pt",
+      "bytes": 4376983,
+      "sha256": "1274b222043fcbe767875829982589e5b8f9eef486192383d4ebe7479132e552"
+    },
+    {
+      "path": "tiny/checkpoint-500.pt",
+      "bytes": 4372253,
+      "sha256": "e9ab6d038db458fbeda4d739d88f06c5b152878036114ae8d59bd813cd7bbd77"
+    },
+    {
+      "path": "tiny/data_manifest.json",
+      "bytes": 1042,
+      "sha256": "4a2d3f0daf2f55052451c70afb670e84c862f7f88c9ad7b85efc7918f7883d9b"
+    },
+    {
+      "path": "tiny/dataset-all.txt",
+      "bytes": 20408930,
+      "sha256": "7332080f4d27c447b50989a9e6de55c7918196b2f93b64b1dbd506bf472eb3a7"
+    },
+    {
+      "path": "tiny/dataset-test.txt",
+      "bytes": 1014003,
+      "sha256": "82407b1aac9dcc49ebf2346ae7726bbf7086d899178e013a6cd9fd58bfa9a2ec"
+    },
+    {
+      "path": "tiny/dataset-train.txt",
+      "bytes": 18399910,
+      "sha256": "680fa5eace98d1c20d9c10fd05b9cdf9ab08e250c59e8163d01883abcbf94a7c"
+    },
+    {
+      "path": "tiny/dataset-validation.txt",
+      "bytes": 996269,
+      "sha256": "4b639520d3a6421e720b89845371931133956fd919ee30e946de48469ae6c9ed"
+    },
+    {
+      "path": "tiny/detective-corpus.json",
+      "bytes": 20985184,
+      "sha256": "0504d953d36022afa7b6ccd66a05c43d8ee145453c4ade3b8af2105ba6332759"
+    },
+    {
+      "path": "tiny/example_story.txt",
+      "bytes": 738,
+      "sha256": "bafd57257510aad74003e95b61289c7b4e1442abb059f4ff06c5ebb377277992"
+    },
+    {
+      "path": "tiny/model-contents.png",
+      "bytes": 188727,
+      "sha256": "8a451f74f264bc54473f959b10da8031f7833478158414956d4500c900af8faa"
+    },
+    {
+      "path": "tiny/model-empty.bin",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tiny/model-inspection.json",
+      "bytes": 21179,
+      "sha256": "a4bad7b97e7092a97c5133e4feee185fb0e5e103f4c3abe25dfa64acc3c0a188"
+    },
+    {
+      "path": "tiny/model.pt",
+      "bytes": 4377683,
+      "sha256": "06e28f7bba5829f1ea3a0e27e9350108d7ef454d080a033d8ce285ac6b32e762"
+    },
+    {
+      "path": "tiny/teaching_examples.json",
+      "bytes": 2006,
+      "sha256": "381146bd78167ffedf33b3a0bdae64123b8784868a835820a800a3009f3f9d40"
+    },
+    {
+      "path": "tiny/tokenizer.json",
+      "bytes": 123444,
+      "sha256": "cf3cda717795252e08b794d85f69b76291912ec2fe3d6a8d24aca1147b14c922"
+    },
+    {
+      "path": "tiny/training_report.json",
+      "bytes": 21611,
+      "sha256": "53a646aaa83f994eaf63f4530cb756c5b2ec57557bee9bf771ebe4da7ee6d9a7"
+    },
+    {
+      "path": "tiny/uveitis-model-info.json",
+      "bytes": 7261,
+      "sha256": "017087afeeff8095abeabc748d788bad01343f0672b4a65fe73b6611a52eb557"
+    },
+    {
+      "path": "uveitis-adapter/MODEL_CARD.txt",
+      "bytes": 627,
+      "sha256": "160a70778c86a7deb183be2df45518690abba0e8eb1858b69713eb05d13a9bfe"
+    },
+    {
+      "path": "uveitis-adapter/adapter_config.json",
+      "bytes": 1218,
+      "sha256": "53771b3d0ca455c3eb10d7768721a9d33f5c9b11398371b1b3ce08d0e88161e3"
+    },
+    {
+      "path": "uveitis-adapter/adapter_model.safetensors",
+      "bytes": 34793120,
+      "sha256": "f705f980857070b21c758d4d1fc9130425bfadd442efd582a9059d815c0f003a"
+    }
+  ]
+}

@@ -1,0 +1,299 @@
+Including the actual numbers makes the bridge infinitely more tangible for a bench scientist. When they can physically see that their paper number 3 becomes a 128-slot array of floats, and their paper summary h = 2.74 becomes a 128-slot hidden state vector, the "black box" disappears.
+
+Here is the updated One-Page Abstraction Bridge with concrete numerical snippets for each property, followed by the updated printable HTML file.
+The Abstraction Bridge: From Paper Arithmetic to The Next Word Lab
+Mapping Classroom Hand-Calculation to Real Model Parameters
+1. The Core Rule That Never Changes
+
+    Saved Weights (Parameters): Persistent numbers stored in the model file on disk. Updated only during training; completely frozen during inference.
+
+    Temporary Scores (Activations): Fleeting numbers computed dynamically for the current prompt. Wiped from memory as soon as the next token is generated.
+
+2. Side-by-Side: What the Numbers Actually Look Like
+Dimension	Our Paper Model (Ben’s Story)	The Next Word Lab (1M Causal Transformer)	Frontier Models (SmolLM2-360M)
+Token Representation	1 single scalar:
+Once = 1
+upon = 2
+a = 3	128-dimensional float vector:
+[+0.042, -0.187, +0.903, -0.012, ..., +0.315]
+(128 continuous learned coordinates)	960-dimensional vector:
+[-0.008, +0.054, -0.112, ..., +0.081]
+(960 continuous coordinates)
+Position Information	None.
+Word order is ignored if the final word matches.	128-dimensional position vector:
+Pos 0: [+0.011, -0.004, ...] added directly to the token embedding.	RoPE (Rotary Encodings):
+Complex rotation matrices applied across an 8,192-token context window.
+Attention Scores & Mixture (
+
+        
+h
+h
+
+      
+
+)	1 calculation:
+Scores: [1.5, 3.0, 4.5]
+Shares: [0.04, 0.18, 0.78]
+Summary
+
+        
+h
+h
+
+      
+
+= 2.74 (1 scalar)	16 attention heads across 4 layers:
+Each head mixes 32 channels. Output is an updated 128-float hidden vector:
+h = [+0.214, -0.087, +1.105, ..., -0.442]	32 layers
+
+        
+×
+×
+
+      
+
+15 query heads:
+Hierarchical multi-head attention producing a deep 960-float contextual representation.
+Candidate Readout (Logits)	3 manually scored candidates:
+time:
+
+        
+2.74×0.2=0.548
+2.74×0.2=0.548
+
+      
+
+
+little:
+
+        
+2.74×0.5=1.370
+2.74×0.5=1.370
+
+      
+
+
+store:
+
+        
+2.74×−0.1=−0.274
+2.74×−0.1=−0.274
+
+      
+
+	2,048 logits calculated simultaneously:
+Matrix multiply:
+
+        
+[1×128]×[128×2048]
+[1×128]×[128×2048]
+
+      
+
+
+the: +11.42, time: +9.18, little: +8.65, mouse: -2.10, ... (2,048 values)	49,152 logits calculated:
+Massive projection scoring everyday words, subwords, and medical terms (e.g., uve, itis).
+Probabilities (Softmax)	3 normalized shares:
+time: 27%
+little: 61%
+store: 12%	2,048 probabilities summing to 1.0:
+the: 38.2%, time: 18.4%, little: 12.1%
+... retina: 0.0002%	49,152 probabilities summing to 1.0:
+Top-1 token picked (temp = 0) or sampled from tail distribution (temp > 0).
+Trained Parameters	3 output weights updated:
+
+        
+wnew=[0.400,0.333,−0.133]
+wnew​=[0.400,0.333,−0.133]
+
+      
+
+
+(All other numbers were fixed)	1,088,256 weights updated:
+Embeddings: 294,912 floats
+4 Blocks: 793,088 floats
+LayerNorms: 256 floats	360,000,000 base weights:
+Fine-tuned via LoRA adapter: Rank 16 matrices = 1,474,560 trainable floats (0.4% of model).
+3. The "Paper Bug" vs. Real Expressivity
+
+    Why our paper model got stuck: Because all hand-calculated token numbers were positive (
+
+            
+    1,2,3
+    1,2,3
+
+          
+
+    ), the summary
+
+            
+    h
+    h
+
+          
+
+    was strictly positive (
+
+            
+    2.74
+    2.74
+
+          
+
+    ). Multiplying output weights by a positive scalar can never change which candidate has the highest score. The top word was permanently locked in.
+
+    How real models solve this: Real vectors contain positive and negative coordinates (e.g., +0.903 vs. -0.187). Through vector dot-products and non-linear feed-forward networks (FFNs), changing a single input word can completely flip which candidate token wins.
+
+4. Grounding Scientific Judgment
+
+    Pasting an assay into ChatGPT does not train it: The text is converted into temporary vectors in RAM; the stored weights on disk never change.
+
+    Fluency is not Factuality: When we fine-tuned on Caspi lab uveitis papers, test loss dropped from 2.76 to 2.33 nats/token (top-1 accuracy jumped from 45.3% to 50.2%). The model learned the linguistic style of experimental autoimmune uveitis—it did not acquire an internal laboratory fact-checker.
+
+Html
+
+<!-- STANDALONE PRINTABLE ONE-PAGER: save as "transformer_bridge_with_numbers.html" -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>The Abstraction Bridge: From Paper Arithmetic to Real Transformers</title>
+<style>
+  @page { size: letter; margin: 0.4in; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    font-size: 8.5pt;
+    line-height: 1.3;
+    color: #0f172a;
+    margin: 0;
+    padding: 0;
+  }
+  .header {
+    border-bottom: 2px solid #1e3a8a;
+    padding-bottom: 3px;
+    margin-bottom: 6px;
+  }
+  h1 { font-size: 13pt; color: #1e3a8a; margin: 0 0 1px 0; text-transform: uppercase; letter-spacing: 0.5px; }
+  .subtitle { font-size: 8.5pt; font-style: italic; color: #475569; margin: 0; }
+  
+  .callout-box {
+    background: #f0fdf4;
+    border-left: 3px solid #16a34a;
+    padding: 4px 8px;
+    margin: 5px 0;
+    font-size: 8pt;
+  }
+  
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 5px 0;
+    font-size: 7.8pt;
+  }
+  th, td {
+    border: 1px solid #cbd5e1;
+    padding: 4px 5px;
+    vertical-align: top;
+    text-align: left;
+  }
+  th { background-color: #f1f5f9; color: #1e293b; font-weight: 700; }
+  
+  code {
+    font-family: "Courier New", Courier, monospace;
+    font-size: 7.5pt;
+    background-color: #f8fafc;
+    border: 1px solid #e2e8f0;
+    padding: 0.5px 2px;
+    border-radius: 2px;
+    color: #0369a1;
+  }
+  
+  .grid { display: flex; gap: 6px; margin-top: 5px; }
+  .col { flex: 1; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 4px; padding: 5px 7px; }
+  .col h3 { font-size: 8.2pt; margin: 0 0 3px 0; color: #1e3a8a; text-transform: uppercase; }
+  ul { margin: 0; padding-left: 12px; }
+  li { margin-bottom: 2px; }
+  .highlight { color: #b91c1c; font-weight: 600; }
+</style>
+</head>
+<body>
+
+<div class="header">
+  <h1>The Abstraction Bridge: Paper Arithmetic to Real Transformers</h1>
+  <div class="subtitle">Mapping the 5-Minute Paper Scaffold to The Next Word Lab (1,088,256 Parameters)</div>
+</div>
+
+<div class="callout-box">
+  <strong>The Immutable Computational Rule:</strong> 
+  <strong>Saved Weights (Parameters)</strong> are persistent numbers on disk updated only during training. 
+  <strong>Temporary Scores (Activations)</strong>—such as queries, keys, and attention mixtures ($h$)—are calculated dynamically in RAM for the current prompt and evaporate the moment the next token is chosen.
+</div>
+
+<table>
+  <thead>
+    <tr>
+      <th style="width: 16%;">Dimension</th>
+      <th style="width: 27%;">Paper Exercise (Ben's Story)</th>
+      <th style="width: 29%;">The Next Word Lab (Tiny Transformer)</th>
+      <th style="width: 28%;">Frontier Scientific Model (SmolLM2-360M)</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>Token Vector</strong></td>
+      <td><strong>1 scalar number:</strong><br><code>Once</code>=1, <code>upon</code>=2, <code>a</code>=3</td>
+      <td><strong>128 numbers (float vector):</strong><br><code>[+0.042, -0.187, +0.903, ..., +0.315]</code><br><em>Learned continuous embedding coordinates.</em></td>
+      <td><strong>960 numbers (float vector):</strong><br><code>[-0.008, +0.054, -0.112, ..., +0.081]</code><br><em>High-dimensional biomedical semantics.</em></td>
+    </tr>
+    <tr>
+      <td><strong>Position & Order</strong></td>
+      <td><strong>None.</strong> Cannot tell word order if final token is identical.</td>
+      <td><strong>128-number position vectors:</strong><br>Pos 0: <code>[+0.011, -0.004, ...]</code> added to token.</td>
+      <td><strong>8,192 token context window:</strong><br>Rotary position encodings (RoPE).</td>
+    </tr>
+    <tr>
+      <td><strong>Attention Mixture ($h$)</strong></td>
+      <td><strong>1 calculation:</strong><br>Shares: <code>[0.04, 0.18, 0.78]</code><br><strong>Summary $h$ = <code>2.74</code></strong></td>
+      <td><strong>16 heads across 4 layers:</strong><br>Each head mixes 32 channels. Hidden output is a <strong>128-float vector:</strong> <code>h = [+0.214, -0.087, ..., -0.442]</code></td>
+      <td><strong>32 layers, 15 query heads:</strong><br>Deep hierarchical processing yielding a transformed <strong>960-float</strong> contextual state.</td>
+    </tr>
+    <tr>
+      <td><strong>Output Logits</strong></td>
+      <td><strong>3 candidates scored ($h \times w$):</strong><br><code>time</code>: 0.548, <code>little</code>: 1.370, <code>store</code>: -0.274</td>
+      <td><strong>2,048 logits scored at once:</strong><br><code>the</code>: 11.42, <code>time</code>: 9.18, <code>mouse</code>: -2.10...</td>
+      <td><strong>49,152 vocabulary logits scored:</strong><br>Covers words, numbers, and subwords (e.g. <code>uve</code>, <code>itis</code>).</td>
+    </tr>
+    <tr>
+      <td><strong>Probabilities (Softmax)</strong></td>
+      <td><strong>3 shares:</strong><br><code>time</code>: 27%, <code>little</code>: 61%, <code>store</code>: 12%</td>
+      <td><strong>2,048 probabilities (sum to 1.0):</strong><br><code>the</code>: 38.2%, <code>time</code>: 18.4% ... <code>retina</code>: 0.0002%</td>
+      <td><strong>49,152 probabilities (sum to 1.0):</strong><br>Temperature 0 picks top-1; temp > 0 samples tail.</td>
+    </tr>
+    <tr>
+      <td><strong>Trained Weights</strong></td>
+      <td><strong>3 output weights updated:</strong><br>$w_{\text{new}} = [0.400, 0.333, -0.133]$</td>
+      <td><strong>1,088,256 weights updated:</strong><br>Embeddings (294k) + 4 Blocks (793k) + Norms (256).</td>
+      <td><strong>360,000,000 base weights:</strong><br>Uveitis LoRA adapter updates <strong>1.47M floats</strong>.</td>
+    </tr>
+  </tbody>
+</table>
+
+<div class="grid">
+  <div class="col">
+    <h3>The "Paper Bug" vs. Real Expressivity</h3>
+    <ul>
+      <li><span class="highlight">The Paper Limit:</span> Because hand values were positive, $h$ was always positive ($2.74$). Multiplying weights by a positive scalar <em>cannot flip candidate ranking</em> when new words are added.</li>
+      <li><span class="highlight">The Real Fix:</span> Real models use <strong>128-dimensional vectors with positive and negative floats</strong>, multi-head attention, and non-linear feed-forward projections, enabling dynamic rank changes across contexts.</li>
+    </ul>
+  </div>
+  <div class="col">
+    <h3>Essential Scientific Takeaways</h3>
+    <ul>
+      <li><strong>Fluency &ne; Factuality:</strong> Fine-tuning on Caspi uveitis papers dropped test cross-entropy from <strong>2.76 to 2.33 nats/token</strong>. The model learned specialist <em>prose style</em>, not factual truth.</li>
+      <li><strong>Inference &ne; Storage:</strong> Pasting an assay into a chat calculates temporary activations across the context window; it <strong>never modifies saved model weights</strong>.</li>
+    </ul>
+  </div>
+</div>
+
+</body>
+</html>

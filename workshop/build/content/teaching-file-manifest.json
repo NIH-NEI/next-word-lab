@@ -1,0 +1,249 @@
+{
+  "version": "2.0.0",
+  "date": "2026-11-19",
+  "public_packaging_update": "2026-12-07; optional PNG preview omitted, PDFs unchanged",
+  "algorithm": "SHA-256",
+  "scope": "Current distributed teaching files; no PNG preview. Prior 60-page render comparison remains a separate historical receipt.",
+  "files": [
+    {
+      "path": "README.txt",
+      "bytes": 789,
+      "sha256": "2e631ab9afe91bb8629e8f4b425fbffe0be47092bccfab34f046cdf24e0285f9"
+    },
+    {
+      "path": "assets/file-catalogue.json",
+      "bytes": 24505,
+      "sha256": "8a194e74569202a728f2b99b814e69c28bd38961bbee50329fb6066d5d1b604b"
+    },
+    {
+      "path": "assets/style.css",
+      "bytes": 4763,
+      "sha256": "7574d968841df292be2cd6ce64eca05e0765ab87f70754c6b4cbd510e358877b"
+    },
+    {
+      "path": "guide.html",
+      "bytes": 50665,
+      "sha256": "36cc5bb93711452572512daa7bca0b08ac95788e212758f4267930297f2eacf5"
+    },
+    {
+      "path": "handouts/generation-and-seeds.html",
+      "bytes": 4178,
+      "sha256": "dabff826497d1e35dd03261865cd620f6d6be3f0ad5e7b4cef3b8cf4f0d91400"
+    },
+    {
+      "path": "handouts/generation-and-seeds.pdf",
+      "bytes": 65737,
+      "sha256": "b05684c30ffbcf1252d2b74733ff946a74f982a7e15df215c25c99f2256365e7"
+    },
+    {
+      "path": "handouts/glossary.html",
+      "bytes": 6704,
+      "sha256": "e6a9dbe689df24ab3efbb1d1223009bdbadaebc301a8d761237a8467bdf03af3"
+    },
+    {
+      "path": "handouts/glossary.pdf",
+      "bytes": 67190,
+      "sha256": "2ad72b17a7426db39066266c76724fcd0cf1df8b78b7b155374b2383fd45362f"
+    },
+    {
+      "path": "handouts/numbers-and-bridge.html",
+      "bytes": 6154,
+      "sha256": "6a5bc36b62ec6929983e2efd4fd91b9a23604275327a981dcd3aaa5dea778560"
+    },
+    {
+      "path": "handouts/numbers-and-bridge.pdf",
+      "bytes": 68605,
+      "sha256": "0bc431dd2b3e5443453f7f9ee7c2b44c43e8ef21a90d84f7ea5ebc9ea4cb2d68"
+    },
+    {
+      "path": "handouts/scientific-checks.html",
+      "bytes": 5090,
+      "sha256": "3faffc05be5f79f10593610f549c2a34c18c0cc7a77f4e6eb27dd9d2c7cb70c2"
+    },
+    {
+      "path": "handouts/scientific-checks.pdf",
+      "bytes": 67454,
+      "sha256": "c81d5780fffa7ee77697507e231ea09417a9001193b372cfdb3bb6acf99d992a"
+    },
+    {
+      "path": "handouts/take-home.html",
+      "bytes": 3817,
+      "sha256": "6e5826aaab5587e1406e0405ae96dc0e2ffb7ed0979b764c1ad3011a79e486f9"
+    },
+    {
+      "path": "handouts/take-home.pdf",
+      "bytes": 65571,
+      "sha256": "48947badab3cab8460fca376920dbb6d19130e2723639b3d7c859be976aeecdd"
+    },
+    {
+      "path": "index.html",
+      "bytes": 36726,
+      "sha256": "c0e98e78b888e1f4e46f1d73b5167a3e9bcdc90d685977bb880a7e81d5c5ef0d"
+    },
+    {
+      "path": "instructor-guide.pdf",
+      "bytes": 108187,
+      "sha256": "5c958f0802918535f720b378e821c09d1d90db42c8fa5a1603320448dfe86a6d"
+    },
+    {
+      "path": "instructor-keys/completed-cards.html",
+      "bytes": 16724,
+      "sha256": "58107b62d143c0fac967cb2f0f441332593d8992da5388071eb7aa8cc6fb0164"
+    },
+    {
+      "path": "instructor-keys/completed-cards.pdf",
+      "bytes": 37331,
+      "sha256": "a31b5054ced34b3707e7101794d9310a28e1f3eab926bcc8a3a267d329d338e6"
+    },
+    {
+      "path": "instructor-keys/second-example.html",
+      "bytes": 6322,
+      "sha256": "f72828489b39485fcfce40781fa3329d773818a5a3617393117b340378f49848"
+    },
+    {
+      "path": "instructor-keys/second-example.pdf",
+      "bytes": 3812,
+      "sha256": "a7b8a5f17a544cd4bc33c15db1ea09c5be4186e9bd9bd95cca0282a7d4444f97"
+    },
+    {
+      "path": "participant/card-1.pdf",
+      "bytes": 3597,
+      "sha256": "62d56cadf6baa956a9ef091c0109579f66544f1c371100b47434fda9ad72bb6d"
+    },
+    {
+      "path": "participant/card-2.pdf",
+      "bytes": 3526,
+      "sha256": "e85ac116cd69cf129b7804558075816ed03a5a54f0e80b670dfe000d39c7fa84"
+    },
+    {
+      "path": "participant/card-3.pdf",
+      "bytes": 3269,
+      "sha256": "46f3f529da886350a23953663f9a7197bf1b3205a502db91c761293fc3302aa0"
+    },
+    {
+      "path": "participant/card-4.pdf",
+      "bytes": 3501,
+      "sha256": "de00821db5b503f18d0a2940747c4b736b89fec2725d041bee4c558534d4c714"
+    },
+    {
+      "path": "participant/card-5.pdf",
+      "bytes": 3524,
+      "sha256": "17aa5ae6734ffabd1bdeb995878d2fc0e159e2ca172caa671c4e29b08bc7ecbd"
+    },
+    {
+      "path": "participant/cards-1-to-5.pdf",
+      "bytes": 36777,
+      "sha256": "396f1aa1ab2a72634d8ed7f6350a4627411984760a8236219325440ddf7c70c6"
+    },
+    {
+      "path": "participant/cards.html",
+      "bytes": 21739,
+      "sha256": "33f535efb99245dccc180dc642a6803ea7a86f1d620cdb1a76ce54cdcf151a28"
+    },
+    {
+      "path": "participant/participant-pack.pdf",
+      "bytes": 305510,
+      "sha256": "2155ae6777628ebcfe59fa9df398e5b4580ac4e49de1fa198b0205b1b2a4c033"
+    },
+    {
+      "path": "participant/starting-story.html",
+      "bytes": 5926,
+      "sha256": "d7b4ea670e7583360f854052c4d5e7c8e3f1f1f9caca6b9d816d363937353a9f"
+    },
+    {
+      "path": "participant/starting-story.pdf",
+      "bytes": 5294,
+      "sha256": "d473c4b0b3813cc2d00ad63f1ec7623171960975728424d52260accc235698b3"
+    },
+    {
+      "path": "participant/starting-story.txt",
+      "bytes": 738,
+      "sha256": "bafd57257510aad74003e95b61289c7b4e1442abb059f4ff06c5ebb377277992"
+    },
+    {
+      "path": "planning/90-minute-agenda.html",
+      "bytes": 8311,
+      "sha256": "ee8bb5535edc04d561b610408e1157755c7eb0359f5ea21318763e9a20b83fec"
+    },
+    {
+      "path": "planning/90-minute-agenda.pdf",
+      "bytes": 66059,
+      "sha256": "47690b928de4456f0103b71b4a368ecba27c1daf10ce2c04ed5e0ac20df8258f"
+    },
+    {
+      "path": "planning/invitation.txt",
+      "bytes": 811,
+      "sha256": "1ba6df19bba7e80de6bc486b358d1fe2dc2ca36f65b1560fb45bf5175be20a73"
+    },
+    {
+      "path": "planning/preparation-checklist.html",
+      "bytes": 13015,
+      "sha256": "621f55e65664aaa0f5e1295eae100d29242fa67db7af61fba44dd00ad6c394ae"
+    },
+    {
+      "path": "planning/preparation-checklist.pdf",
+      "bytes": 67442,
+      "sha256": "45fdca9ee1385b577e3045a4bb5da99d811fa6cadcbf6dc517e96f79436e70b2"
+    },
+    {
+      "path": "planning/printing-and-packing.html",
+      "bytes": 9034,
+      "sha256": "ff2aaa2884a3522dfea48e3553f08938216ae920cb29bc3bd9e5c1694029e872"
+    },
+    {
+      "path": "planning/printing-and-packing.pdf",
+      "bytes": 66215,
+      "sha256": "5e7b2d4c70f349e49549da631cdc57f4bca1c6bb2b24312e349ca74c28b8787b"
+    },
+    {
+      "path": "planning/troubleshooting.html",
+      "bytes": 10633,
+      "sha256": "ab329a1a64ca7bf287e2e871fc4fcc26c99378b54ef869ff47345225af77f157"
+    },
+    {
+      "path": "planning/troubleshooting.pdf",
+      "bytes": 68854,
+      "sha256": "3277b12cabd3a5a75fc37942561e010cd3315df0bb5797cb00ac50c2c062066e"
+    },
+    {
+      "path": "references/CREDITS.txt",
+      "bytes": 435,
+      "sha256": "a0bdc2b6895943013564af62a5d70cb987b623b054cb11656db1352577c561dc"
+    },
+    {
+      "path": "references/UPSTREAM-DATA-LICENSE.txt",
+      "bytes": 808,
+      "sha256": "35570f17b89af98021baa1509b83451bf0f9dbad7e87679f255a355186a79f44"
+    },
+    {
+      "path": "references/app-setup.html",
+      "bytes": 2320,
+      "sha256": "faca60434458850a9f7e4901c264943b9c982423efc7a809774820f635b5d9e9"
+    },
+    {
+      "path": "references/interactive-bridge.html",
+      "bytes": 441590,
+      "sha256": "f15bf451272701e17fc1113a012c601d4c15a48586dad27d92f3eae3fae06c4e"
+    },
+    {
+      "path": "tools/calculators.html",
+      "bytes": 24512,
+      "sha256": "e0391672b4408e6aeb62da7f0fa17565553b0b5b694df3028412e7e5957fd02d"
+    },
+    {
+      "path": "tools/first-example-calculator.html",
+      "bytes": 5617,
+      "sha256": "4b842c77855607a6fd96042d638386ba8be8e9995d2bffbfa207b189aac7aa3d"
+    },
+    {
+      "path": "tools/full-story-calculator.html",
+      "bytes": 12215,
+      "sha256": "c71c0f27ce088e897eae3fdeb031aa303e0dabbafa41cf70f922a2ddf9533fe9"
+    },
+    {
+      "path": "tools/sampling-lab.html",
+      "bytes": 27515,
+      "sha256": "7bbdaf06676dfc127d8fb44abc5000d927b13d1f7e658f36304d0936f46ab47e"
+    }
+  ]
+}

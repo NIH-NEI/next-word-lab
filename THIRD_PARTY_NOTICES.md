@@ -1,0 +1,11 @@
+# Licences and attribution
+
+Our government-work contributions—application code, teaching materials, locally trained model contributions, uveitis-adapter contributions, packaging and documentation—are dedicated under [CC0 1.0](LICENSE). This does not relicense upstream software, data, models or scientific publications.
+
+- **TinyStories text:** Ronen Eldan and Yuanzhi Li, [TinyStories](https://huggingface.co/datasets/roneneldan/TinyStories), CDLA-Sharing-1.0. The story and teaching subset are derived from the V2 GPT-4 training file. The bounded prefix sample was trimmed to complete stories, exact duplicates removed and whole stories split by SHA-256. The full licence is in `licences/CDLA-Sharing-1.0.txt`; source modification notices accompany runtime data and workshop stories. Those texts are not relicensed CC0.
+- **SmolLM2-360M:** HuggingFaceTB, [upstream repository](https://huggingface.co/HuggingFaceTB/SmolLM2-360M), Apache-2.0; revision `f8027fd0eaeea54caa13c31d31b9fdc459c38b49`. See `licences/Apache-2.0.txt`. Original base weights are fetched separately, with upstream notices, and are not committed here. Our selected Pass-6 LoRA adapter retains the underlying model attribution.
+- **Scientific articles:** bibliography, source identifiers and integrity hashes are supplied. The fourteen original PDFs, extracted article texts and text-bearing preparation ledgers are excluded. Researchers supply their own lawfully obtained copies for retraining.
+- **Visual inspiration:** the app’s inference flow is inspired by Transformer Explainer (Cho et al., 2025), DOI: [10.1609/aaai.v39i28.35347](https://doi.org/10.1609/aaai.v39i28.35347). The repository does not claim to relicense that work.
+- **Dependencies:** Python, Debian components, PyTorch, NumPy, Hugging Face libraries, Google Cloud client libraries, ReportLab, pypdf, PDF extraction/rendering tools, R packages and other dependencies retain their own licences. Installed distributions retain their notices. Poppler/Tesseract are external preparation tools, not original project code.
+
+Recorded model outputs are demonstrations, not verified scientific statements. The questionnaire is a historical study instrument; its wording and original keys are preserved for research provenance, not presented as a validated measurement scale or universal consent template.

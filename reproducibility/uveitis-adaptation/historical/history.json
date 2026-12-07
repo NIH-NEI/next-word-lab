@@ -1,0 +1,159 @@
+[
+  {
+    "pass": 0,
+    "validation": {
+      "sum_nll_nats": 26315.53662109375,
+      "tokens": 9477,
+      "utf8_bytes": 38591,
+      "cross_entropy_nats": 2.776779215056848,
+      "bits_per_byte": 0.9837862242902194,
+      "top1_accuracy": 0.4572121979529387,
+      "records": 58,
+      "execution_batch_size": 8
+    }
+  },
+  {
+    "pass": 1,
+    "updates": 74,
+    "practice_error_nats": 2.6691770435745377,
+    "target_tokens": 75586,
+    "validation": {
+      "sum_nll_nats": 24420.496337890625,
+      "tokens": 9477,
+      "utf8_bytes": 38591,
+      "cross_entropy_nats": 2.5768171718782975,
+      "bits_per_byte": 0.9129415916333314,
+      "top1_accuracy": 0.4766276247757729,
+      "records": 58,
+      "execution_batch_size": 8
+    },
+    "adapter_sha256": "51d4badaf773bab10093c99d651bc9b1995a11e14ea5f5de04b5b5df0f9c6b56",
+    "elapsed_seconds": 95.86652987499838
+  },
+  {
+    "pass": 2,
+    "updates": 148,
+    "practice_error_nats": 2.485851116350498,
+    "target_tokens": 75586,
+    "validation": {
+      "sum_nll_nats": 23349.910034179688,
+      "tokens": 9477,
+      "utf8_bytes": 38591,
+      "cross_entropy_nats": 2.463850378197709,
+      "bits_per_byte": 0.8729185408907383,
+      "top1_accuracy": 0.4883401920438957,
+      "records": 58,
+      "execution_batch_size": 8
+    },
+    "adapter_sha256": "2553d8b9501699be46cd29970bebaf5e280f866086c8756e98596578524014c2",
+    "elapsed_seconds": 170.089332833988
+  },
+  {
+    "pass": 3,
+    "updates": 222,
+    "practice_error_nats": 2.3640113785952424,
+    "target_tokens": 75586,
+    "validation": {
+      "sum_nll_nats": 22817.06591796875,
+      "tokens": 9477,
+      "utf8_bytes": 38591,
+      "cross_entropy_nats": 2.4076254002288433,
+      "bits_per_byte": 0.8529985708452773,
+      "top1_accuracy": 0.4943547536140129,
+      "records": 58,
+      "execution_batch_size": 8
+    },
+    "adapter_sha256": "efc0748784140a03c57b416fdcb3e7ede6928dd13f30f0faad941742de94ae30",
+    "elapsed_seconds": 224.83734904199082
+  },
+  {
+    "pass": 4,
+    "updates": 296,
+    "practice_error_nats": 2.2703707890344895,
+    "target_tokens": 75586,
+    "validation": {
+      "sum_nll_nats": 22558.895385742188,
+      "tokens": 9477,
+      "utf8_bytes": 38591,
+      "cross_entropy_nats": 2.38038360090136,
+      "bits_per_byte": 0.8433470628111003,
+      "top1_accuracy": 0.4967816819668672,
+      "records": 58,
+      "execution_batch_size": 8
+    },
+    "adapter_sha256": "57ee9345722b9d799f036da9aa1263f385fe7996d9e1ac4b8704aab6d6eb234c",
+    "elapsed_seconds": 279.1036545839888
+  },
+  {
+    "pass": 5,
+    "updates": 370,
+    "practice_error_nats": 2.1967336664605344,
+    "target_tokens": 75586,
+    "validation": {
+      "sum_nll_nats": 22437.335693359375,
+      "tokens": 9477,
+      "utf8_bytes": 38591,
+      "cross_entropy_nats": 2.367556789422747,
+      "bits_per_byte": 0.8388026466163224,
+      "top1_accuracy": 0.5002637965600929,
+      "records": 58,
+      "execution_batch_size": 8
+    },
+    "adapter_sha256": "996bb19c18e18b98f772a8cd4917ed58e713d6894d928a5192f18dac9a2be19c",
+    "elapsed_seconds": 333.50127241699374
+  },
+  {
+    "pass": 6,
+    "updates": 444,
+    "practice_error_nats": 2.1428137417302393,
+    "target_tokens": 75586,
+    "validation": {
+      "sum_nll_nats": 22397.26708984375,
+      "tokens": 9477,
+      "utf8_bytes": 38591,
+      "cross_entropy_nats": 2.3633288055126886,
+      "bits_per_byte": 0.8373047124972963,
+      "top1_accuracy": 0.5026907249129471,
+      "records": 58,
+      "execution_batch_size": 8
+    },
+    "adapter_sha256": "f705f980857070b21c758d4d1fc9130425bfadd442efd582a9059d815c0f003a",
+    "elapsed_seconds": 392.6182285419927
+  },
+  {
+    "pass": 7,
+    "updates": 518,
+    "practice_error_nats": 2.106408957555901,
+    "target_tokens": 75586,
+    "validation": {
+      "sum_nll_nats": 22413.903686523438,
+      "tokens": 9477,
+      "utf8_bytes": 38591,
+      "cross_entropy_nats": 2.3650842763029902,
+      "bits_per_byte": 0.8379266589492425,
+      "top1_accuracy": 0.50332383665717,
+      "records": 58,
+      "execution_batch_size": 8
+    },
+    "adapter_sha256": "66dc44c267e49bb656a195bf461a6cadc1248fd5d5a1cdb0282080d35fe7b7c6",
+    "elapsed_seconds": 452.6205423749925
+  },
+  {
+    "pass": 8,
+    "updates": 592,
+    "practice_error_nats": 2.0844659766689597,
+    "target_tokens": 75586,
+    "validation": {
+      "sum_nll_nats": 22407.544555664062,
+      "tokens": 9477,
+      "utf8_bytes": 38591,
+      "cross_entropy_nats": 2.3644132695646367,
+      "bits_per_byte": 0.8376889277021853,
+      "top1_accuracy": 0.5034293552812071,
+      "records": 58,
+      "execution_batch_size": 8
+    },
+    "adapter_sha256": "888eade28a6b3709cfe570042301c7b95cecc139a680e70175caf32eb96943a9",
+    "elapsed_seconds": 524.3428399169934
+  }
+]

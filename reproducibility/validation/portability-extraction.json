@@ -1,0 +1,52 @@
+{
+  "status": "PASS",
+  "scope": "Fresh temporary work directory; original 14 PDFs supplied externally, original artifacts unchanged; no model training. Temporary PDF/text outputs removed after checking.",
+  "commands": [
+    {
+      "script": "01_inventory_pdfs.py",
+      "status": "PASS"
+    },
+    {
+      "script": "01b_ocr_1990_paper.py",
+      "status": "PASS"
+    },
+    {
+      "script": "02_prepare_corpus.py",
+      "status": "PASS"
+    }
+  ],
+  "preparation_matches_historical": true,
+  "all_chunk_text_hashes_and_split_assignments_match": true,
+  "actual_preparation": {
+    "supplied_pdfs": 14,
+    "used_papers": 14,
+    "raw_characters": 596825,
+    "chunks_before_dedup": 551,
+    "unique_chunks": 551,
+    "near_pairs": 27,
+    "splits": {
+      "train": {
+        "chunks": 437,
+        "characters": 312961
+      },
+      "validation": {
+        "chunks": 58,
+        "characters": 38385
+      },
+      "test": {
+        "chunks": 56,
+        "characters": 41286
+      }
+    },
+    "exclusions_by_reason": {
+      "header/navigation/metadata line": 539,
+      "short heading/table/caption fragment (<25 word units)": 572,
+      "unusable spaced OCR (>35% single-letter words)": 1,
+      "numeric-heavy fragment (>28% tokens contain digits)": 1,
+      "short chunk remainder": 17,
+      "bibliography and following matter": 14,
+      "publication metadata block": 6,
+      "unresolved extraction glyph": 3
+    }
+  }
+}

@@ -1,0 +1,17 @@
+Subject: Make a language model on paper — a hands-on AI workshop
+
+Join us for a friendly, hands-on look at how language models generate text and
+what that means for your scientific and everyday use of AI.
+
+We will start with a short story and paper cards, use a simple calculator to see
+how next-word choices are made, and then explore an interactive model and a
+scientific fine-tuning example. No programming or advanced mathematics needed.
+
+You will leave with a clearer sense of what these tools can do, what their
+confident wording does not establish, and what to check before using an output.
+
+When: [insert date and90-minute time slot]
+Where: [insert room / workshop URL]
+Bring: [laptop if available; one is not required for the paper/projector route]
+
+Paper materials and calculators will be provided.

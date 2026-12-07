@@ -1,0 +1,8 @@
+{
+  "general_reference_records": 256,
+  "general_reference_sha256": "484a561fad2d2f603564461ed4014460198f42309e4309859a2bab2986c17f19",
+  "completion_prompts_sha256": "4cf37a98f4759d8c4c3c0be22706deed5eb4f3873ccbafb86f91a4f95273c025",
+  "general_reference_redistributed": false,
+  "completion_prompts_redistributed": false,
+  "reason": "Avoid redistributing external text. Supply lawfully obtained matching local files to repeat these optional comparisons exactly; core validation/test selection has no hidden dependence on them."
+}

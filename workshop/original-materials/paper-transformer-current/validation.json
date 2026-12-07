@@ -1,0 +1,17 @@
+{
+  "sections": 9,
+  "first_summary": 2.74,
+  "first_updated_weights": [
+    0.40002000000000004,
+    0.33286,
+    -0.13288
+  ],
+  "second_updated_weights": [
+    0.26727596408385756,
+    0.4964275157533118,
+    -0.16370347983716935
+  ],
+  "offline": true,
+  "answer_disclosures_default_closed": true,
+  "scope": "Current scalar attention/output-weight exercise; no saved row per stretch"
+}

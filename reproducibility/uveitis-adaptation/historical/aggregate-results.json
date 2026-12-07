@@ -1,0 +1,75 @@
+{
+  "selected_pass": 6,
+  "passes_run": 8,
+  "comparisons": {
+    "original": {
+      "metrics": {
+        "validation": {
+          "sum_nll_nats": 26315.53662109375,
+          "tokens": 9477,
+          "utf8_bytes": 38591,
+          "cross_entropy_nats": 2.776779215056848,
+          "bits_per_byte": 0.9837862242902194,
+          "top1_accuracy": 0.4572121979529387,
+          "records": 58,
+          "execution_batch_size": 8
+        },
+        "test": {
+          "sum_nll_nats": 26742.5263671875,
+          "tokens": 9678,
+          "utf8_bytes": 41446,
+          "cross_entropy_nats": 2.7632285975601882,
+          "bits_per_byte": 0.9308813919505803,
+          "top1_accuracy": 0.45339946269890474,
+          "records": 56,
+          "execution_batch_size": 8
+        },
+        "wiki": {
+          "sum_nll_nats": 183610.06787109375,
+          "tokens": 78024,
+          "utf8_bytes": 299982,
+          "cross_entropy_nats": 2.3532511518390975,
+          "bits_per_byte": 0.8830307630954956,
+          "top1_accuracy": 0.5147390546498514,
+          "records": 256,
+          "execution_batch_size": 8
+        }
+      }
+    },
+    "uveitis": {
+      "metrics": {
+        "validation": {
+          "sum_nll_nats": 22397.26708984375,
+          "tokens": 9477,
+          "utf8_bytes": 38591,
+          "cross_entropy_nats": 2.3633288055126886,
+          "bits_per_byte": 0.8373047124972963,
+          "top1_accuracy": 0.5026907249129471,
+          "records": 58,
+          "execution_batch_size": 8
+        },
+        "test": {
+          "sum_nll_nats": 22574.519287109375,
+          "tokens": 9678,
+          "utf8_bytes": 41446,
+          "cross_entropy_nats": 2.3325603727122726,
+          "bits_per_byte": 0.7857971101183456,
+          "top1_accuracy": 0.5023765240752222,
+          "records": 56,
+          "execution_batch_size": 8
+        },
+        "wiki": {
+          "sum_nll_nats": 190235.58911132812,
+          "tokens": 78024,
+          "utf8_bytes": 299982,
+          "cross_entropy_nats": 2.4381676037030675,
+          "bits_per_byte": 0.9148946970535018,
+          "top1_accuracy": 0.5013585563416385,
+          "records": 256,
+          "execution_batch_size": 8
+        }
+      }
+    }
+  },
+  "status": "Historical recorded study; not a new retraining result."
+}

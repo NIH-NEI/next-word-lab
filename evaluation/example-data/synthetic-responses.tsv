@@ -1,0 +1,15 @@
+participant_id	stage	matched_pair	1	2	3	4	5	6	7	8	9	101	102	103	104	11	12
+SYNTHETIC_01	before	TRUE	B	C	D	B	D	D	E	B	B	C	B	C	A	SYNTHETIC TEST FIXTURE — not a participant response.	SYNTHETIC TEST FIXTURE — not a participant response.
+SYNTHETIC_01	after	TRUE	B	D	D	D	C	D	B	C	D	A	B	C	C	SYNTHETIC TEST FIXTURE — not a participant response.	SYNTHETIC TEST FIXTURE — not a participant response.
+SYNTHETIC_02	before	TRUE	B	E		D	A	D	E	A	C	A	B	B	A	SYNTHETIC TEST FIXTURE — not a participant response.	SYNTHETIC TEST FIXTURE — not a participant response.
+SYNTHETIC_02	after	TRUE	C	B	E	A	A	D	E	C	D	B	B	C	A	SYNTHETIC TEST FIXTURE — not a participant response.	SYNTHETIC TEST FIXTURE — not a participant response.
+SYNTHETIC_03	before	TRUE	E	B	A	B	D	D	E	E	A	B	C	A	B	SYNTHETIC TEST FIXTURE — not a participant response.	SYNTHETIC TEST FIXTURE — not a participant response.
+SYNTHETIC_03	after	TRUE	B	B	E	E	D	E	E	D	A	C	C	C	A	SYNTHETIC TEST FIXTURE — not a participant response.	SYNTHETIC TEST FIXTURE — not a participant response.
+SYNTHETIC_04	before	TRUE	B	B	E	E	C	C	A	D	A	B	C	A	C	SYNTHETIC TEST FIXTURE — not a participant response.	SYNTHETIC TEST FIXTURE — not a participant response.
+SYNTHETIC_04	after	TRUE	A	D	C	B	B	E	E	D	A	C	B	B	A	SYNTHETIC TEST FIXTURE — not a participant response.	SYNTHETIC TEST FIXTURE — not a participant response.
+SYNTHETIC_05	before	TRUE	A	C	C	A	D	B	B	A	D	B	B	A	A	SYNTHETIC TEST FIXTURE — not a participant response.	SYNTHETIC TEST FIXTURE — not a participant response.
+SYNTHETIC_05	after	TRUE	B	B	D	E	A	A	A	E	C	B	B	A	C	SYNTHETIC TEST FIXTURE — not a participant response.	SYNTHETIC TEST FIXTURE — not a participant response.
+SYNTHETIC_06	before	TRUE	E	E	C	C	B	D	C	C	E	C	A	B	C	SYNTHETIC TEST FIXTURE — not a participant response.	SYNTHETIC TEST FIXTURE — not a participant response.
+SYNTHETIC_06	after	TRUE	E	C	E	D	A	D	E	B	E	C	B	A	C	SYNTHETIC TEST FIXTURE — not a participant response.	SYNTHETIC TEST FIXTURE — not a participant response.
+SYNTHETIC_07	before	FALSE	A	B	E	D	A	E	C	C	E	C	C	A	A	SYNTHETIC TEST FIXTURE — not a participant response.	SYNTHETIC TEST FIXTURE — not a participant response.
+SYNTHETIC_08	before	FALSE	C	A	A	C	B	C	E	E	A	C	C	B	A	SYNTHETIC TEST FIXTURE — not a participant response.	SYNTHETIC TEST FIXTURE — not a participant response.

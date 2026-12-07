@@ -1,0 +1,1958 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<<
+/Producer (pypdf)
+>>
+endobj
+2 0 obj
+<<
+/Type /Pages
+/Count 5
+/Kids [ 4 0 R 9 0 R 14 0 R 19 0 R 24 0 R ]
+>>
+endobj
+3 0 obj
+<<
+/Type /Catalog
+/Pages 2 0 R
+>>
+endobj
+4 0 obj
+<<
+/Contents 5 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Resources <<
+/Font <<
+/F1 6 0 R
+/F1-0 7 0 R
+/F2 8 0 R
+>>
+/ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Annots [ ]
+/Parent 2 0 R
+>>
+endobj
+5 0 obj
+<<
+/Length 5956
+>>
+stream
+q
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+.352941 .396078 .439216 rg
+BT /F1 8 Tf 9.6 TL ET
+BT 1 0 0 1 36 24 Tm (Transformer-in-Paper | v2.0.0) Tj T* ET
+BT 1 0 0 1 554.8276 24 Tm (1) Tj T* ET
+Q
+q
+1 0 0 1 42 795.8898 cm
+q
+.141176 .478431 .529412 rg
+BT 1 0 0 1 0 2.8 Tm /F2 9.2 Tf 12 TL (TRANSFORMER-IN-PAPER / PARTICIPANT CARD) Tj T* ET
+Q
+Q
+q
+1 0 0 1 42 762.8898 cm
+q
+.082353 .219608 .294118 rg
+BT 1 0 0 1 0 4 Tm /F2 23 Tf 27 TL (1. Start with saved model numbers) Tj T* ET
+Q
+Q
+q
+1 0 0 1 42 737.4898 cm
+q
+.082353 .219608 .294118 rg
+BT 1 0 0 1 0 3.6 Tm /F1 11.8 Tf 15.4 TL (Give the text reusable numbers and identify the saved multipliers that the calculation will use.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 42 717.4898 cm
+q
+.141176 .478431 .529412 rg
+BT 1 0 0 1 0 2.8 Tm /F2 9.2 Tf 12 TL (FORWARD CALCULATION: USE CURRENT WEIGHTS; DO NOT CHANGE THEM) Tj T* ET
+Q
+Q
+q
+1 0 0 1 42 698.2898 cm
+q
+.352941 .396078 .439216 rg
+BT 1 0 0 1 0 3.1 Tm /F2 10.1 Tf 13.2 TL (Input stretch: Once upon a) Tj T* ET
+Q
+Q
+q
+1 0 0 1 42 675.8898 cm
+q
+BT 1 0 0 1 0 3.6 Tm 15.4 TL /F1 11.8 Tf .082353 .219608 .294118 rg (A ) Tj /F2 11.8 Tf (token) Tj /F1 11.8 Tf ( is one reusable text piece; each whole word is one token in this paper example.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 42 584.9898 cm
+q
+.082353 .219608 .294118 RG
+.933333 .960784 .968627 rg
+1.25 w
+n
+5 0 m
+506.2756 0 l
+509.0396 0 511.2756 2.236 511.2756 5 c
+511.2756 77.9 l
+511.2756 80.664 509.0396 82.9 506.2756 82.9 c
+5 82.9 l
+2.236 82.9 0 80.664 0 77.9 c
+0 5 l
+0 2.236 2.236 0 5 0 c
+h
+B*
+[] 0 d
+q
+1 0 0 1 11 59.4 cm
+q
+.082353 .219608 .294118 rg
+BT 1 0 0 1 0 3 Tm /F2 10.5 Tf 13.5 TL (SAVED MODEL NUMBERS - READ, DO NOT CHANGE YET) Tj T* ET
+Q
+Q
+q
+1 0 0 1 11 10 cm
+q
+BT 1 0 0 1 0 33.1 Tm 14.8 TL /F1 11.3 Tf .082353 .219608 .294118 rg (Token numbers: ) Tj /F2 11.3 Tf (Once = 1; upon = 2; a = 3.) Tj /F1 11.3 Tf  T* (Query weight ) Tj /F2 11.3 Tf (wQ = 1) Tj /F1 11.3 Tf (; key weight ) Tj /F2 11.3 Tf (wK = 0.5) Tj /F1 11.3 Tf (.) Tj  T* (Output weights: ) Tj /F2 11.3 Tf (time = 0.2; little = 0.5; store = -0.1.) Tj T* ET
+Q
+Q
+Q
+Q
+q
+1 0 0 1 42 574.9898 cm
+Q
+q
+1 0 0 1 42 422.9898 cm
+q
+.917647 .952941 .956863 rg
+n 0 152 523.2756 -30.4 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 8 129.6 cm
+q
+.082353 .219608 .294118 rg
+BT 1 0 0 1 0 3.3 Tm /F1 11.1 Tf 14.4 TL (Saved item) Tj T* ET
+Q
+Q
+q
+1 0 0 1 153 129.6 cm
+q
+.082353 .219608 .294118 rg
+BT 1 0 0 1 0 3.3 Tm /F1 11.1 Tf 14.4 TL (What it does) Tj T* ET
+Q
+Q
+q
+1 0 0 1 8 99.2 cm
+q
+.082353 .219608 .294118 rg
+BT 1 0 0 1 0 3.3 Tm /F1 11.1 Tf 14.4 TL (Token number) Tj T* ET
+Q
+Q
+q
+1 0 0 1 153 99.2 cm
+q
+.082353 .219608 .294118 rg
+BT 1 0 0 1 0 3.3 Tm /F1 11.1 Tf 14.4 TL (A small reusable starting pattern for a word.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 8 68.8 cm
+q
+.082353 .219608 .294118 rg
+BT 1 0 0 1 0 3.3 Tm /F1 11.1 Tf 14.4 TL (Query weight wQ) Tj T* ET
+Q
+Q
+q
+1 0 0 1 153 68.8 cm
+q
+.082353 .219608 .294118 rg
+BT 1 0 0 1 0 3.3 Tm /F1 11.1 Tf 14.4 TL (Multiplies the final input token's number to make the calculated query Q.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 8 38.4 cm
+q
+.082353 .219608 .294118 rg
+BT 1 0 0 1 0 3.3 Tm /F1 11.1 Tf 14.4 TL (Key weight wK) Tj T* ET
+Q
+Q
+q
+1 0 0 1 153 38.4 cm
+q
+.082353 .219608 .294118 rg
+BT 1 0 0 1 0 3.3 Tm /F1 11.1 Tf 14.4 TL (Multiplies each input token's number to make its calculated key K.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 8 8 cm
+q
+.082353 .219608 .294118 rg
+BT 1 0 0 1 0 3.3 Tm /F1 11.1 Tf 14.4 TL (Output weight) Tj T* ET
+Q
+Q
+q
+1 0 0 1 153 8 cm
+q
+.082353 .219608 .294118 rg
+BT 1 0 0 1 0 3.3 Tm /F1 11.1 Tf 14.4 TL (Multiplies the mixed summary to score a possible next token.) Tj T* ET
+Q
+Q
+q
+1 J
+1 j
+.784314 .819608 .835294 RG
+.45 w
+n 0 152 m 523.2756 152 l S
+n 0 0 m 523.2756 0 l S
+n 0 0 m 0 152 l S
+n 523.2756 0 m 523.2756 152 l S
+n 0 121.6 m 523.2756 121.6 l S
+n 0 91.2 m 523.2756 91.2 l S
+n 0 60.8 m 523.2756 60.8 l S
+n 0 30.4 m 523.2756 30.4 l S
+n 145 0 m 145 152 l S
+Q
+Q
+Q
+q
+1 0 0 1 42 412.9898 cm
+Q
+q
+1 0 0 1 42 382.1898 cm
+q
+BT 1 0 0 1 0 19 Tm 15.4 TL /F2 11.8 Tf .082353 .219608 .294118 rg (Your action:) Tj /F1 11.8 Tf ( cut the three input tokens and saved-model card from starting-story.pdf, page 2.) Tj T* (Keep the saved-model card separate from your working calculations.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 42 306.0898 cm
+q
+.352941 .396078 .439216 RG
+.980392 .984314 .984314 rg
+1.25 w
+[4 3] 0 d
+n
+5 0 m
+506.2756 0 l
+509.0396 0 511.2756 2.236 511.2756 5 c
+511.2756 63.1 l
+511.2756 65.864 509.0396 68.1 506.2756 68.1 c
+5 68.1 l
+2.236 68.1 0 65.864 0 63.1 c
+0 5 l
+0 2.236 2.236 0 5 0 c
+h
+B*
+[] 0 d
+q
+1 0 0 1 11 44.6 cm
+q
+.082353 .219608 .294118 rg
+BT 1 0 0 1 0 3 Tm /F2 10.5 Tf 13.5 TL (TEMPORARY WORKING NUMBERS - CALCULATE LATER) Tj T* ET
+Q
+Q
+q
+1 0 0 1 11 10 cm
+q
+BT 1 0 0 1 0 18.3 Tm -0.034073 Tw 14.8 TL /F1 11.3 Tf .082353 .219608 .294118 rg (A calculated query ) Tj /F2 11.3 Tf (Q) Tj /F1 11.3 Tf ( and calculated keys ) Tj /F2 11.3 Tf (K) Tj /F1 11.3 Tf ( are results, not the saved weights ) Tj /F2 11.3 Tf (wQ) Tj /F1 11.3 Tf ( and ) Tj /F2 11.3 Tf (wK) Tj /F1 11.3 Tf (. For ) Tj /F2 11.3 Tf (V) Tj /F1 11.3 Tf (,) Tj T* 0 Tw (the value carried into the mixture, simply copy each token number.) Tj T* ET
+Q
+Q
+Q
+Q
+q
+1 0 0 1 42 296.0898 cm
+Q
+q
+1 0 0 1 42 265.2898 cm
+q
+BT 1 0 0 1 0 19 Tm 15.4 TL /F1 11.8 Tf .082353 .219608 .294118 rg (These starting values are chosen for easy arithmetic. A real model can start with small random) Tj T* (values such as ) Tj /F2 11.8 Tf (0.012) Tj /F1 11.8 Tf ( or ) Tj /F2 11.8 Tf (-0.007) Tj /F1 11.8 Tf (; training adjusts many saved numbers.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 42 230.8898 cm
+q
+BT 1 0 0 1 0 16.3 Tm 13.2 TL /F2 10.1 Tf .352941 .396078 .439216 rg (Why one number?) Tj /F1 10.1 Tf ( It keeps the hand calculation short. It is a design choice; the app later uses 128 numbers per) Tj T* (token for richer patterns.) Tj T* ET
+Q
+Q
+ 
+
+Q
+q
+0.0 0.0 595.2756 841.8898 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1-0 12 Tf
+14.4 TL
+ET
+1 1 1 rg
+n
+523.2756 10 50 28 re
+f*
+0.352941 0.396078 0.439216 rg
+BT
+/F1-0 8 Tf
+9.6 TL
+ET
+BT
+1 0 0 1 554.8276 24 Tm
+(1) Tj
+T*
+ET
+Q
+
+endstream
+endobj
+6 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+7 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+8 0 obj
+<<
+/BaseFont /Helvetica-Bold
+/Encoding /WinAnsiEncoding
+/Name /F2
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+9 0 obj
+<<
+/Contents 10 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Resources <<
+/Font <<
+/F1 11 0 R
+/F1-0 12 0 R
+/F2 13 0 R
+>>
+/ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Annots [ ]
+/Parent 2 0 R
+>>
+endobj
+10 0 obj
+<<
+/Length 8031
+>>
+stream
+q
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+.352941 .396078 .439216 rg
+BT /F1 8 Tf 9.6 TL ET
+BT 1 0 0 1 36 24 Tm (Transformer-in-Paper | v2.0.0) Tj T* ET
+BT 1 0 0 1 554.8276 24 Tm (1) Tj T* ET
+Q
+q
+1 0 0 1 42 795.8898 cm
+q
+.141176 .478431 .529412 rg
+BT 1 0 0 1 0 2.8 Tm /F2 9.2 Tf 12 TL (TRANSFORMER-IN-PAPER / PARTICIPANT CARD) Tj T* ET
+Q
+Q
+q
+1 0 0 1 42 762.8898 cm
+q
+.082353 .219608 .294118 rg
+BT 1 0 0 1 0 4 Tm /F2 23 Tf 27 TL (2. Calculate attention and mix) Tj T* ET
+Q
+Q
+q
+1 0 0 1 42 722.0898 cm
+q
+.082353 .219608 .294118 rg
+BT 1 0 0 1 0 19 Tm /F1 11.8 Tf 15.4 TL (Use the final token to calculate how much each visible token contributes to one temporary) Tj T* (summary.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 42 702.0898 cm
+q
+.141176 .478431 .529412 rg
+BT 1 0 0 1 0 2.8 Tm /F2 9.2 Tf 12 TL (FORWARD CALCULATION: USE CURRENT WEIGHTS; DO NOT CHANGE THEM) Tj T* ET
+Q
+Q
+q
+1 0 0 1 42 682.8898 cm
+q
+.352941 .396078 .439216 rg
+BT 1 0 0 1 0 3.1 Tm /F2 10.1 Tf 13.2 TL (Input stretch: Once upon a) Tj T* ET
+Q
+Q
+q
+1 0 0 1 42 622.5898 cm
+q
+.082353 .219608 .294118 RG
+.933333 .960784 .968627 rg
+1.25 w
+n
+5 0 m
+506.2756 0 l
+509.0396 0 511.2756 2.236 511.2756 5 c
+511.2756 48.3 l
+511.2756 51.064 509.0396 53.3 506.2756 53.3 c
+5 53.3 l
+2.236 53.3 0 51.064 0 48.3 c
+0 5 l
+0 2.236 2.236 0 5 0 c
+h
+B*
+[] 0 d
+q
+1 0 0 1 11 29.8 cm
+q
+.082353 .219608 .294118 rg
+BT 1 0 0 1 0 3 Tm /F2 10.5 Tf 13.5 TL (SAVED MODEL NUMBERS - UNCHANGED) Tj T* ET
+Q
+Q
+q
+1 0 0 1 11 10 cm
+q
+BT 1 0 0 1 0 3.5 Tm 14.8 TL /F1 11.3 Tf .082353 .219608 .294118 rg (Once = ) Tj /F2 11.3 Tf (1) Tj /F1 11.3 Tf (; upon = ) Tj /F2 11.3 Tf (2) Tj /F1 11.3 Tf (; a = ) Tj /F2 11.3 Tf (3) Tj /F1 11.3 Tf (; wQ = ) Tj /F2 11.3 Tf (1) Tj /F1 11.3 Tf (; wK = ) Tj /F2 11.3 Tf (0.5) Tj /F1 11.3 Tf (.) Tj T* ET
+Q
+Q
+Q
+Q
+q
+1 0 0 1 42 612.5898 cm
+Q
+q
+1 0 0 1 42 581.7898 cm
+q
+BT 1 0 0 1 0 19 Tm 15.4 TL /F2 11.8 Tf .082353 .219608 .294118 rg (Query Q) Tj /F1 11.8 Tf ( supplies the comparison number for the final token. ) Tj /F2 11.8 Tf (Key K) Tj /F1 11.8 Tf ( supplies a number for each) Tj T* (token to compare with it.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 42 558.3898 cm
+q
+.082353 .219608 .294118 rg
+BT 1 0 0 1 0 3.6 Tm /F2 11.8 Tf 15.4 TL (Q for a = 3 x wQ = 3 x 1 = ____________) Tj T* ET
+Q
+Q
+q
+1 0 0 1 42 428.7898 cm
+q
+.917647 .952941 .956863 rg
+n 0 121.6 523.2756 -30.4 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 8 99.2 cm
+q
+.082353 .219608 .294118 rg
+BT 1 0 0 1 0 3.3 Tm /F1 11.1 Tf 14.4 TL (Token / copied V) Tj T* ET
+Q
+Q
+q
+1 0 0 1 113 99.2 cm
+q
+.082353 .219608 .294118 rg
+BT 1 0 0 1 0 3.3 Tm /F1 11.1 Tf 14.4 TL (Calculated key K) Tj T* ET
+Q
+Q
+q
+1 0 0 1 303 99.2 cm
+q
+.082353 .219608 .294118 rg
+BT 1 0 0 1 0 3.3 Tm /F1 11.1 Tf 14.4 TL (Matching score = Q x K) Tj T* ET
+Q
+Q
+q
+1 0 0 1 8 68.8 cm
+q
+.082353 .219608 .294118 rg
+BT 1 0 0 1 0 3.3 Tm /F1 11.1 Tf 14.4 TL (Once / 1) Tj T* ET
+Q
+Q
+q
+1 0 0 1 113 68.8 cm
+q
+.082353 .219608 .294118 rg
+BT 1 0 0 1 0 3.3 Tm /F1 11.1 Tf 14.4 TL (1 x 0.5 = ____________) Tj T* ET
+Q
+Q
+q
+1 0 0 1 303 68.8 cm
+q
+.082353 .219608 .294118 rg
+BT 1 0 0 1 0 3.3 Tm /F1 11.1 Tf 14.4 TL (Q x K = ____________) Tj T* ET
+Q
+Q
+q
+1 0 0 1 8 38.4 cm
+q
+.082353 .219608 .294118 rg
+BT 1 0 0 1 0 3.3 Tm /F1 11.1 Tf 14.4 TL (upon / 2) Tj T* ET
+Q
+Q
+q
+1 0 0 1 113 38.4 cm
+q
+.082353 .219608 .294118 rg
+BT 1 0 0 1 0 3.3 Tm /F1 11.1 Tf 14.4 TL (2 x 0.5 = ____________) Tj T* ET
+Q
+Q
+q
+1 0 0 1 303 38.4 cm
+q
+.082353 .219608 .294118 rg
+BT 1 0 0 1 0 3.3 Tm /F1 11.1 Tf 14.4 TL (Q x K = ____________) Tj T* ET
+Q
+Q
+q
+1 0 0 1 8 8 cm
+q
+.082353 .219608 .294118 rg
+BT 1 0 0 1 0 3.3 Tm /F1 11.1 Tf 14.4 TL (a / 3) Tj T* ET
+Q
+Q
+q
+1 0 0 1 113 8 cm
+q
+.082353 .219608 .294118 rg
+BT 1 0 0 1 0 3.3 Tm /F1 11.1 Tf 14.4 TL (3 x 0.5 = ____________) Tj T* ET
+Q
+Q
+q
+1 0 0 1 303 8 cm
+q
+.082353 .219608 .294118 rg
+BT 1 0 0 1 0 3.3 Tm /F1 11.1 Tf 14.4 TL (Q x K = ____________) Tj T* ET
+Q
+Q
+q
+1 J
+1 j
+.784314 .819608 .835294 RG
+.45 w
+n 0 121.6 m 523.2756 121.6 l S
+n 0 0 m 523.2756 0 l S
+n 0 0 m 0 121.6 l S
+n 523.2756 0 m 523.2756 121.6 l S
+n 0 91.2 m 523.2756 91.2 l S
+n 0 60.8 m 523.2756 60.8 l S
+n 0 30.4 m 523.2756 30.4 l S
+n 105 0 m 105 121.6 l S
+n 295 0 m 295 121.6 l S
+Q
+Q
+Q
+q
+1 0 0 1 42 418.7898 cm
+Q
+q
+1 0 0 1 42 392.3898 cm
+q
+BT 1 0 0 1 0 16.3 Tm 13.2 TL /F2 10.1 Tf .352941 .396078 .439216 rg (Calculator A:) Tj /F1 10.1 Tf ( enter your three matching scores in token order. Copy its ) Tj /F2 10.1 Tf (worksheet fractions) Tj /F1 10.1 Tf ( below; they total 1) Tj T* (\(100%\).) Tj T* ET
+Q
+Q
+q
+1 0 0 1 42 263.7898 cm
+q
+.917647 .952941 .956863 rg
+n 0 121.6 523.2756 -30.4 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 8 99.2 cm
+q
+.082353 .219608 .294118 rg
+BT 1 0 0 1 0 3.3 Tm /F1 11.1 Tf 14.4 TL (Token) Tj T* ET
+Q
+Q
+q
+1 0 0 1 73 99.2 cm
+q
+.082353 .219608 .294118 rg
+BT 1 0 0 1 0 3.3 Tm /F1 11.1 Tf 14.4 TL (Mixing fraction) Tj T* ET
+Q
+Q
+q
+1 0 0 1 218 99.2 cm
+q
+.082353 .219608 .294118 rg
+BT 1 0 0 1 0 3.3 Tm /F1 11.1 Tf 14.4 TL (Multiply by V) Tj T* ET
+Q
+Q
+q
+1 0 0 1 383 99.2 cm
+q
+.082353 .219608 .294118 rg
+BT 1 0 0 1 0 3.3 Tm /F1 11.1 Tf 14.4 TL (Contribution) Tj T* ET
+Q
+Q
+q
+1 0 0 1 8 68.8 cm
+q
+.082353 .219608 .294118 rg
+BT 1 0 0 1 0 3.3 Tm /F1 11.1 Tf 14.4 TL (Once) Tj T* ET
+Q
+Q
+q
+1 0 0 1 73 68.8 cm
+q
+.082353 .219608 .294118 rg
+BT 1 0 0 1 0 3.3 Tm /F1 11.1 Tf 14.4 TL (____________) Tj T* ET
+Q
+Q
+q
+1 0 0 1 218 68.8 cm
+q
+.082353 .219608 .294118 rg
+BT 1 0 0 1 0 3.3 Tm /F1 11.1 Tf 14.4 TL (fraction x 1) Tj T* ET
+Q
+Q
+q
+1 0 0 1 383 68.8 cm
+q
+.082353 .219608 .294118 rg
+BT 1 0 0 1 0 3.3 Tm /F1 11.1 Tf 14.4 TL (____________) Tj T* ET
+Q
+Q
+q
+1 0 0 1 8 38.4 cm
+q
+.082353 .219608 .294118 rg
+BT 1 0 0 1 0 3.3 Tm /F1 11.1 Tf 14.4 TL (upon) Tj T* ET
+Q
+Q
+q
+1 0 0 1 73 38.4 cm
+q
+.082353 .219608 .294118 rg
+BT 1 0 0 1 0 3.3 Tm /F1 11.1 Tf 14.4 TL (____________) Tj T* ET
+Q
+Q
+q
+1 0 0 1 218 38.4 cm
+q
+.082353 .219608 .294118 rg
+BT 1 0 0 1 0 3.3 Tm /F1 11.1 Tf 14.4 TL (fraction x 2) Tj T* ET
+Q
+Q
+q
+1 0 0 1 383 38.4 cm
+q
+.082353 .219608 .294118 rg
+BT 1 0 0 1 0 3.3 Tm /F1 11.1 Tf 14.4 TL (____________) Tj T* ET
+Q
+Q
+q
+1 0 0 1 8 8 cm
+q
+.082353 .219608 .294118 rg
+BT 1 0 0 1 0 3.3 Tm /F1 11.1 Tf 14.4 TL (a) Tj T* ET
+Q
+Q
+q
+1 0 0 1 73 8 cm
+q
+.082353 .219608 .294118 rg
+BT 1 0 0 1 0 3.3 Tm /F1 11.1 Tf 14.4 TL (____________) Tj T* ET
+Q
+Q
+q
+1 0 0 1 218 8 cm
+q
+.082353 .219608 .294118 rg
+BT 1 0 0 1 0 3.3 Tm /F1 11.1 Tf 14.4 TL (fraction x 3) Tj T* ET
+Q
+Q
+q
+1 0 0 1 383 8 cm
+q
+.082353 .219608 .294118 rg
+BT 1 0 0 1 0 3.3 Tm /F1 11.1 Tf 14.4 TL (____________) Tj T* ET
+Q
+Q
+q
+1 J
+1 j
+.784314 .819608 .835294 RG
+.45 w
+n 0 121.6 m 523.2756 121.6 l S
+n 0 0 m 523.2756 0 l S
+n 0 0 m 0 121.6 l S
+n 523.2756 0 m 523.2756 121.6 l S
+n 0 91.2 m 523.2756 91.2 l S
+n 0 60.8 m 523.2756 60.8 l S
+n 0 30.4 m 523.2756 30.4 l S
+n 65 0 m 65 121.6 l S
+n 210 0 m 210 121.6 l S
+n 375 0 m 375 121.6 l S
+Q
+Q
+Q
+q
+1 0 0 1 42 253.7898 cm
+Q
+q
+1 0 0 1 42 170.8898 cm
+q
+.352941 .396078 .439216 RG
+.980392 .984314 .984314 rg
+1.25 w
+[4 3] 0 d
+n
+5 0 m
+506.2756 0 l
+509.0396 0 511.2756 2.236 511.2756 5 c
+511.2756 77.9 l
+511.2756 80.664 509.0396 82.9 506.2756 82.9 c
+5 82.9 l
+2.236 82.9 0 80.664 0 77.9 c
+0 5 l
+0 2.236 2.236 0 5 0 c
+h
+B*
+[] 0 d
+q
+1 0 0 1 11 59.4 cm
+q
+.082353 .219608 .294118 rg
+BT 1 0 0 1 0 3 Tm /F2 10.5 Tf 13.5 TL (TEMPORARY WORKING NUMBERS - DO NOT SAVE AS WEIGHTS) Tj T* ET
+Q
+Q
+q
+1 0 0 1 11 10 cm
+q
+BT 1 0 0 1 0 33.1 Tm 14.8 TL /F1 11.3 Tf .082353 .219608 .294118 rg (Add the contributions: ) Tj /F2 11.3 Tf (summary h = ____________) Tj /F1 11.3 Tf (.) Tj  T* -0.030934 Tw (Mixing shares tell how much of each V enters this summary. The summary is not a probability or a) Tj T* 0 Tw (new saved value for a.) Tj T* ET
+Q
+Q
+Q
+Q
+q
+1 0 0 1 42 160.8898 cm
+Q
+q
+1 0 0 1 42 134.4898 cm
+q
+BT 1 0 0 1 0 16.3 Tm 13.2 TL /F2 10.1 Tf .352941 .396078 .439216 rg (Attention) Tj /F1 10.1 Tf ( is this input-dependent mixing. Keys come from each token; the matching scores and shares also) Tj T* (depend on the final token's query.) Tj T* ET
+Q
+Q
+ 
+
+Q
+q
+0.0 0.0 595.2756 841.8898 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1-0 12 Tf
+14.4 TL
+ET
+1 1 1 rg
+n
+523.2756 10 50 28 re
+f*
+0.352941 0.396078 0.439216 rg
+BT
+/F1-0 8 Tf
+9.6 TL
+ET
+BT
+1 0 0 1 554.8276 24 Tm
+(2) Tj
+T*
+ET
+Q
+
+endstream
+endobj
+11 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+12 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+13 0 obj
+<<
+/BaseFont /Helvetica-Bold
+/Encoding /WinAnsiEncoding
+/Name /F2
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+14 0 obj
+<<
+/Contents 15 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Resources <<
+/Font <<
+/F1 16 0 R
+/F1-0 17 0 R
+/F2 18 0 R
+>>
+/ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Annots [ ]
+/Parent 2 0 R
+>>
+endobj
+15 0 obj
+<<
+/Length 6022
+>>
+stream
+q
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+.352941 .396078 .439216 rg
+BT /F1 8 Tf 9.6 TL ET
+BT 1 0 0 1 36 24 Tm (Transformer-in-Paper | v2.0.0) Tj T* ET
+BT 1 0 0 1 554.8276 24 Tm (1) Tj T* ET
+Q
+q
+1 0 0 1 42 795.8898 cm
+q
+.141176 .478431 .529412 rg
+BT 1 0 0 1 0 2.8 Tm /F2 9.2 Tf 12 TL (TRANSFORMER-IN-PAPER / PARTICIPANT CARD) Tj T* ET
+Q
+Q
+q
+1 0 0 1 42 762.8898 cm
+q
+.082353 .219608 .294118 rg
+BT 1 0 0 1 0 4 Tm /F2 23 Tf 27 TL (3. Score possible next tokens) Tj T* ET
+Q
+Q
+q
+1 0 0 1 42 737.4898 cm
+q
+.082353 .219608 .294118 rg
+BT 1 0 0 1 0 3.6 Tm /F1 11.8 Tf 15.4 TL (Use the temporary summary and saved output weights to calculate three candidate scores.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 42 717.4898 cm
+q
+.141176 .478431 .529412 rg
+BT 1 0 0 1 0 2.8 Tm /F2 9.2 Tf 12 TL (FORWARD CALCULATION: USE CURRENT WEIGHTS; DO NOT CHANGE THEM) Tj T* ET
+Q
+Q
+q
+1 0 0 1 42 698.2898 cm
+q
+.352941 .396078 .439216 rg
+BT 1 0 0 1 0 3.1 Tm /F2 10.1 Tf 13.2 TL (Input stretch: Once upon a) Tj T* ET
+Q
+Q
+q
+1 0 0 1 42 637.9898 cm
+q
+.082353 .219608 .294118 RG
+.933333 .960784 .968627 rg
+1.25 w
+n
+5 0 m
+506.2756 0 l
+509.0396 0 511.2756 2.236 511.2756 5 c
+511.2756 48.3 l
+511.2756 51.064 509.0396 53.3 506.2756 53.3 c
+5 53.3 l
+2.236 53.3 0 51.064 0 48.3 c
+0 5 l
+0 2.236 2.236 0 5 0 c
+h
+B*
+[] 0 d
+q
+1 0 0 1 11 29.8 cm
+q
+.082353 .219608 .294118 rg
+BT 1 0 0 1 0 3 Tm /F2 10.5 Tf 13.5 TL (SAVED MODEL NUMBERS - UNCHANGED) Tj T* ET
+Q
+Q
+q
+1 0 0 1 11 10 cm
+q
+BT 1 0 0 1 0 3.5 Tm 14.8 TL /F1 11.3 Tf .082353 .219608 .294118 rg (Output weights: ) Tj /F2 11.3 Tf (time = 0.2; little = 0.5; store = -0.1.) Tj T* ET
+Q
+Q
+Q
+Q
+q
+1 0 0 1 42 627.9898 cm
+Q
+q
+1 0 0 1 42 574.6898 cm
+q
+.352941 .396078 .439216 RG
+.980392 .984314 .984314 rg
+1.25 w
+[4 3] 0 d
+n
+5 0 m
+506.2756 0 l
+509.0396 0 511.2756 2.236 511.2756 5 c
+511.2756 48.3 l
+511.2756 51.064 509.0396 53.3 506.2756 53.3 c
+5 53.3 l
+2.236 53.3 0 51.064 0 48.3 c
+0 5 l
+0 2.236 2.236 0 5 0 c
+h
+B*
+[] 0 d
+q
+1 0 0 1 11 29.8 cm
+q
+.082353 .219608 .294118 rg
+BT 1 0 0 1 0 3 Tm /F2 10.5 Tf 13.5 TL (TEMPORARY WORKING NUMBER) Tj T* ET
+Q
+Q
+q
+1 0 0 1 11 10 cm
+q
+BT 1 0 0 1 0 3.5 Tm 14.8 TL /F1 11.3 Tf .082353 .219608 .294118 rg (Copy your summary from Card 2: ) Tj /F2 11.3 Tf (h = ____________) Tj /F1 11.3 Tf (.) Tj T* ET
+Q
+Q
+Q
+Q
+q
+1 0 0 1 42 564.6898 cm
+Q
+q
+1 0 0 1 42 549.2898 cm
+q
+.082353 .219608 .294118 rg
+BT 1 0 0 1 0 3.6 Tm /F2 11.8 Tf 15.4 TL (Candidate score = summary h x saved output weight) Tj T* ET
+Q
+Q
+q
+1 0 0 1 42 419.6898 cm
+q
+.917647 .952941 .956863 rg
+n 0 121.6 523.2756 -30.4 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 8 99.2 cm
+q
+.082353 .219608 .294118 rg
+BT 1 0 0 1 0 3.3 Tm /F1 11.1 Tf 14.4 TL (Candidate) Tj T* ET
+Q
+Q
+q
+1 0 0 1 113 99.2 cm
+q
+.082353 .219608 .294118 rg
+BT 1 0 0 1 0 3.3 Tm /F1 11.1 Tf 14.4 TL (Saved output weight) Tj T* ET
+Q
+Q
+q
+1 0 0 1 268 99.2 cm
+q
+.082353 .219608 .294118 rg
+BT 1 0 0 1 0 3.3 Tm /F1 11.1 Tf 14.4 TL (Calculate its score) Tj T* ET
+Q
+Q
+q
+1 0 0 1 8 68.8 cm
+q
+.082353 .219608 .294118 rg
+BT 1 0 0 1 0 3.3 Tm /F1 11.1 Tf 14.4 TL (time) Tj T* ET
+Q
+Q
+q
+1 0 0 1 113 68.8 cm
+q
+.082353 .219608 .294118 rg
+BT 1 0 0 1 0 3.3 Tm /F1 11.1 Tf 14.4 TL (0.2) Tj T* ET
+Q
+Q
+q
+1 0 0 1 268 68.8 cm
+q
+.082353 .219608 .294118 rg
+BT 1 0 0 1 0 3.3 Tm /F1 11.1 Tf 14.4 TL (h x 0.2 = ____________) Tj T* ET
+Q
+Q
+q
+1 0 0 1 8 38.4 cm
+q
+.082353 .219608 .294118 rg
+BT 1 0 0 1 0 3.3 Tm /F1 11.1 Tf 14.4 TL (little) Tj T* ET
+Q
+Q
+q
+1 0 0 1 113 38.4 cm
+q
+.082353 .219608 .294118 rg
+BT 1 0 0 1 0 3.3 Tm /F1 11.1 Tf 14.4 TL (0.5) Tj T* ET
+Q
+Q
+q
+1 0 0 1 268 38.4 cm
+q
+.082353 .219608 .294118 rg
+BT 1 0 0 1 0 3.3 Tm /F1 11.1 Tf 14.4 TL (h x 0.5 = ____________) Tj T* ET
+Q
+Q
+q
+1 0 0 1 8 8 cm
+q
+.082353 .219608 .294118 rg
+BT 1 0 0 1 0 3.3 Tm /F1 11.1 Tf 14.4 TL (store) Tj T* ET
+Q
+Q
+q
+1 0 0 1 113 8 cm
+q
+.082353 .219608 .294118 rg
+BT 1 0 0 1 0 3.3 Tm /F1 11.1 Tf 14.4 TL (-0.1) Tj T* ET
+Q
+Q
+q
+1 0 0 1 268 8 cm
+q
+.082353 .219608 .294118 rg
+BT 1 0 0 1 0 3.3 Tm /F1 11.1 Tf 14.4 TL (h x -0.1 = ____________) Tj T* ET
+Q
+Q
+q
+1 J
+1 j
+.784314 .819608 .835294 RG
+.45 w
+n 0 121.6 m 523.2756 121.6 l S
+n 0 0 m 523.2756 0 l S
+n 0 0 m 0 121.6 l S
+n 523.2756 0 m 523.2756 121.6 l S
+n 0 91.2 m 523.2756 91.2 l S
+n 0 60.8 m 523.2756 60.8 l S
+n 0 30.4 m 523.2756 30.4 l S
+n 105 0 m 105 121.6 l S
+n 260 0 m 260 121.6 l S
+Q
+Q
+Q
+q
+1 0 0 1 42 409.6898 cm
+Q
+q
+1 0 0 1 42 394.2898 cm
+q
+BT 1 0 0 1 0 3.6 Tm 15.4 TL /F1 11.8 Tf .082353 .219608 .294118 rg (A ) Tj /F2 11.8 Tf (logit) Tj /F1 11.8 Tf ( is this raw preference score. It may be negative and is not yet a probability.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 42 370.8898 cm
+q
+.082353 .219608 .294118 rg
+BT 1 0 0 1 0 3.6 Tm /F1 11.8 Tf 15.4 TL (Which candidate has the largest score? ____________) Tj T* ET
+Q
+Q
+q
+1 0 0 1 42 345.8898 cm
+q
+.141176 .478431 .529412 rg
+BT 1 0 0 1 0 4 Tm /F2 13 Tf 17 TL (A separate arithmetic example) Tj T* ET
+Q
+Q
+q
+1 0 0 1 42 308.0898 cm
+q
+BT 1 0 0 1 0 19 Tm 15.4 TL /F1 11.8 Tf .082353 .219608 .294118 rg (If a different summary were ) Tj /F2 11.8 Tf (2) Tj /F1 11.8 Tf ( and a saved output weight were ) Tj /F2 11.8 Tf (0.3) Tj /F1 11.8 Tf (, the score would be ) Tj /F2 11.8 Tf (2 x 0.3 =) Tj T* (0.6) Tj /F1 11.8 Tf (.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 42 231.9898 cm
+q
+.352941 .396078 .439216 RG
+.980392 .984314 .984314 rg
+1.25 w
+[4 3] 0 d
+n
+5 0 m
+506.2756 0 l
+509.0396 0 511.2756 2.236 511.2756 5 c
+511.2756 63.1 l
+511.2756 65.864 509.0396 68.1 506.2756 68.1 c
+5 68.1 l
+2.236 68.1 0 65.864 0 63.1 c
+0 5 l
+0 2.236 2.236 0 5 0 c
+h
+B*
+[] 0 d
+q
+1 0 0 1 11 44.6 cm
+q
+.082353 .219608 .294118 rg
+BT 1 0 0 1 0 3 Tm /F2 10.5 Tf 13.5 TL (STILL NO SAVED WEIGHT CHANGES) Tj T* ET
+Q
+Q
+q
+1 0 0 1 11 10 cm
+q
+.082353 .219608 .294118 rg
+BT 1 0 0 1 0 18.3 Tm /F1 11.3 Tf 14.8 TL (Keep the three scores as working results for Card 4. Multiplying a saved weight produces a score;) Tj T* (it does not replace that saved weight.) Tj T* ET
+Q
+Q
+Q
+Q
+q
+1 0 0 1 42 221.9898 cm
+Q
+ 
+
+Q
+q
+0.0 0.0 595.2756 841.8898 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1-0 12 Tf
+14.4 TL
+ET
+1 1 1 rg
+n
+523.2756 10 50 28 re
+f*
+0.352941 0.396078 0.439216 rg
+BT
+/F1-0 8 Tf
+9.6 TL
+ET
+BT
+1 0 0 1 554.8276 24 Tm
+(3) Tj
+T*
+ET
+Q
+
+endstream
+endobj
+16 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+17 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+18 0 obj
+<<
+/BaseFont /Helvetica-Bold
+/Encoding /WinAnsiEncoding
+/Name /F2
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+19 0 obj
+<<
+/Contents 20 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Resources <<
+/Font <<
+/F1 21 0 R
+/F1-0 22 0 R
+/F2 23 0 R
+>>
+/ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Annots [ ]
+/Parent 2 0 R
+>>
+endobj
+20 0 obj
+<<
+/Length 6451
+>>
+stream
+q
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+.352941 .396078 .439216 rg
+BT /F1 8 Tf 9.6 TL ET
+BT 1 0 0 1 36 24 Tm (Transformer-in-Paper | v2.0.0) Tj T* ET
+BT 1 0 0 1 554.8276 24 Tm (1) Tj T* ET
+Q
+q
+1 0 0 1 42 795.8898 cm
+q
+.141176 .478431 .529412 rg
+BT 1 0 0 1 0 2.8 Tm /F2 9.2 Tf 12 TL (TRANSFORMER-IN-PAPER / PARTICIPANT CARD) Tj T* ET
+Q
+Q
+q
+1 0 0 1 42 762.8898 cm
+q
+.082353 .219608 .294118 rg
+BT 1 0 0 1 0 4 Tm /F2 23 Tf 27 TL (4. Calculate probabilities; then check) Tj T* ET
+Q
+Q
+q
+1 0 0 1 42 737.4898 cm
+q
+.082353 .219608 .294118 rg
+BT 1 0 0 1 0 3.6 Tm /F1 11.8 Tf 15.4 TL (Convert the three scores to next-token probabilities, then compare with the known answer.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 42 717.4898 cm
+q
+.141176 .478431 .529412 rg
+BT 1 0 0 1 0 2.8 Tm /F2 9.2 Tf 12 TL (FORWARD CALCULATION: USE CURRENT WEIGHTS; DO NOT CHANGE THEM) Tj T* ET
+Q
+Q
+q
+1 0 0 1 42 698.2898 cm
+q
+.352941 .396078 .439216 rg
+BT 1 0 0 1 0 3.1 Tm /F2 10.1 Tf 13.2 TL (Input stretch: Once upon a) Tj T* ET
+Q
+Q
+q
+1 0 0 1 42 660.4898 cm
+q
+BT 1 0 0 1 0 19 Tm -0.148334 Tw 15.4 TL /F2 11.8 Tf .082353 .219608 .294118 rg (Softmax) Tj /F1 11.8 Tf ( is a formula that turns scores into positive fractions totaling 1. Here the fractions describe) Tj T* 0 Tw (next-token probabilities across our three candidates.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 42 621.6898 cm
+q
+BT 1 0 0 1 0 19 Tm 15.4 TL /F2 11.8 Tf .082353 .219608 .294118 rg (Calculator B:) Tj /F1 11.8 Tf ( enter your Card 3 scores in order ) Tj /F2 11.8 Tf (time, little, store) Tj /F1 11.8 Tf (. Copy the calculator's) Tj T* (worksheet percentages and fractions.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 42 492.0898 cm
+q
+.917647 .952941 .956863 rg
+n 0 121.6 523.2756 -30.4 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 8 99.2 cm
+q
+.082353 .219608 .294118 rg
+BT 1 0 0 1 0 3.3 Tm /F1 11.1 Tf 14.4 TL (Candidate) Tj T* ET
+Q
+Q
+q
+1 0 0 1 108 99.2 cm
+q
+.082353 .219608 .294118 rg
+BT 1 0 0 1 0 3.3 Tm /F1 11.1 Tf 14.4 TL (Your score) Tj T* ET
+Q
+Q
+q
+1 0 0 1 248 99.2 cm
+q
+.082353 .219608 .294118 rg
+BT 1 0 0 1 0 3.3 Tm /F1 11.1 Tf 14.4 TL (Worksheet %) Tj T* ET
+Q
+Q
+q
+1 0 0 1 388 99.2 cm
+q
+.082353 .219608 .294118 rg
+BT 1 0 0 1 0 3.3 Tm /F1 11.1 Tf 14.4 TL (Fraction p) Tj T* ET
+Q
+Q
+q
+1 0 0 1 8 68.8 cm
+q
+.082353 .219608 .294118 rg
+BT 1 0 0 1 0 3.3 Tm /F1 11.1 Tf 14.4 TL (time) Tj T* ET
+Q
+Q
+q
+1 0 0 1 108 68.8 cm
+q
+.082353 .219608 .294118 rg
+BT 1 0 0 1 0 3.3 Tm /F1 11.1 Tf 14.4 TL (____________) Tj T* ET
+Q
+Q
+q
+1 0 0 1 248 68.8 cm
+q
+.082353 .219608 .294118 rg
+BT 1 0 0 1 0 3.3 Tm /F1 11.1 Tf 14.4 TL (____________) Tj T* ET
+Q
+Q
+q
+1 0 0 1 388 68.8 cm
+q
+.082353 .219608 .294118 rg
+BT 1 0 0 1 0 3.3 Tm /F1 11.1 Tf 14.4 TL (____________) Tj T* ET
+Q
+Q
+q
+1 0 0 1 8 38.4 cm
+q
+.082353 .219608 .294118 rg
+BT 1 0 0 1 0 3.3 Tm /F1 11.1 Tf 14.4 TL (little) Tj T* ET
+Q
+Q
+q
+1 0 0 1 108 38.4 cm
+q
+.082353 .219608 .294118 rg
+BT 1 0 0 1 0 3.3 Tm /F1 11.1 Tf 14.4 TL (____________) Tj T* ET
+Q
+Q
+q
+1 0 0 1 248 38.4 cm
+q
+.082353 .219608 .294118 rg
+BT 1 0 0 1 0 3.3 Tm /F1 11.1 Tf 14.4 TL (____________) Tj T* ET
+Q
+Q
+q
+1 0 0 1 388 38.4 cm
+q
+.082353 .219608 .294118 rg
+BT 1 0 0 1 0 3.3 Tm /F1 11.1 Tf 14.4 TL (____________) Tj T* ET
+Q
+Q
+q
+1 0 0 1 8 8 cm
+q
+.082353 .219608 .294118 rg
+BT 1 0 0 1 0 3.3 Tm /F1 11.1 Tf 14.4 TL (store) Tj T* ET
+Q
+Q
+q
+1 0 0 1 108 8 cm
+q
+.082353 .219608 .294118 rg
+BT 1 0 0 1 0 3.3 Tm /F1 11.1 Tf 14.4 TL (____________) Tj T* ET
+Q
+Q
+q
+1 0 0 1 248 8 cm
+q
+.082353 .219608 .294118 rg
+BT 1 0 0 1 0 3.3 Tm /F1 11.1 Tf 14.4 TL (____________) Tj T* ET
+Q
+Q
+q
+1 0 0 1 388 8 cm
+q
+.082353 .219608 .294118 rg
+BT 1 0 0 1 0 3.3 Tm /F1 11.1 Tf 14.4 TL (____________) Tj T* ET
+Q
+Q
+q
+1 J
+1 j
+.784314 .819608 .835294 RG
+.45 w
+n 0 121.6 m 523.2756 121.6 l S
+n 0 0 m 523.2756 0 l S
+n 0 0 m 0 121.6 l S
+n 523.2756 0 m 523.2756 121.6 l S
+n 0 91.2 m 523.2756 91.2 l S
+n 0 60.8 m 523.2756 60.8 l S
+n 0 30.4 m 523.2756 30.4 l S
+n 100 0 m 100 121.6 l S
+n 240 0 m 240 121.6 l S
+n 380 0 m 380 121.6 l S
+Q
+Q
+Q
+q
+1 0 0 1 42 482.0898 cm
+Q
+q
+1 0 0 1 42 413.9898 cm
+q
+.352941 .396078 .439216 RG
+.980392 .984314 .984314 rg
+1.25 w
+[4 3] 0 d
+n
+5 0 m
+506.2756 0 l
+509.0396 0 511.2756 2.236 511.2756 5 c
+511.2756 63.1 l
+511.2756 65.864 509.0396 68.1 506.2756 68.1 c
+5 68.1 l
+2.236 68.1 0 65.864 0 63.1 c
+0 5 l
+0 2.236 2.236 0 5 0 c
+h
+B*
+[] 0 d
+q
+1 0 0 1 11 44.6 cm
+q
+.082353 .219608 .294118 rg
+BT 1 0 0 1 0 3 Tm /F2 10.5 Tf 13.5 TL (PREDICTION COMPLETE: NO MODEL WEIGHTS HAVE CHANGED) Tj T* ET
+Q
+Q
+q
+1 0 0 1 11 10 cm
+q
+.082353 .219608 .294118 rg
+BT 1 0 0 1 0 18.3 Tm /F1 11.3 Tf 14.8 TL (For ordinary generation, select a next token from these probabilities and repeat with the longer) Tj T* (input. Highest-score selection uses no random draw; sampling can choose another token.) Tj T* ET
+Q
+Q
+Q
+Q
+q
+1 0 0 1 42 403.9898 cm
+Q
+q
+1 0 0 1 42 382.9898 cm
+q
+.141176 .478431 .529412 rg
+BT 1 0 0 1 0 4 Tm /F2 13 Tf 17 TL (Now reveal the story's known answer: time) Tj T* ET
+Q
+Q
+q
+1 0 0 1 42 360.5898 cm
+q
+.082353 .219608 .294118 rg
+BT 1 0 0 1 0 3.6 Tm /F1 11.8 Tf 15.4 TL (Does the current model favor that answer? ____________) Tj T* ET
+Q
+Q
+q
+1 0 0 1 42 321.7898 cm
+q
+BT 1 0 0 1 0 19 Tm 15.4 TL /F1 11.8 Tf .082353 .219608 .294118 rg (Checking the known answer is useful during training: a lower probability for the answer means a) Tj T* (larger prediction error. ) Tj /F2 11.8 Tf (Checking or calculating error still does not change saved weights.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 42 245.6898 cm
+q
+.772549 .415686 .160784 RG
+1 .956863 .913725 rg
+1.25 w
+n
+5 0 m
+506.2756 0 l
+509.0396 0 511.2756 2.236 511.2756 5 c
+511.2756 63.1 l
+511.2756 65.864 509.0396 68.1 506.2756 68.1 c
+5 68.1 l
+2.236 68.1 0 65.864 0 63.1 c
+0 5 l
+0 2.236 2.236 0 5 0 c
+h
+B*
+[] 0 d
+q
+1 0 0 1 11 44.6 cm
+q
+.082353 .219608 .294118 rg
+BT 1 0 0 1 0 3 Tm /F2 10.5 Tf 13.5 TL (STOP BEFORE CARD 5) Tj T* ET
+Q
+Q
+q
+1 0 0 1 11 10 cm
+q
+.082353 .219608 .294118 rg
+BT 1 0 0 1 0 18.3 Tm /F1 11.3 Tf 14.8 TL (Cards 1-4 calculated with the saved weights. The next card adds a separate training update. Use) Tj T* (your rounded worksheet fractions there.) Tj T* ET
+Q
+Q
+Q
+Q
+q
+1 0 0 1 42 235.6898 cm
+Q
+q
+1 0 0 1 42 209.2898 cm
+q
+.352941 .396078 .439216 rg
+BT 1 0 0 1 0 16.3 Tm /F1 10.1 Tf 13.2 TL (Example conversion: 25% = 25 / 100 = 0.25. These probabilities describe the next token; they do not measure) Tj T* (factual truth.) Tj T* ET
+Q
+Q
+ 
+
+Q
+q
+0.0 0.0 595.2756 841.8898 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1-0 12 Tf
+14.4 TL
+ET
+1 1 1 rg
+n
+523.2756 10 50 28 re
+f*
+0.352941 0.396078 0.439216 rg
+BT
+/F1-0 8 Tf
+9.6 TL
+ET
+BT
+1 0 0 1 554.8276 24 Tm
+(4) Tj
+T*
+ET
+Q
+
+endstream
+endobj
+21 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+22 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+23 0 obj
+<<
+/BaseFont /Helvetica-Bold
+/Encoding /WinAnsiEncoding
+/Name /F2
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+24 0 obj
+<<
+/Contents 25 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Resources <<
+/Font <<
+/F1 26 0 R
+/F1-0 27 0 R
+/F2 28 0 R
+>>
+/ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Annots [ ]
+/Parent 2 0 R
+>>
+endobj
+25 0 obj
+<<
+/Length 6329
+>>
+stream
+q
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+.352941 .396078 .439216 rg
+BT /F1 8 Tf 9.6 TL ET
+BT 1 0 0 1 36 24 Tm (Transformer-in-Paper | v2.0.0) Tj T* ET
+BT 1 0 0 1 554.8276 24 Tm (1) Tj T* ET
+Q
+q
+1 0 0 1 42 795.8898 cm
+q
+.141176 .478431 .529412 rg
+BT 1 0 0 1 0 2.8 Tm /F2 9.2 Tf 12 TL (TRANSFORMER-IN-PAPER / PARTICIPANT CARD) Tj T* ET
+Q
+Q
+q
+1 0 0 1 42 762.8898 cm
+q
+.082353 .219608 .294118 rg
+BT 1 0 0 1 0 4 Tm /F2 23 Tf 27 TL (5. Adjust and save output weights) Tj T* ET
+Q
+Q
+q
+1 0 0 1 42 737.4898 cm
+q
+.082353 .219608 .294118 rg
+BT 1 0 0 1 0 3.6 Tm /F1 11.8 Tf 15.4 TL (Use the known answer to change the three reusable output weights for the next training example.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 42 717.4898 cm
+q
+.141176 .478431 .529412 rg
+BT 1 0 0 1 0 2.8 Tm /F2 9.2 Tf 12 TL (TRAINING UPDATE: CHANGE ONLY THE THREE OUTPUT WEIGHTS) Tj T* ET
+Q
+Q
+q
+1 0 0 1 42 643.3898 cm
+q
+.772549 .415686 .160784 RG
+1 .956863 .913725 rg
+1.25 w
+n
+5 0 m
+506.2756 0 l
+509.0396 0 511.2756 2.236 511.2756 5 c
+511.2756 63.1 l
+511.2756 65.864 509.0396 68.1 506.2756 68.1 c
+5 68.1 l
+2.236 68.1 0 65.864 0 63.1 c
+0 5 l
+0 2.236 2.236 0 5 0 c
+h
+B*
+[] 0 d
+q
+1 0 0 1 11 44.6 cm
+q
+.082353 .219608 .294118 rg
+BT 1 0 0 1 0 3 Tm /F2 10.5 Tf 13.5 TL (TRAINING ONLY: NOW ADJUST AND SAVE OUTPUT WEIGHTS) Tj T* ET
+Q
+Q
+q
+1 0 0 1 11 10 cm
+q
+.082353 .219608 .294118 rg
+BT 1 0 0 1 0 18.3 Tm /F1 11.3 Tf 14.8 TL -0.072636 Tw (This is the step that changes stored model numbers. It follows the forward calculation; it is not part) Tj T* 0 Tw (of ordinary inference.) Tj T* ET
+Q
+Q
+Q
+Q
+q
+1 0 0 1 42 633.3898 cm
+Q
+q
+1 0 0 1 42 602.5898 cm
+q
+BT 1 0 0 1 0 19 Tm 15.4 TL /F1 11.8 Tf .082353 .219608 .294118 rg (Copy ) Tj /F2 11.8 Tf (h = ____________) Tj /F1 11.8 Tf (. Use ) Tj /F2 11.8 Tf (learning rate = 0.1) Tj /F1 11.8 Tf (, the chosen multiplier controlling the size of the) Tj T* (adjustment.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 42 563.7898 cm
+q
+BT 1 0 0 1 0 19 Tm 15.4 TL /F2 11.8 Tf .082353 .219608 .294118 rg (Change = 0.1 x h x \(target - p\)) Tj /F1 11.8 Tf  T* /F2 11.8 Tf (New saved weight = old saved weight + change) Tj T* ET
+Q
+Q
+q
+1 0 0 1 42 529.3898 cm
+q
+BT 1 0 0 1 0 16.3 Tm 13.2 TL /F2 10.1 Tf .352941 .396078 .439216 rg (Target) Tj /F1 10.1 Tf ( is ) Tj /F2 10.1 Tf (1) Tj /F1 10.1 Tf ( for the known answer time and ) Tj /F2 10.1 Tf (0) Tj /F1 10.1 Tf ( for little and store. ) Tj /F2 10.1 Tf (p) Tj /F1 10.1 Tf ( is your worksheet probability fraction from Card) Tj T* (4.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 42 357.5898 cm
+q
+.917647 .952941 .956863 rg
+n 0 164.8 523.2756 -30.4 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 8 142.4 cm
+q
+.082353 .219608 .294118 rg
+BT 1 0 0 1 0 3.3 Tm /F1 11.1 Tf 14.4 TL (Candidate / old weight) Tj T* ET
+Q
+Q
+q
+1 0 0 1 153 142.4 cm
+q
+.082353 .219608 .294118 rg
+BT 1 0 0 1 0 3.3 Tm /F1 11.1 Tf 14.4 TL (Calculate change) Tj T* ET
+Q
+Q
+q
+1 0 0 1 348 142.4 cm
+q
+.082353 .219608 .294118 rg
+BT 1 0 0 1 0 3.3 Tm /F1 11.1 Tf 14.4 TL (New saved weight) Tj T* ET
+Q
+Q
+q
+1 0 0 1 8 112 cm
+q
+.082353 .219608 .294118 rg
+BT 1 0 0 1 0 3.3 Tm /F1 11.1 Tf 14.4 TL (time / 0.20) Tj T* ET
+Q
+Q
+q
+1 0 0 1 153 97.6 cm
+q
+BT 1 0 0 1 0 17.7 Tm 14.4 TL /F1 11.1 Tf .082353 .219608 .294118 rg (0.1 x h x \(1 - p\)) Tj  T* (____________) Tj T* ET
+Q
+Q
+q
+1 0 0 1 348 97.6 cm
+q
+BT 1 0 0 1 0 17.7 Tm 14.4 TL /F1 11.1 Tf .082353 .219608 .294118 rg (0.20 + change) Tj  T* (____________) Tj T* ET
+Q
+Q
+q
+1 0 0 1 8 67.2 cm
+q
+.082353 .219608 .294118 rg
+BT 1 0 0 1 0 3.3 Tm /F1 11.1 Tf 14.4 TL (little / 0.50) Tj T* ET
+Q
+Q
+q
+1 0 0 1 153 52.8 cm
+q
+BT 1 0 0 1 0 17.7 Tm 14.4 TL /F1 11.1 Tf .082353 .219608 .294118 rg (0.1 x h x \(0 - p\)) Tj  T* (____________) Tj T* ET
+Q
+Q
+q
+1 0 0 1 348 52.8 cm
+q
+BT 1 0 0 1 0 17.7 Tm 14.4 TL /F1 11.1 Tf .082353 .219608 .294118 rg (0.50 + change) Tj  T* (____________) Tj T* ET
+Q
+Q
+q
+1 0 0 1 8 22.4 cm
+q
+.082353 .219608 .294118 rg
+BT 1 0 0 1 0 3.3 Tm /F1 11.1 Tf 14.4 TL (store / -0.10) Tj T* ET
+Q
+Q
+q
+1 0 0 1 153 8 cm
+q
+BT 1 0 0 1 0 17.7 Tm 14.4 TL /F1 11.1 Tf .082353 .219608 .294118 rg (0.1 x h x \(0 - p\)) Tj  T* (____________) Tj T* ET
+Q
+Q
+q
+1 0 0 1 348 8 cm
+q
+BT 1 0 0 1 0 17.7 Tm 14.4 TL /F1 11.1 Tf .082353 .219608 .294118 rg (-0.10 + change) Tj  T* (____________) Tj T* ET
+Q
+Q
+q
+1 J
+1 j
+.784314 .819608 .835294 RG
+.45 w
+n 0 164.8 m 523.2756 164.8 l S
+n 0 0 m 523.2756 0 l S
+n 0 0 m 0 164.8 l S
+n 523.2756 0 m 523.2756 164.8 l S
+n 0 134.4 m 523.2756 134.4 l S
+n 0 89.6 m 523.2756 89.6 l S
+n 0 44.8 m 523.2756 44.8 l S
+n 145 0 m 145 164.8 l S
+n 340 0 m 340 164.8 l S
+Q
+Q
+Q
+q
+1 0 0 1 42 347.5898 cm
+Q
+q
+1 0 0 1 42 326.5898 cm
+q
+.141176 .478431 .529412 rg
+BT 1 0 0 1 0 4 Tm /F2 13 Tf 17 TL (A different example of the update rule) Tj T* ET
+Q
+Q
+q
+1 0 0 1 42 288.7898 cm
+q
+BT 1 0 0 1 0 19 Tm -0.014323 Tw 15.4 TL /F1 11.8 Tf .082353 .219608 .294118 rg (With old weight ) Tj /F2 11.8 Tf (0.3) Tj /F1 11.8 Tf (, h ) Tj /F2 11.8 Tf (2) Tj /F1 11.8 Tf (, target ) Tj /F2 11.8 Tf (1) Tj /F1 11.8 Tf ( and p ) Tj /F2 11.8 Tf (0.4) Tj /F1 11.8 Tf (: change = 0.1 x 2 x \(1 - 0.4\) = ) Tj /F2 11.8 Tf (0.12) Tj /F1 11.8 Tf (; new weight = 0.3 +) Tj T* 0 Tw (0.12 = ) Tj /F2 11.8 Tf (0.42) Tj /F1 11.8 Tf (.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 42 212.6898 cm
+q
+.082353 .219608 .294118 RG
+.933333 .960784 .968627 rg
+1.25 w
+n
+5 0 m
+506.2756 0 l
+509.0396 0 511.2756 2.236 511.2756 5 c
+511.2756 63.1 l
+511.2756 65.864 509.0396 68.1 506.2756 68.1 c
+5 68.1 l
+2.236 68.1 0 65.864 0 63.1 c
+0 5 l
+0 2.236 2.236 0 5 0 c
+h
+B*
+[] 0 d
+q
+1 0 0 1 11 44.6 cm
+q
+.082353 .219608 .294118 rg
+BT 1 0 0 1 0 3 Tm /F2 10.5 Tf 13.5 TL (SAVED MODEL NUMBERS - REPLACE ONLY THE THREE OUTPUT WEIGHTS) Tj T* ET
+Q
+Q
+q
+1 0 0 1 11 10 cm
+q
+.082353 .219608 .294118 rg
+BT 1 0 0 1 0 18.3 Tm /F1 11.3 Tf 14.8 TL (Save your three new output weights. The next stretch starts with these latest weights. Token) Tj T* (numbers, wQ and wK stay unchanged in this restricted paper exercise.) Tj T* ET
+Q
+Q
+Q
+Q
+q
+1 0 0 1 42 202.6898 cm
+Q
+q
+1 0 0 1 42 176.2898 cm
+q
+.352941 .396078 .439216 rg
+BT 1 0 0 1 0 16.3 Tm /F1 10.1 Tf 13.2 TL (Do not save a model row named Once upon a. Working summaries, scores and mixing shares can be) Tj T* (recalculated; later examples reuse the same saved weights.) Tj T* ET
+Q
+Q
+ 
+
+Q
+q
+0.0 0.0 595.2756 841.8898 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1-0 12 Tf
+14.4 TL
+ET
+1 1 1 rg
+n
+523.2756 10 50 28 re
+f*
+0.352941 0.396078 0.439216 rg
+BT
+/F1-0 8 Tf
+9.6 TL
+ET
+BT
+1 0 0 1 554.8276 24 Tm
+(5) Tj
+T*
+ET
+Q
+
+endstream
+endobj
+26 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+27 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+28 0 obj
+<<
+/BaseFont /Helvetica-Bold
+/Encoding /WinAnsiEncoding
+/Name /F2
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+xref
+0 29
+0000000000 65535 f 
+0000000015 00000 n 
+0000000054 00000 n 
+0000000140 00000 n 
+0000000189 00000 n 
+0000000432 00000 n 
+0000006440 00000 n 
+0000006547 00000 n 
+0000006654 00000 n 
+0000006766 00000 n 
+0000007013 00000 n 
+0000015097 00000 n 
+0000015205 00000 n 
+0000015313 00000 n 
+0000015426 00000 n 
+0000015674 00000 n 
+0000021749 00000 n 
+0000021857 00000 n 
+0000021965 00000 n 
+0000022078 00000 n 
+0000022326 00000 n 
+0000028830 00000 n 
+0000028938 00000 n 
+0000029046 00000 n 
+0000029159 00000 n 
+0000029407 00000 n 
+0000035789 00000 n 
+0000035897 00000 n 
+0000036005 00000 n 
+trailer
+<<
+/Size 29
+/Root 3 0 R
+/Info 1 0 R
+>>
+startxref
+36118
+%%EOF

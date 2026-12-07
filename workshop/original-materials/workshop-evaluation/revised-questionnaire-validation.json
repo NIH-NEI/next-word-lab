@@ -1,0 +1,10 @@
+{
+  "pages": 2,
+  "questions": 12,
+  "question_and_answer_wording_verified": true,
+  "source_sha256": "06fd4fc4f6bd1ad632aead9e583eae872880eead53c181c616b5836f8c5ad6e3",
+  "written_lines_per_question": 10,
+  "page2_bottom_y": 50.769763779528205,
+  "scoring_key_and_rubrics": "excluded from participant copy",
+  "version_date": "2026-11-11"
+}

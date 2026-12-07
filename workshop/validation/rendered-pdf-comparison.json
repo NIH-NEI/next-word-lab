@@ -1,0 +1,310 @@
+{
+  "rendered_pages": 60,
+  "pdf_files": 20,
+  "dpi": 72,
+  "all_pages_rendered": true,
+  "all_pages_pixel_identical_to_original_revised_kit": true,
+  "pages": [
+    {
+      "pdf": "handouts/generation-and-seeds.pdf",
+      "page": 1,
+      "rendered_pixels_identical_to_original_revised_kit": true
+    },
+    {
+      "pdf": "handouts/glossary.pdf",
+      "page": 1,
+      "rendered_pixels_identical_to_original_revised_kit": true
+    },
+    {
+      "pdf": "handouts/glossary.pdf",
+      "page": 2,
+      "rendered_pixels_identical_to_original_revised_kit": true
+    },
+    {
+      "pdf": "handouts/numbers-and-bridge.pdf",
+      "page": 1,
+      "rendered_pixels_identical_to_original_revised_kit": true
+    },
+    {
+      "pdf": "handouts/numbers-and-bridge.pdf",
+      "page": 2,
+      "rendered_pixels_identical_to_original_revised_kit": true
+    },
+    {
+      "pdf": "handouts/scientific-checks.pdf",
+      "page": 1,
+      "rendered_pixels_identical_to_original_revised_kit": true
+    },
+    {
+      "pdf": "handouts/scientific-checks.pdf",
+      "page": 2,
+      "rendered_pixels_identical_to_original_revised_kit": true
+    },
+    {
+      "pdf": "handouts/take-home.pdf",
+      "page": 1,
+      "rendered_pixels_identical_to_original_revised_kit": true
+    },
+    {
+      "pdf": "instructor-guide.pdf",
+      "page": 1,
+      "rendered_pixels_identical_to_original_revised_kit": true
+    },
+    {
+      "pdf": "instructor-guide.pdf",
+      "page": 2,
+      "rendered_pixels_identical_to_original_revised_kit": true
+    },
+    {
+      "pdf": "instructor-guide.pdf",
+      "page": 3,
+      "rendered_pixels_identical_to_original_revised_kit": true
+    },
+    {
+      "pdf": "instructor-guide.pdf",
+      "page": 4,
+      "rendered_pixels_identical_to_original_revised_kit": true
+    },
+    {
+      "pdf": "instructor-guide.pdf",
+      "page": 5,
+      "rendered_pixels_identical_to_original_revised_kit": true
+    },
+    {
+      "pdf": "instructor-guide.pdf",
+      "page": 6,
+      "rendered_pixels_identical_to_original_revised_kit": true
+    },
+    {
+      "pdf": "instructor-guide.pdf",
+      "page": 7,
+      "rendered_pixels_identical_to_original_revised_kit": true
+    },
+    {
+      "pdf": "instructor-guide.pdf",
+      "page": 8,
+      "rendered_pixels_identical_to_original_revised_kit": true
+    },
+    {
+      "pdf": "instructor-guide.pdf",
+      "page": 9,
+      "rendered_pixels_identical_to_original_revised_kit": true
+    },
+    {
+      "pdf": "instructor-guide.pdf",
+      "page": 10,
+      "rendered_pixels_identical_to_original_revised_kit": true
+    },
+    {
+      "pdf": "instructor-guide.pdf",
+      "page": 11,
+      "rendered_pixels_identical_to_original_revised_kit": true
+    },
+    {
+      "pdf": "instructor-guide.pdf",
+      "page": 12,
+      "rendered_pixels_identical_to_original_revised_kit": true
+    },
+    {
+      "pdf": "instructor-guide.pdf",
+      "page": 13,
+      "rendered_pixels_identical_to_original_revised_kit": true
+    },
+    {
+      "pdf": "instructor-guide.pdf",
+      "page": 14,
+      "rendered_pixels_identical_to_original_revised_kit": true
+    },
+    {
+      "pdf": "instructor-guide.pdf",
+      "page": 15,
+      "rendered_pixels_identical_to_original_revised_kit": true
+    },
+    {
+      "pdf": "instructor-keys/completed-cards.pdf",
+      "page": 1,
+      "rendered_pixels_identical_to_original_revised_kit": true
+    },
+    {
+      "pdf": "instructor-keys/completed-cards.pdf",
+      "page": 2,
+      "rendered_pixels_identical_to_original_revised_kit": true
+    },
+    {
+      "pdf": "instructor-keys/completed-cards.pdf",
+      "page": 3,
+      "rendered_pixels_identical_to_original_revised_kit": true
+    },
+    {
+      "pdf": "instructor-keys/completed-cards.pdf",
+      "page": 4,
+      "rendered_pixels_identical_to_original_revised_kit": true
+    },
+    {
+      "pdf": "instructor-keys/completed-cards.pdf",
+      "page": 5,
+      "rendered_pixels_identical_to_original_revised_kit": true
+    },
+    {
+      "pdf": "instructor-keys/second-example.pdf",
+      "page": 1,
+      "rendered_pixels_identical_to_original_revised_kit": true
+    },
+    {
+      "pdf": "participant/card-1.pdf",
+      "page": 1,
+      "rendered_pixels_identical_to_original_revised_kit": true
+    },
+    {
+      "pdf": "participant/card-2.pdf",
+      "page": 1,
+      "rendered_pixels_identical_to_original_revised_kit": true
+    },
+    {
+      "pdf": "participant/card-3.pdf",
+      "page": 1,
+      "rendered_pixels_identical_to_original_revised_kit": true
+    },
+    {
+      "pdf": "participant/card-4.pdf",
+      "page": 1,
+      "rendered_pixels_identical_to_original_revised_kit": true
+    },
+    {
+      "pdf": "participant/card-5.pdf",
+      "page": 1,
+      "rendered_pixels_identical_to_original_revised_kit": true
+    },
+    {
+      "pdf": "participant/cards-1-to-5.pdf",
+      "page": 1,
+      "rendered_pixels_identical_to_original_revised_kit": true
+    },
+    {
+      "pdf": "participant/cards-1-to-5.pdf",
+      "page": 2,
+      "rendered_pixels_identical_to_original_revised_kit": true
+    },
+    {
+      "pdf": "participant/cards-1-to-5.pdf",
+      "page": 3,
+      "rendered_pixels_identical_to_original_revised_kit": true
+    },
+    {
+      "pdf": "participant/cards-1-to-5.pdf",
+      "page": 4,
+      "rendered_pixels_identical_to_original_revised_kit": true
+    },
+    {
+      "pdf": "participant/cards-1-to-5.pdf",
+      "page": 5,
+      "rendered_pixels_identical_to_original_revised_kit": true
+    },
+    {
+      "pdf": "participant/participant-pack.pdf",
+      "page": 1,
+      "rendered_pixels_identical_to_original_revised_kit": true
+    },
+    {
+      "pdf": "participant/participant-pack.pdf",
+      "page": 2,
+      "rendered_pixels_identical_to_original_revised_kit": true
+    },
+    {
+      "pdf": "participant/participant-pack.pdf",
+      "page": 3,
+      "rendered_pixels_identical_to_original_revised_kit": true
+    },
+    {
+      "pdf": "participant/participant-pack.pdf",
+      "page": 4,
+      "rendered_pixels_identical_to_original_revised_kit": true
+    },
+    {
+      "pdf": "participant/participant-pack.pdf",
+      "page": 5,
+      "rendered_pixels_identical_to_original_revised_kit": true
+    },
+    {
+      "pdf": "participant/participant-pack.pdf",
+      "page": 6,
+      "rendered_pixels_identical_to_original_revised_kit": true
+    },
+    {
+      "pdf": "participant/participant-pack.pdf",
+      "page": 7,
+      "rendered_pixels_identical_to_original_revised_kit": true
+    },
+    {
+      "pdf": "participant/participant-pack.pdf",
+      "page": 8,
+      "rendered_pixels_identical_to_original_revised_kit": true
+    },
+    {
+      "pdf": "participant/participant-pack.pdf",
+      "page": 9,
+      "rendered_pixels_identical_to_original_revised_kit": true
+    },
+    {
+      "pdf": "participant/participant-pack.pdf",
+      "page": 10,
+      "rendered_pixels_identical_to_original_revised_kit": true
+    },
+    {
+      "pdf": "participant/participant-pack.pdf",
+      "page": 11,
+      "rendered_pixels_identical_to_original_revised_kit": true
+    },
+    {
+      "pdf": "participant/participant-pack.pdf",
+      "page": 12,
+      "rendered_pixels_identical_to_original_revised_kit": true
+    },
+    {
+      "pdf": "participant/participant-pack.pdf",
+      "page": 13,
+      "rendered_pixels_identical_to_original_revised_kit": true
+    },
+    {
+      "pdf": "participant/starting-story.pdf",
+      "page": 1,
+      "rendered_pixels_identical_to_original_revised_kit": true
+    },
+    {
+      "pdf": "participant/starting-story.pdf",
+      "page": 2,
+      "rendered_pixels_identical_to_original_revised_kit": true
+    },
+    {
+      "pdf": "planning/90-minute-agenda.pdf",
+      "page": 1,
+      "rendered_pixels_identical_to_original_revised_kit": true
+    },
+    {
+      "pdf": "planning/preparation-checklist.pdf",
+      "page": 1,
+      "rendered_pixels_identical_to_original_revised_kit": true
+    },
+    {
+      "pdf": "planning/preparation-checklist.pdf",
+      "page": 2,
+      "rendered_pixels_identical_to_original_revised_kit": true
+    },
+    {
+      "pdf": "planning/printing-and-packing.pdf",
+      "page": 1,
+      "rendered_pixels_identical_to_original_revised_kit": true
+    },
+    {
+      "pdf": "planning/troubleshooting.pdf",
+      "page": 1,
+      "rendered_pixels_identical_to_original_revised_kit": true
+    },
+    {
+      "pdf": "planning/troubleshooting.pdf",
+      "page": 2,
+      "rendered_pixels_identical_to_original_revised_kit": true
+    }
+  ],
+  "visual_review": "All five contact sheets (60 rendered pages) inspected; no new clipping, overlap or blank-glyph defects observed. Every page rendered pixel-identically to the preserved revised kit."
+}

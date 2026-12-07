@@ -1,0 +1,36 @@
+{
+  "pages": 13,
+  "components": [
+    {
+      "source": "participant/starting-story.pdf",
+      "first_page": 1,
+      "last_page": 2
+    },
+    {
+      "source": "participant/cards-1-to-5.pdf",
+      "first_page": 3,
+      "last_page": 7
+    },
+    {
+      "source": "handouts/numbers-and-bridge.pdf",
+      "first_page": 8,
+      "last_page": 9
+    },
+    {
+      "source": "handouts/generation-and-seeds.pdf",
+      "first_page": 10,
+      "last_page": 10
+    },
+    {
+      "source": "handouts/scientific-checks.pdf",
+      "first_page": 11,
+      "last_page": 12
+    },
+    {
+      "source": "handouts/take-home.pdf",
+      "first_page": 13,
+      "last_page": 13
+    }
+  ],
+  "notes": "Assembled unaltered component PDFs. Original component page numbers restart; PDF viewer page count gives packet position. Stage answer-key distribution separately."
+}

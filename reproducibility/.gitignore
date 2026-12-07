@@ -1,0 +1,8 @@
+**/__pycache__/
+**/*.pyc
+work-*/
+**/sources/
+**/data/raw/
+**/data/organized/
+**/models/
+**/selected_adapter/

@@ -1,0 +1,102 @@
+[
+  {
+    "path": "handouts/numbers-and-bridge.pdf",
+    "title": "Saved numbers and the bridge to real models",
+    "audience": "Participants and instructors",
+    "description": "Distinguish saved weights from temporary calculations and compare the paper, tiny and larger models.",
+    "pages": 2,
+    "generated_by": "scripts/03_build_handouts.py",
+    "how_used": "Print the PDF or open the matching HTML; optional details expand on screen.",
+    "release": "2.0.0"
+  },
+  {
+    "path": "handouts/numbers-and-bridge.html",
+    "title": "Saved numbers and the bridge to real models",
+    "audience": "Participants and instructors",
+    "description": "Distinguish saved weights from temporary calculations and compare the paper, tiny and larger models.",
+    "pages": null,
+    "generated_by": "scripts/03_build_handouts.py",
+    "how_used": "Print the PDF or open the matching HTML; optional details expand on screen.",
+    "release": "2.0.0"
+  },
+  {
+    "path": "handouts/generation-and-seeds.pdf",
+    "title": "Repeatability, temperature and seeds",
+    "audience": "Participants with instructor facilitation",
+    "description": "Run a short controlled selection demonstration; separate repetition from scientific corroboration.",
+    "pages": 1,
+    "generated_by": "scripts/03_build_handouts.py",
+    "how_used": "Print the PDF or open the matching HTML; optional details expand on screen.",
+    "release": "2.0.0"
+  },
+  {
+    "path": "handouts/generation-and-seeds.html",
+    "title": "Repeatability, temperature and seeds",
+    "audience": "Participants with instructor facilitation",
+    "description": "Run a short controlled selection demonstration; separate repetition from scientific corroboration.",
+    "pages": null,
+    "generated_by": "scripts/03_build_handouts.py",
+    "how_used": "Print the PDF or open the matching HTML; optional details expand on screen.",
+    "release": "2.0.0"
+  },
+  {
+    "path": "handouts/scientific-checks.pdf",
+    "title": "Scientific checks: qualifications, adaptation and evidence",
+    "audience": "Participants with instructor facilitation",
+    "description": "Discuss a constructed caveat example and a recorded adapted continuation with a source check.",
+    "pages": 2,
+    "generated_by": "scripts/03_build_handouts.py",
+    "how_used": "Print the PDF or open the matching HTML; optional details expand on screen.",
+    "release": "2.0.0"
+  },
+  {
+    "path": "handouts/scientific-checks.html",
+    "title": "Scientific checks: qualifications, adaptation and evidence",
+    "audience": "Participants with instructor facilitation",
+    "description": "Discuss a constructed caveat example and a recorded adapted continuation with a source check.",
+    "pages": null,
+    "generated_by": "scripts/03_build_handouts.py",
+    "how_used": "Print the PDF or open the matching HTML; optional details expand on screen.",
+    "release": "2.0.0"
+  },
+  {
+    "path": "handouts/take-home.pdf",
+    "title": "A model computes. You check.",
+    "audience": "Participants",
+    "description": "Take away a one-page mechanism recap and practical verification prompts.",
+    "pages": 1,
+    "generated_by": "scripts/03_build_handouts.py",
+    "how_used": "Print the PDF or open the matching HTML; optional details expand on screen.",
+    "release": "2.0.0"
+  },
+  {
+    "path": "handouts/take-home.html",
+    "title": "A model computes. You check.",
+    "audience": "Participants",
+    "description": "Take away a one-page mechanism recap and practical verification prompts.",
+    "pages": null,
+    "generated_by": "scripts/03_build_handouts.py",
+    "how_used": "Print the PDF or open the matching HTML; optional details expand on screen.",
+    "release": "2.0.0"
+  },
+  {
+    "path": "handouts/glossary.pdf",
+    "title": "Plain words for the moving parts",
+    "audience": "Participants and instructors",
+    "description": "Look up brief definitions and examples without interrupting the main workshop.",
+    "pages": 2,
+    "generated_by": "scripts/03_build_handouts.py",
+    "how_used": "Print the PDF or open the matching HTML; optional details expand on screen.",
+    "release": "2.0.0"
+  },
+  {
+    "path": "handouts/glossary.html",
+    "title": "Plain words for the moving parts",
+    "audience": "Participants and instructors",
+    "description": "Look up brief definitions and examples without interrupting the main workshop.",
+    "pages": null,
+    "generated_by": "scripts/03_build_handouts.py",
+    "how_used": "Print the PDF or open the matching HTML; optional details expand on screen.",
+    "release": "2.0.0"
+  }
+]

@@ -1,0 +1,13 @@
+{
+  "status": "PASS",
+  "scope": "Synthetic analysis fixtures only; no workshop participant records or outcomes accessed.",
+  "checks": [
+    "Synthetic six-pair/two-unmatched fixture yields actual denominators, not hard-coded ten.",
+    "Duplicate ID/stage records rejected before paired scoring.",
+    "Incorrect supplied pairing flag rejected.",
+    "All-zero paired changes return zero differences and NA undefined p-values without crashing."
+  ],
+  "synthetic_complete_pairs": 6,
+  "synthetic_unmatched_baselines": 2,
+  "participant_data_used": false
+}

@@ -1,0 +1,5 @@
+# Offline teaching-document build dependencies; recorded19 November2026.
+reportlab==4.4.9
+pypdf==6.21.4
+pdfplumber==0.11.9
+Pillow==13.0.0

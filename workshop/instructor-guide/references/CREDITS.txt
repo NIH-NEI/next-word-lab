@@ -1,0 +1,7 @@
+Transformer-in-Paper / The Next Word Lab teaching materials by Vijayaraj Nagarajan and Rachel R. Caspi.
+
+Story example: TinyStories. The source data license is retained in UPSTREAM-DATA-LICENSE.txt.
+
+Larger base model: HuggingFaceTB/SmolLM2-360M, with the project uveitis adaptation used for specialist examples.
+
+Visual flow in the Learning lab was inspired by Transformer Explainer (Cho et al., 2025), DOI 10.1609/aaai.v39i28.35347.

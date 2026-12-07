@@ -1,0 +1,20 @@
+{
+  "python": "3.14.2 (main, Dec  5 2025, 16:49:16) [Clang 17.0.0 (clang-1700.6.3.2)]",
+  "packages": {
+    "torch": "2.15.0",
+    "transformers": "5.22.1",
+    "peft": "0.21.0",
+    "numpy": "2.5.4"
+  },
+  "script_sha256": {
+    "04_validate_and_report.py": "4c4d05d648de90fd76d61b7b433348014c44f71679bdcc13a5b59f8faabb66f8",
+    "02_prepare_corpus.py": "a14cc6b2cc3254784ff80e9f10fc6c5f3563bd00c69fb76f76381e9da210340a",
+    "06_verify_app.py": "b8b1b674eb5194682251d25e4a9fb909b4195ff5c871758e75910cd48549f29e",
+    "03_train_and_evaluate.py": "4fe7620ca1c01aaa8865cdf6f6c1e7177b724eb89713a9705b4c125e0e7cb559",
+    "01b_ocr_1990_paper.py": "7cfcb92f556fdd220f15209109122a8eb1287217c7af7b6408fd4152403c26d0",
+    "01_inventory_pdfs.py": "7f60e37e0517205ecdb017e0fa7754bad653fa388128cb69085ff1ee10de129e",
+    "05_install_app.py": "52f75e6417d984029550a4ac94f6dc4ebe325e6ebc7163d492d982eefc7b6c78"
+  },
+  "poppler": "pdftotext version 26.04.0",
+  "tesseract": "tesseract 5.3.4"
+}

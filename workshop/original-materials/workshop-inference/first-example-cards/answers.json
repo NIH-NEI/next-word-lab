@@ -1,0 +1,48 @@
+{
+  "attention_exact": [
+    0.039112573270687456,
+    0.1752903921400367,
+    0.7855970345892759
+  ],
+  "attention_hand": [
+    0.04,
+    0.18,
+    0.78
+  ],
+  "summary_hand": 2.74,
+  "initial_output_weights": [
+    0.2,
+    0.5,
+    -0.1
+  ],
+  "scores": [
+    0.548,
+    1.37,
+    -0.274
+  ],
+  "output_probabilities_exact": [
+    0.26920820369214027,
+    0.6124608804006422,
+    0.11833091590721766
+  ],
+  "output_probabilities_hand": [
+    0.27,
+    0.61,
+    0.12
+  ],
+  "learning_rate": 0.1,
+  "updated_output_weights": [
+    0.40002000000000004,
+    0.33286,
+    -0.13288
+  ],
+  "individual_pdf_pages": [
+    1,
+    1,
+    1,
+    1,
+    1
+  ],
+  "participant_pack_pages": 5,
+  "instructor_pack_pages": 5
+}

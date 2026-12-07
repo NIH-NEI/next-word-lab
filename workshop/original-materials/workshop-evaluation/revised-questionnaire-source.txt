@@ -1,0 +1,64 @@
+Anonymous 6-digit Code: ____________
+Circle ONE answer per question. E = Not sure.
+1. A chatbot invents a plausible explanation for an unexpected assay result. What generated this?
+A. Database lookup
+B. Next-piece scoring
+C. Random piece selection
+D. Ambiguous prompt
+E. Not sure
+2. An AI tool generates a realistic-looking scientific citation. What does this output demonstrate?
+A. Verified publication
+B. Irrelevant source
+C. Learned text pattern
+D. Repeatable proof
+E. Not sure
+3. You paste an unpublished protocol into a session; the model recalls it later. Where is it held?
+A. Saved model weights
+B. Institutional database
+C. External literature
+D. Temporary working numbers
+E. Not sure
+4. In a transformer, what is the role of attention during inference?
+A. Adjust saved weights
+B. Mix visible values
+C. Search external databases
+D. Check factual truth
+E. Not sure
+5. A study helped mice, but human safety is unknown. An AI summary states: "The drug is effective." Why?
+A. Next-piece omission
+B. Truncated reading window
+C. Automatic qualification
+D. Parameter limitation
+E. Not sure
+6. After fine-tuning on uveitis papers, a model uses specialist terms fluently. What changed?
+A. Verified scientific facts
+B. Learned specialist patterns
+C. Direct source quoting
+D. Mastered immunology
+E. Not sure
+7. Five identical prompts produce the exact same technical answer. What does this tell you?
+A. Independent corroboration
+B. Scientific consensus
+C. Zero temperature selection
+D. Internal fact-checking
+E. Not sure
+8. A model gives the next piece an 85% score. What does this percentage describe?
+A. Next-piece probability
+B. Factual accuracy
+C. Training consensus
+D. Multi-model agreement
+E. Not sure
+9. A colleague decides never to use generative AI for any lab task because it hallucinates. This stance is:
+A. Scientifically sound
+B. Factually obsolete
+C. Overly restrictive
+D. Context dependent
+E. Not sure
+10. For each task, check whether an LLM is suitable for low-verification use or requires rigorous manual verification:
+Laboratory Task	[A] Low Verification (Format / Syntax / Transformation)	[B] Rigorous Verification (Factual Ground Truth)	[C] Not sure
+i. Converting Python plotting code to R/ggplot2	[ ]	[ ]	[ ]
+ii. Checking if an IRBP mouse mutant exists	[ ]	[ ]	[ ]
+iii. Drafting a routine animal facility email	[ ]	[ ]	[ ]
+iv. Gathering grant bibliography citations	[ ]	[ ]	[ ]
+11. Name one AI task you would use in your research, and state your primary criterion for rejecting the output.
+12. Based on our uveitis example, what evidence would prove a model has become factually accurate, not just adapted to specialist patterns?

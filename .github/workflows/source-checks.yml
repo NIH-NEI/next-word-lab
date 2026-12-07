@@ -1,0 +1,24 @@
+name: Source checks
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  source:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Check out source
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7, pinned 2026-12-07
+        with:
+          persist-credentials: false
+      - name: Verify standard tools
+        run: |
+          python3 --version
+          node --version
+      - name: Check source and application JavaScript
+        run: python3 scripts/validate_source.py
+      - name: Check repository files and document links
+        run: python3 tools/check_repository.py --check

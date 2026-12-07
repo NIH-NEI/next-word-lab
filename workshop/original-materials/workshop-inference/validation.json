@@ -1,0 +1,16 @@
+{
+  "status": "PASS",
+  "pdf_pages": {
+    "worksheet": 1,
+    "key": 1
+  },
+  "stretch_not_in_tasks": true,
+  "summary": 4.818885997025484,
+  "best": "the",
+  "best_probability": 0.19820834634575402,
+  "browser_checks": [
+    "Softmax shares match numerical reference",
+    "All93 candidates included; the19.821%",
+    "Invalid score input rejected"
+  ]
+}

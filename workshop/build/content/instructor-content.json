@@ -1,0 +1,1468 @@
+{
+  "title": "Run Your Own Transformer-in-Paper Workshop: An Instructor's Guide",
+  "version": "2.0.0",
+  "date": "19 November 2026",
+  "status": "Instructor preparation and teaching guide.",
+  "manual": [
+    {
+      "id": "start",
+      "title": "Run Your Own Transformer-in-Paper Workshop: An Instructor's Guide",
+      "kicker": "START HERE | A 90-MINUTE TEACHING ROUTE",
+      "summary": "A practical, reproducible route from paper arithmetic to visual model use, fine-tuning and scientific checking.",
+      "blocks": [
+        {
+          "type": "box",
+          "title": "Who this is for",
+          "text": "For adults who are new to the technology, including biologists and other scientists. No coding or advanced mathematics is required. Participants can calculate, check with a partner or follow the instructor's worked example.",
+          "kind": "note"
+        },
+        {
+          "type": "flow",
+          "steps": [
+            "Paper numbers",
+            "Visual model",
+            "Fine-tuning",
+            "Larger model",
+            "Check outputs"
+          ]
+        },
+        {
+          "type": "h",
+          "text": "By the end, participants should be able to"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Describe text generation as repeated calculation and selection of a next piece of text.",
+            "Distinguish saved model weights from temporary calculations made for a particular input.",
+            "Explain that fine-tuning changes saved weights, while ordinary generation reuses them unchanged.",
+            "Choose a useful scientific application and describe how they would check its output."
+          ]
+        },
+        {
+          "type": "h",
+          "text": "Choose the easiest operating mode"
+        },
+        {
+          "type": "p",
+          "text": "Default: one instructor computer, a projector and printed cards. The instructor operates the full app; participants use paper and, if available, a simple browser calculator. Individual app accounts or twenty simultaneous computers are not required."
+        },
+        {
+          "type": "p",
+          "text": "Read this guide once before teaching. On the day, keep the 90-minute agenda and completed cards beside you. The participant pack contains the working materials; the instructor keys stay separate until answers are discussed."
+        }
+      ]
+    },
+    {
+      "id": "setup",
+      "title": "Choose your room and operating mode",
+      "kicker": "PLAN | 6-20 PARTICIPANTS",
+      "summary": "Use the least complex setup that lets everyone see, calculate and ask questions.",
+      "blocks": [
+        {
+          "type": "table",
+          "head": [
+            "Mode",
+            "What to prepare",
+            "How participants take part"
+          ],
+          "rows": [
+            [
+              "Projection only (recommended)",
+              "One laptop with the app ready; projector; printed cards. Browser calculator shown by instructor.",
+              "Calculate or observe on paper. Compare answers aloud; follow the same model."
+            ],
+            [
+              "Paired calculators / offline kit",
+              "One device per pair with the portable HTML kit opened in advance; projector optional.",
+              "One person calculates and one checks; swap roles. Work alone is equally acceptable."
+            ],
+            [
+              "Participant app access",
+              "A tested hosted full-app URL and access instructions, plus printed cards.",
+              "Open the same lab stages on their own devices. Instructor sets the pace."
+            ]
+          ],
+          "widths": [
+            0.24,
+            0.39,
+            0.37
+          ]
+        },
+        {
+          "type": "h",
+          "text": "Room, staffing and access"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Seat 6-20 participants where they can see the projection and write comfortably. A helper is useful above about 12 participants or when many people use devices.",
+            "Use pairs for support if useful, not as comparison groups. Do not require everyone to calculate every number.",
+            "Bring pencils, spare paper and calculators or calculator-enabled devices. A mouse, power leads, display adapter and readable projector matter more than advanced equipment.",
+            "Use a readable projected font and high contrast. Offer large-print handouts or a zoomable HTML version; never convey saved versus temporary numbers by color alone."
+          ]
+        },
+        {
+          "type": "box",
+          "title": "What is included",
+          "text": "The full Next Word Lab is a separate app and model installation. Opening this guide does not install or run the model. Calculators and the sampling companion run locally in a browser without an AI service.",
+          "kind": "note"
+        },
+        {
+          "type": "h",
+          "text": "Which computer does localhost refer to?"
+        },
+        {
+          "type": "p",
+          "text": "http://127.0.0.1:8765/ means the computer opening the link. It works for an instructor running the app locally; it will not connect participants to that instructor's computer. Give participants a tested shared host URL if they need individual app access."
+        },
+        {
+          "type": "box",
+          "title": "Fallback",
+          "text": "No working full app on the day? Use the calculators, printed bridge and prepared comparison records. State which outputs were prepared earlier. Preserve the explanation of what stays saved and what is recalculated.",
+          "kind": "note"
+        }
+      ]
+    },
+    {
+      "id": "timeline",
+      "title": "Prepare without becoming a systems administrator",
+      "kicker": "PLAN | A SIMPLE TIMELINE",
+      "summary": "Most preparation is checking the teaching route, printing the right sheets and deciding your fallback.",
+      "blocks": [
+        {
+          "type": "table",
+          "head": [
+            "When",
+            "Do this",
+            "Ready when..."
+          ],
+          "rows": [
+            [
+              "Two weeks before",
+              "Choose 60, 90 or 120 minutes; estimate numbers; book room, projection and power; choose operating mode.",
+              "An instructor owns each demonstration and knows the audience's starting level."
+            ],
+            [
+              "One week before",
+              "Walk through all five cards yourself using the completed key. Open the calculators, bridge and full app. Choose one fine-tuning example and one larger-model comparison.",
+              "You can explain the saved/temporary boundary without reading a technical definition."
+            ],
+            [
+              "One day before",
+              "Open every needed file from the downloaded folder. Warm the full app and models. Print packs and keys; prepare saved outputs.",
+              "The complete route works on the actual teaching computer, or the offline route is ready."
+            ],
+            [
+              "Thirty minutes before",
+              "Test projection, sound if used, Wi-Fi only if needed and access code. Open the agenda, guide, calculator and app in separate tabs.",
+              "A participant at the back can read the examples."
+            ],
+            [
+              "After teaching",
+              "Note unclear terms, actual timings, access problems and examples that worked. Replenish print files and record local adaptations.",
+              "The next instructor knows what to retain or improve."
+            ]
+          ],
+          "widths": [
+            0.2,
+            0.51,
+            0.29
+          ]
+        },
+        {
+          "type": "h",
+          "text": "A short technical readiness check"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Calculator A accepts 1.5, 3 and 4.5 and gives approximately 3.911%, 17.529% and 78.560%. For consistent paper arithmetic, use the prescribed worksheet shares 4%, 18% and 78%, which total 100%.",
+            "The app opens its Learning Lab and can show a saved checkpoint. Generation can add a piece. Fine-tuning has a prepared example or a completed saved version.",
+            "The larger-model base and uveitis-adapted versions return output before participants arrive. If not, switch to prepared records now.",
+            "Keep the participant PDF and all companion HTML resources available locally. Do not depend on a search engine to find workshop files."
+          ]
+        },
+        {
+          "type": "box",
+          "title": "Protect a consistent calculation track",
+          "text": "Choose the handout's prepared rounded shares for the paper arithmetic. An exact softmax calculator may give a slightly different summary and updated weights; that is expected rounding, not an error to debug during the session.",
+          "kind": "note"
+        }
+      ]
+    },
+    {
+      "id": "printing",
+      "title": "Print, pack and separate the answers",
+      "kicker": "PREPARE | FILES AND QUANTITIES",
+      "summary": "Use the participant pack for distribution and keep completed calculations in an instructor-only pile.",
+      "blocks": [
+        {
+          "type": "table",
+          "head": [
+            "Print / open",
+            "Quantity",
+            "Use"
+          ],
+          "rows": [
+            [
+              "participant/participant-pack.pdf (13 pages)",
+              "One per participant; one per pair if copies are limited.",
+              "Core pack: full story/cutouts (2), cards (5), bridge (2), generation (1), scientific checks (2), take-home (1)."
+            ],
+            [
+              "instructor-keys/completed-cards.pdf",
+              "One per instructor/helper.",
+              "Worked five-card route; reveal answers after calculation."
+            ],
+            [
+              "instructor-keys/second-example.pdf",
+              "One per participant or project once after Card 5.",
+              "Shows a new stretch using the latest saved output weights."
+            ],
+            [
+              "planning/90-minute-agenda.pdf",
+              "One per instructor/helper.",
+              "Pace the session without consulting the full guide."
+            ],
+            [
+              "tools/calculators.html",
+              "Open on instructor device; share folder or URL if paired.",
+              "Attention-share and candidate-probability calculations."
+            ],
+            [
+              "tools/sampling-lab.html",
+              "Open during Learning Lab generation.",
+              "Controlled temperature and seed demonstration."
+            ],
+            [
+              "handouts/glossary.pdf",
+              "Optional reference copy or digital link.",
+              "Short explanations for participants who want terminology."
+            ]
+          ],
+          "widths": [
+            0.44,
+            0.25,
+            0.31
+          ]
+        },
+        {
+          "type": "h",
+          "text": "Printing settings"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Use A4 portrait at actual size or fit to printable area; inspect one test copy. Use single-sided sheets so each card can be handled independently.",
+            "Black-and-white is acceptable: saved and temporary numbers also use words and different border styles.",
+            "Arrange the story first, then Cards 1-5. Keep later answer sheets aside or face down until the instructor reaches them.",
+            "If using paired packs, make sure each person can see and annotate the calculations. Do not make physical cutting essential; pointing to token boxes is enough."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "The core participant pack has 13 pages. If there are N participant packs, print N x 13 single-sided sheets, plus instructor keys and any separately distributed second examples. Prepare two spare packs. The interactive file catalogue records exact page counts for every PDF."
+        }
+      ]
+    },
+    {
+      "id": "opening",
+      "title": "Welcome, story and the calculation map",
+      "kicker": "DELIVER | 00-10 MINUTES",
+      "summary": "Start with a familiar story and a concrete promise: everyone will see which numbers are stored and which are calculated.",
+      "blocks": [
+        {
+          "type": "h",
+          "text": "Purpose and preparation"
+        },
+        {
+          "type": "p",
+          "text": "Distribute the starting story and five blank cards. Project the story and the saved/temporary visual legend. Keep the completed answer key hidden."
+        },
+        {
+          "type": "box",
+          "title": "Say",
+          "text": "“We will use small numbers to see how a language model calculates a possible next piece of text. You can work out the arithmetic, check with someone or follow the worked example. The goal is understanding the process.”",
+          "kind": "note"
+        },
+        {
+          "type": "h",
+          "text": "Show and invite participation"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Read the opening “Once upon a time...” from the Ben story. A token is one reusable piece of text; in our paper activity the displayed words act as tokens.",
+            "Cover the next word and show only “Once upon a”. The hidden story answer is used later to check the prediction, not fed into the prediction calculation.",
+            "Point to the five actions: read stored numbers; calculate an attention mix; score candidates; convert scores to probabilities; then, for training only, adjust output weights.",
+            "Explain that we use only three candidate words and a one-number summary to keep the arithmetic short. The complete story remains the common source."
+          ]
+        },
+        {
+          "type": "qa",
+          "question": "What gets saved, and what is calculated for this particular input?",
+          "answer": "Saved numbers include the token numbers, query/key multipliers and output weights. Keys, shares, summary, candidate scores and probabilities are calculated during the activity."
+        },
+        {
+          "type": "h",
+          "text": "Listen for this misconception"
+        },
+        {
+          "type": "p",
+          "text": "“The model stores a row for every sentence.” Respond: “Our model reuses shared numbers. We run those numbers through a calculation for each input.”"
+        },
+        {
+          "type": "box",
+          "title": "Fallback",
+          "text": "If time or arithmetic confidence is limited, let people complete one row and follow the rest using the instructor key. Keep the training boundary and bridge.",
+          "kind": "note"
+        },
+        {
+          "type": "p",
+          "text": "Transition: “First, let us identify the saved numbers before we calculate anything.”"
+        }
+      ]
+    },
+    {
+      "id": "cards12",
+      "title": "Cards 1-2: from saved numbers to an attention mix",
+      "kicker": "DELIVER | 10-20 MINUTES",
+      "summary": "The same saved multipliers create temporary numbers; calculating a share does not change the model.",
+      "blocks": [
+        {
+          "type": "h",
+          "text": "Card 1 | Read the saved numbers"
+        },
+        {
+          "type": "p",
+          "text": "Purpose: identify the reusable inputs to the calculation. Prepare the blank Card 1 and key. Say: “A weight here is a saved multiplier, not a fact or a meaning.” Show token numbers Once = 1, upon = 2, a = 3, saved query weight wQ = 1 and saved key weight wK = 0.5. Participants label saved numbers without changing them."
+        },
+        {
+          "type": "h",
+          "text": "Card 2 | Calculate and mix"
+        },
+        {
+          "type": "p",
+          "text": "Purpose: produce a temporary summary of the visible stretch. The final token “a” supplies the query Q = 3 x 1 = 3. Each visible token supplies its own key: K = token number x 0.5. Its matching score is Q x K. These matching scores depend on this query."
+        },
+        {
+          "type": "table",
+          "head": [
+            "Visible token",
+            "Calculated K",
+            "Matching score"
+          ],
+          "rows": [
+            [
+              "Once",
+              "1 x 0.5 = 0.5",
+              "3 x 0.5 = 1.5"
+            ],
+            [
+              "upon",
+              "2 x 0.5 = 1",
+              "3 x 1 = 3"
+            ],
+            [
+              "a",
+              "3 x 0.5 = 1.5",
+              "3 x 1.5 = 4.5"
+            ]
+          ],
+          "widths": [
+            0.24,
+            0.38,
+            0.38
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Participants calculate the matching scores and enter them into Calculator A. The softmax formula turns the scores into positive shares adding to 100%. For the agreed paper track use the prepared rounded shares 4%, 18%, 78%."
+        },
+        {
+          "type": "box",
+          "title": "Instructor answer",
+          "text": "h = 0.04 x 1 + 0.18 x 2 + 0.78 x 3 = 2.74. The letter h labels our temporary summary. It is not a probability and is not saved in place of the token “a.”",
+          "kind": "note"
+        },
+        {
+          "type": "qa",
+          "question": "Does “78% from a” mean there is a 78% chance that the next word is a?",
+          "answer": "No. It is how much of the number for a goes into this attention mixture. Next-piece probabilities are calculated later, across candidate next pieces."
+        },
+        {
+          "type": "p",
+          "text": "Check: ask a participant to identify one saved number and one temporary result. If they call K a saved weight, point back to wK, the multiplier. Transition: “We now use this summary to score possible next pieces.”"
+        }
+      ]
+    },
+    {
+      "id": "cards34",
+      "title": "Cards 3-4: score, assign chances and check",
+      "kicker": "DELIVER | 20-28 MINUTES",
+      "summary": "A calculated score is different from its saved multiplier; calculating error still does not update that multiplier.",
+      "blocks": [
+        {
+          "type": "h",
+          "text": "Card 3 | Calculate candidate scores"
+        },
+        {
+          "type": "p",
+          "text": "Purpose: connect the temporary summary to possible outputs. Prepare the candidate table with saved output weights time = 0.2, little = 0.5, store = -0.1. Participants calculate each logit: h x saved output weight. A logit is simply a score before turning scores into probabilities."
+        },
+        {
+          "type": "table",
+          "head": [
+            "Candidate",
+            "Saved output weight",
+            "Temporary score"
+          ],
+          "rows": [
+            [
+              "time",
+              "0.2",
+              "2.74 x 0.2 = 0.548"
+            ],
+            [
+              "little",
+              "0.5",
+              "2.74 x 0.5 = 1.370"
+            ],
+            [
+              "store",
+              "-0.1",
+              "2.74 x -0.1 = -0.274"
+            ]
+          ],
+          "widths": [
+            0.23,
+            0.34,
+            0.43
+          ]
+        },
+        {
+          "type": "h",
+          "text": "Card 4 | Convert scores and reveal the story answer"
+        },
+        {
+          "type": "p",
+          "text": "Participants enter the three scores into Calculator B. Softmax gives probabilities of about time = 27%, little = 61%, store = 12%. For the paper update keep the agreed rounded values 0.27, 0.61 and 0.12."
+        },
+        {
+          "type": "box",
+          "title": "Prediction complete",
+          "text": "Saved weights stay fixed during ordinary generation. A highest-score rule picks little here; sampling can pick another candidate according to its probability. Neither method checks whether the piece is scientifically true.",
+          "kind": "note"
+        },
+        {
+          "type": "p",
+          "text": "Now reveal the actual story continuation: “time.” Checking compares the prediction with that recorded answer. The target is time = 1 and the other candidates = 0. The worksheet difference is target minus predicted probability: +0.73, -0.61, -0.12. The full training loss is a different single-number summary of error; participants need not calculate a logarithm."
+        },
+        {
+          "type": "qa",
+          "question": "Have we changed a saved model weight by calculating these probabilities or target-minus-probability differences?",
+          "answer": "No. All these results are temporary. We must explicitly perform and save the training update on Card 5 to change a model weight."
+        },
+        {
+          "type": "p",
+          "text": "Fallback: reveal one score and let participants calculate the other two. Transition: stop and point to the Card 5 banner before touching the output weights."
+        }
+      ]
+    },
+    {
+      "id": "card5",
+      "title": "Card 5: make the training update explicit",
+      "kicker": "DELIVER | 28-35 MINUTES",
+      "summary": "Training uses the known answer to adjust saved output weights; ordinary generation stops before this update.",
+      "blocks": [
+        {
+          "type": "box",
+          "title": "TRAINING EXTENSION",
+          "text": "Now we are training: adjust and save output weights. Cards 1-4 calculated results using fixed weights. The checking part of Card 4 also left those weights unchanged.",
+          "kind": "training"
+        },
+        {
+          "type": "h",
+          "text": "Purpose, preparation and what to say"
+        },
+        {
+          "type": "p",
+          "text": "Prepare Card 5 and the completed instructor key. Say: “Our story tells us which piece actually followed. We use that answer to calculate an adjustment. The adjustment is a training action, not something a model automatically does for every new prompt.”"
+        },
+        {
+          "type": "p",
+          "text": "The learning rate is the size-control for an adjustment. Here it is 0.1. Use the same rule as Card 5: change = 0.1 x h x (target - p), where p is the predicted probability. Then new saved weight = old saved weight + change. Participants fill the multiplication and addition; keep several decimals until the end."
+        },
+        {
+          "type": "table",
+          "head": [
+            "Candidate",
+            "Work using h = 2.74",
+            "Save this weight"
+          ],
+          "rows": [
+            [
+              "time",
+              "0.2 + 0.1 x 2.74 x (1 - 0.27)",
+              "0.40002"
+            ],
+            [
+              "little",
+              "0.5 + 0.1 x 2.74 x (0 - 0.61)",
+              "0.33286"
+            ],
+            [
+              "store",
+              "-0.1 + 0.1 x 2.74 x (0 - 0.12)",
+              "-0.13288"
+            ]
+          ],
+          "widths": [
+            0.18,
+            0.57,
+            0.25
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Participants copy these three results into the “saved model after training” boxes. Circle the old weights and point to where the updated values will be read for the next training example."
+        },
+        {
+          "type": "qa",
+          "question": "Which other numbers changed in this paper update?",
+          "answer": "None. Our simplified exercise keeps token numbers and query/key weights fixed and updates only these three output weights. In the real tiny transformer, training adjusts many model numbers."
+        },
+        {
+          "type": "h",
+          "text": "Check and transition"
+        },
+        {
+          "type": "list",
+          "items": [
+            "The probability for the observed answer time gets an upward adjustment through its output weight; the other output weights decrease in this example.",
+            "This one update does not prove that the model now knows the story or that every future prediction improves.",
+            "Ask: “If I only generate a continuation tomorrow, do these saved values change?” Expected: no. Fine-tuning would be another explicit training operation."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Transition: “Let us see another stretch reuse the very same saved output weights.”"
+        }
+      ]
+    },
+    {
+      "id": "bridge",
+      "title": "Second example and the bridge to a real transformer",
+      "kicker": "DELIVER | 35-45 MINUTES",
+      "summary": "Another training stretch uses the latest shared weights; the real app has richer representations than one positive number.",
+      "blocks": [
+        {
+          "type": "h",
+          "text": "Prepare and show"
+        },
+        {
+          "type": "p",
+          "text": "Distribute or project instructor-keys/second-example.pdf only after the first update. It uses “there was a” and the recorded next piece “little.” Its starting output weights are the first exercise's saved values, not the original values."
+        },
+        {
+          "type": "box",
+          "title": "Say",
+          "text": "“We do not add a stored row named there was a. We reuse the shared model numbers, calculate fresh working results and, if training, adjust those shared weights again.”",
+          "kind": "note"
+        },
+        {
+          "type": "qa",
+          "question": "Both stretches end with a. Does the exercise save a new number specifically for a each time?",
+          "answer": "No. The calculated summary is temporary; the saved output weights belong to candidate next pieces. Both examples adjust the same three output weights."
+        },
+        {
+          "type": "h",
+          "text": "Use the printed and interactive bridge"
+        },
+        {
+          "type": "table",
+          "head": [
+            "Paper exercise",
+            "Tiny app",
+            "Larger model reference"
+          ],
+          "rows": [
+            [
+              "One chosen number per piece",
+              "128 learned numbers per piece",
+              "960 numbers per piece"
+            ],
+            [
+              "One attention mixture",
+              "4 layers in sequence; 4 heads per layer",
+              "32 layers; 15 query heads per layer"
+            ],
+            [
+              "Three candidate scores",
+              "2,048 candidate next-piece scores",
+              "49,152 candidate next-piece scores"
+            ],
+            [
+              "Only three output weights updated",
+              "About 1.1 million adjustable numbers",
+              "About 362 million base parameters; separate adapter updates"
+            ]
+          ],
+          "widths": [
+            0.32,
+            0.34,
+            0.34
+          ]
+        },
+        {
+          "type": "p",
+          "text": "A layer is another processing stage. A head is one attention calculation within a stage; heads in that layer work in parallel. They pass mixed numerical patterns through further processing. Saved model weights are used during both training and generation."
+        },
+        {
+          "type": "box",
+          "title": "A clear boundary to the analogy",
+          "text": "Our one-number calculation does not capture full word order and cannot illustrate all the ways real transformers change candidate rankings. Real models process lists of positive and negative numbers with position information, several attention calculations and further processing.",
+          "kind": "note"
+        },
+        {
+          "type": "p",
+          "text": "Check: ask which bridge numbers are design choices rather than evidence of factual truth. Transition: “The app lets us inspect the full sequence that the paper simplified.”"
+        }
+      ]
+    },
+    {
+      "id": "learning",
+      "title": "Learning Lab: walk through the seven stages",
+      "kicker": "DELIVER | 45-60 MINUTES",
+      "summary": "Follow the visual process using prepared checkpoints, then distinguish repeatability from reliability.",
+      "blocks": [
+        {
+          "type": "h",
+          "text": "Prepare and say"
+        },
+        {
+          "type": "p",
+          "text": "Open the Learning Lab on the instructor machine or shared host. Load a trained tiny-story checkpoint before arrival. Say: “We can inspect stages of a real small model without waiting for a whole training run.”"
+        },
+        {
+          "type": "table",
+          "head": [
+            "Stage",
+            "Show / ask",
+            "Expected understanding"
+          ],
+          "rows": [
+            [
+              "1 Story",
+              "Show the complete first story and initially empty example file.",
+              "Input text and a model file are different things."
+            ],
+            [
+              "2 Pieces",
+              "Show a split word, IDs and training stretches.",
+              "Pieces are reusable; IDs are name tags. Stretches contain next-piece training tasks."
+            ],
+            [
+              "3 Numbers",
+              "Compare starting and trained token patterns.",
+              "128 is the number of adjustable slots per piece, a design choice."
+            ],
+            [
+              "4 Practice",
+              "Show the next-piece prediction and recorded answer.",
+              "A guess can be scored against a known training answer."
+            ],
+            [
+              "5 Learning",
+              "Move through saved steps and the error curve.",
+              "Training changes weights; checking data helps select settings/checkpoints."
+            ],
+            [
+              "6 Saved model",
+              "Show model components and pattern graph.",
+              "Shared numerical arrays are stored; the graph is a simplified view."
+            ],
+            [
+              "7 New text",
+              "Generate one piece, then several pieces; inspect flow.",
+              "Layers and heads run again, using fixed saved weights."
+            ]
+          ],
+          "widths": [
+            0.16,
+            0.44,
+            0.4
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Training adjusts saved numbers. Validation checks candidate versions to help select settings or a checkpoint. Testing evaluates the chosen version on separate text. Validation and testing do not directly update weights; ordinary generation also leaves them fixed."
+        },
+        {
+          "type": "h",
+          "text": "A 60-second generation demonstration"
+        },
+        {
+          "type": "p",
+          "text": "Use tools/sampling-lab.html for explicit temperature and seed control. Reset to the same input before each comparison. At temperature 0, repeat highest-score selection. At temperature 0.8, keep the seed to show repeatability, then change it to compare sampled choices; two seeds can still pick the same token. Sampling changes selection, not model weights."
+        },
+        {
+          "type": "qa",
+          "question": "If an answer repeats, has it been independently checked?",
+          "answer": "No. Repetition can result from a deterministic selection rule, a fixed seed or a strongly preferred continuation. It provides no independent factual corroboration."
+        },
+        {
+          "type": "p",
+          "text": "Fallback: project one complete example rather than having each participant explore every control. Transition: “Next we deliberately change saved weights by fine-tuning.”"
+        }
+      ]
+    },
+    {
+      "id": "finetune",
+      "title": "Fine-tuning Lab: compare a changed model",
+      "kicker": "DELIVER | 60-70 MINUTES",
+      "summary": "Fine-tuning continues training from an existing model; it changes saved numbers rather than merely lengthening the input.",
+      "blocks": [
+        {
+          "type": "h",
+          "text": "Prepare"
+        },
+        {
+          "type": "p",
+          "text": "Choose a short permitted teaching passage and a saved tiny-model fine-tuned version. Keep the original model available. Use an already completed example by default; run a live tiny fine-tune only if your rehearsal showed it finishes comfortably. The larger uveitis-adapted model is a prepared comparison, not a workshop-time training requirement."
+        },
+        {
+          "type": "box",
+          "title": "Say",
+          "text": "“Fine-tuning means continuing training from existing weights using additional examples. A pass means going through the selected training text once. It may make specialist wording more likely, but does not certify facts.”",
+          "kind": "note"
+        },
+        {
+          "type": "h",
+          "text": "Show and participants do"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Identify the original model and the saved fine-tuned copy. Show the source text separately.",
+            "Use the same sentence beginning and selection settings on both sides. Generate one piece, then a short continuation. Ask participants to describe a visible difference before offering an interpretation.",
+            "Point to training status, a saved model and the comparison output. A lower practice error means the text became less surprising to the model on that measured material; it is not a factual-accuracy score.",
+            "Ask what would change if you pasted the passage into an ordinary input instead: the current input and temporary calculations would change; saved model weights would stay fixed."
+          ]
+        },
+        {
+          "type": "qa",
+          "question": "Why might fine-tuning still produce awkward text?",
+          "answer": "A very small model has limited language capacity. A short specialist corpus, token splitting and training settings can limit what changes. Do not promise improvement for every prompt."
+        },
+        {
+          "type": "h",
+          "text": "Misconception, fallback and transition"
+        },
+        {
+          "type": "p",
+          "text": "If participants call the new model a database of the uploaded paper, return to the saved-weight boxes. Training adjusts numerical patterns; generation can reproduce some passages but is not automatically a quotation or source lookup."
+        },
+        {
+          "type": "p",
+          "text": "Fallback: compare saved results and show the explicit training boundary. Avoid making everyone wait for a run. Transition: “We now compare a model with substantially broader prior language training.”"
+        }
+      ]
+    },
+    {
+      "id": "larger",
+      "title": "Larger Model Lab: capability without a guarantee",
+      "kicker": "DELIVER | 70-80 MINUTES",
+      "summary": "Hold the input and decoding settings equal when comparing the base model with its uveitis-adapted version.",
+      "blocks": [
+        {
+          "type": "h",
+          "text": "Prepare"
+        },
+        {
+          "type": "p",
+          "text": "Load the SmolLM2-360M base and uveitis-adapted versions before the session. Choose a prepared completion from the app's uveitis dropdown, then retain a short general-language sentence beginning. Confirm which specific saved adapted version your installation supplies. Use only de-identified, permitted teaching text."
+        },
+        {
+          "type": "box",
+          "title": "Say",
+          "text": "“The larger model starts with much more language training. The uveitis adaptation continues training using the supplied publication text. Fluent terminology can improve while factual errors remain possible.”",
+          "kind": "note"
+        },
+        {
+          "type": "h",
+          "text": "Show and invite observations"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Compare base versus adapted continuations for exactly the same starting text. Point to next-piece probabilities and one selected piece.",
+            "Keep temperature and seed settings equal where controls are available. Separate the effect of changing the model from changing the input or selection rule.",
+            "Use the recorded continuation in the Scientific checks handout: “Immune privilege in the eye is a critical component of ocular homeostasis.” The complete sentence has no exact match in the searched source text. Explain that this illustrates non-quotation wording; it does not prove an original idea, rule out partial copying or establish scientific accuracy.",
+            "If using Data Detective, state exactly which text collection is being searched. A match can identify reused wording; a lack of match is a search result, not proof of scientific accuracy."
+          ]
+        },
+        {
+          "type": "qa",
+          "question": "Is an 85% next-piece probability an 85% chance that the scientific statement is true?",
+          "answer": "No. It describes the model's distribution over possible next pieces under that input and selection setup. It is not a factual-confidence estimate."
+        },
+        {
+          "type": "h",
+          "text": "Do not oversell the comparison"
+        },
+        {
+          "type": "p",
+          "text": "A fluent specialist completion is one observation, not a controlled measure of general expertise. Use the example to ask what evidence would be needed: checking claims against sources, relevant tests and qualified review."
+        },
+        {
+          "type": "p",
+          "text": "Fallback: show clearly labelled saved comparison records. Do not imply that a prepared result was generated live. Transition: “How would you use these tools while checking the parts that matter?”"
+        }
+      ]
+    },
+    {
+      "id": "closing",
+      "title": "Close with a useful task and a checking plan",
+      "kicker": "DELIVER | 80-90 MINUTES",
+      "summary": "Turn the calculations into a practical habit: decide what can go wrong and how to check it.",
+      "blocks": [
+        {
+          "type": "h",
+          "text": "Prepare and say"
+        },
+        {
+          "type": "p",
+          "text": "Distribute the scientific-checks and take-home handouts. Say: “The useful question is not simply whether AI is good or bad. It is what this task requires, how errors could arise and how we can check the result.”"
+        },
+        {
+          "type": "table",
+          "head": [
+            "Example task",
+            "Possible failure",
+            "Concrete check"
+          ],
+          "rows": [
+            [
+              "Draft a routine email",
+              "Invented commitments, dates or recipients.",
+              "Read the whole draft and compare details before sending."
+            ],
+            [
+              "Summarize a mouse study",
+              "Omit a qualification or imply human benefit.",
+              "Map each important claim and caveat back to the source."
+            ],
+            [
+              "Convert plotting code",
+              "Change grouping, units or missing-value handling.",
+              "Run small known examples and compare outputs."
+            ],
+            [
+              "Find a scientific citation",
+              "Produce a plausible but nonexistent or irrelevant source.",
+              "Open the source and check the record and relevant claim."
+            ]
+          ],
+          "widths": [
+            0.28,
+            0.34,
+            0.38
+          ]
+        },
+        {
+          "type": "h",
+          "text": "Invite a short discussion"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Invite one research use and one everyday use. Ask: “What would make you reject the output?”",
+            "Use the short mouse-study example: the entire passage fits in the reading window, yet the prepared faulty summary drops a qualification. Having all source text available is not a fidelity guarantee.",
+            "Ask participants to point to a saved-weight box and a temporary-result box on their cards. Revisit Card 5 if needed.",
+            "Share the portable calculator and handout links. Explain whether the full app link will remain available and whether it needs a passcode."
+          ]
+        },
+        {
+          "type": "qa",
+          "question": "What is the main distinction to remember?",
+          "answer": "Using the model calculates temporary working numbers. Training changes saved model numbers. Neither fluent wording nor a repeated answer alone verifies a claim."
+        },
+        {
+          "type": "p",
+          "text": "Close on time. After participants leave, use a short facilitator note for practical improvements: actual timings, confusing terms, technical interruptions and local adaptations."
+        }
+      ]
+    },
+    {
+      "id": "contingencies",
+      "title": "Keep the workshop moving and accessible",
+      "kicker": "FACILITATE | FALLBACKS AND INCLUSION",
+      "summary": "Protect the explanation; shorten the waiting and arithmetic before cutting essential distinctions.",
+      "blocks": [
+        {
+          "type": "table",
+          "head": [
+            "If...",
+            "Do this now",
+            "Preserve this point"
+          ],
+          "rows": [
+            [
+              "The calculator gives a slightly different decimal",
+              "Use the prepared paper rounding track; show exact values later if requested.",
+              "The same inputs, rounding and saved weights must be used within a comparison."
+            ],
+            [
+              "Participants are uncomfortable with arithmetic",
+              "One participant calculates; others check the operations or follow the worked key.",
+              "Which numbers are saved versus calculated matters more than speed."
+            ],
+            [
+              "The app is slow or unavailable",
+              "Project prepared bridge/outputs and use the browser companions.",
+              "Clearly identify prepared outputs and keep the training update visible."
+            ],
+            [
+              "Only one device works",
+              "Use instructor projection; invite a volunteer to choose inputs.",
+              "Device ownership is not a prerequisite for participation."
+            ],
+            [
+              "Time is running short",
+              "Omit live training and long generation; use saved comparisons.",
+              "Complete Card 5 and the paper-to-model bridge."
+            ],
+            [
+              "Language, vision or motor access needs differ",
+              "Offer zoomable HTML, verbal descriptions, extra time and a partner/scribe by choice.",
+              "Participants can point, explain or check without cutting/writing every item."
+            ]
+          ],
+          "widths": [
+            0.27,
+            0.4,
+            0.33
+          ]
+        },
+        {
+          "type": "h",
+          "text": "Language that helps"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Use “saved multiplier” before “parameter,” “working result” before “activation,” and “mixing share” for attention percentages. Keep the standard term nearby for later recognition.",
+            "Say “calculate a continuation” when clarifying the mechanism; everyday words such as “learn” can be explained as repeated numerical adjustment.",
+            "Avoid assigning fixed human roles to heads or treating a head as a person. Heads are parallel numerical calculations; layers are successive processing stages."
+          ]
+        },
+        {
+          "type": "box",
+          "title": "Boundary of the paper activity",
+          "text": "The paper example is deliberately narrow. It does not store one row per stretch, capture full word order or demonstrate the whole real training calculation. Use the bridge before participants infer those properties.",
+          "kind": "note"
+        }
+      ]
+    },
+    {
+      "id": "adapt",
+      "title": "Adapt the length and hand over confidently",
+      "kicker": "FACILITATE | REUSE AND LOCAL ADAPTATION",
+      "summary": "Keep the first weight update, the fixed-weight inference distinction and a concrete checking example in every version.",
+      "blocks": [
+        {
+          "type": "table",
+          "head": [
+            "Segment",
+            "60-minute route",
+            "90-minute route",
+            "120-minute route"
+          ],
+          "rows": [
+            [
+              "Welcome + story",
+              "5",
+              "10",
+              "10"
+            ],
+            [
+              "Cards 1-5",
+              "20",
+              "25",
+              "35"
+            ],
+            [
+              "Second example + bridge",
+              "8",
+              "10",
+              "15"
+            ],
+            [
+              "Learning Lab + generation",
+              "10",
+              "15",
+              "20"
+            ],
+            [
+              "Fine-tuning",
+              "5",
+              "10",
+              "15"
+            ],
+            [
+              "Larger-model comparison",
+              "5",
+              "10",
+              "10"
+            ],
+            [
+              "Practical checking + close",
+              "7",
+              "10",
+              "15"
+            ],
+            [
+              "Total minutes",
+              "60",
+              "90",
+              "120"
+            ]
+          ],
+          "widths": [
+            0.43,
+            0.19,
+            0.19,
+            0.19
+          ]
+        },
+        {
+          "type": "h",
+          "text": "What can change locally?"
+        },
+        {
+          "type": "p",
+          "text": "You may adjust examples, pairing, reading level, pace and mode of app access. Keep numerical examples internally consistent, separate participant blanks from answer keys and label prepared outputs. Keep a short note of your adaptations to help the next instructor."
+        },
+        {
+          "type": "h",
+          "text": "Before you begin, confirm these five things"
+        },
+        {
+          "type": "list",
+          "items": [
+            "I can explain the difference between a saved weight and a temporary result using our “Once upon a” example.",
+            "I can complete Card 5 and explain why it is training, not ordinary generation.",
+            "I can open the needed files and demonstrate the app or its fallback.",
+            "I know which source text and saved models are shown; I will not promise factual correctness from fluency.",
+            "I have participant packs, separate keys, a visible agenda and a route that fits the available time."
+          ]
+        },
+        {
+          "type": "box",
+          "title": "Where to go next",
+          "text": "Interactive portal: index.html. Guided teaching view: guide.html. Short planning sheets: planning/. Participant materials: participant/ and handouts/. Worked answers: instructor-keys/. Offline companions: tools/. Exact file descriptions and page counts: the portal catalogue.",
+          "kind": "note"
+        },
+        {
+          "type": "p",
+          "text": "Arrange a working app host before the workshop. Use the App access and fallback page to plan projector or participant access; keep the offline calculators and recorded bridge ready."
+        }
+      ]
+    }
+  ],
+  "planning": {
+    "90-minute-agenda": [
+      {
+        "id": "agenda",
+        "title": "90-minute instructor agenda",
+        "kicker": "TEACHING ROUTE | 90 MINUTES",
+        "summary": "A complete workshop for adults new to the technology. Default to projection with paper participation.",
+        "blocks": [
+          {
+            "type": "table",
+            "head": [
+              "Elapsed",
+              "Min",
+              "Activity",
+              "Instructor focus"
+            ],
+            "rows": [
+              [
+                "00-05",
+                "5",
+                "Welcome",
+                "Practical purpose; no coding required; choose calculate/check/follow."
+              ],
+              [
+                "05-10",
+                "5",
+                "Story + setup",
+                "Read the story; identify saved numbers and temporary calculations."
+              ],
+              [
+                "10-35",
+                "25",
+                "Cards 1-5",
+                "Work the first stretch; stop before Card 5; explicitly adjust and save output weights."
+              ],
+              [
+                "35-45",
+                "10",
+                "Second example + bridge",
+                "Reuse the latest weights; explain the paper model's limits."
+              ],
+              [
+                "45-60",
+                "15",
+                "Learning Lab",
+                "Follow seven stages; use the sampling companion for temperature/seed choices."
+              ],
+              [
+                "60-70",
+                "10",
+                "Fine-tuning Lab",
+                "Compare original and adapted tiny model; prefer a prepared saved result."
+              ],
+              [
+                "70-80",
+                "10",
+                "Larger Model Lab",
+                "Compare base and uveitis-adapted output with equal input/settings."
+              ],
+              [
+                "80-90",
+                "10",
+                "Scientific use + close",
+                "What could fail? How would you check it? Share take-home resources."
+              ]
+            ],
+            "widths": [
+              0.13,
+              0.08,
+              0.25,
+              0.54
+            ]
+          },
+          {
+            "type": "box",
+            "title": "If time is short",
+            "text": "Protect Card 5, the bridge and the final checking discussion. If late, shorten arithmetic, live training and long generation; use the instructor key and saved outputs.",
+            "kind": "note"
+          },
+          {
+            "type": "p",
+            "text": "Before arrival: test projection, calculator, app checkpoint and larger-model output; open offline alternatives. A helper is useful above about 12 participants. Keep completed keys separate until answers are discussed."
+          },
+          {
+            "type": "p",
+            "text": "60 minutes: 5 welcome/story + 20 cards + 8 bridge + 10 Learning Lab + 5 fine-tune + 5 larger model + 7 close. 120 minutes: 10 + 35 + 15 + 20 + 15 + 10 + 15."
+          }
+        ]
+      }
+    ],
+    "preparation-checklist": [
+      {
+        "id": "check1",
+        "title": "Preparation checklist",
+        "kicker": "BEFORE THE DAY | TICK AS YOU GO",
+        "summary": "Decide the delivery route first; hardware and printing follow from that choice.",
+        "blocks": [
+          {
+            "type": "h",
+            "text": "Two weeks / one week before"
+          },
+          {
+            "type": "list",
+            "items": [
+              "[ ] Set date, length (60/90/120 minutes), group size and room.",
+              "[ ] Select projection-only, paired calculators or participant app access.",
+              "[ ] Assign instructor and, if useful, helper; check display, power and accessibility needs.",
+              "[ ] Complete all five cards using the separate instructor key.",
+              "[ ] Read the teaching boundaries: temporary attention calculations do not update weights; Card 5 explicitly does.",
+              "[ ] Open the bridge, calculators and sampling companion from the downloaded folder.",
+              "[ ] Select a saved tiny-model fine-tune comparison and a prepared larger-model example.",
+              "[ ] Decide whether a live tiny fine-tune is feasible; saved results are the default."
+            ]
+          },
+          {
+            "type": "h",
+            "text": "One day before"
+          },
+          {
+            "type": "list",
+            "items": [
+              "[ ] Test the actual teaching computer and projector.",
+              "[ ] Confirm all local links work without relying on the development project's folders.",
+              "[ ] If using the full app, warm both larger-model versions and confirm generation.",
+              "[ ] If participant devices need app access, test the shared URL and passcode from another device.",
+              "[ ] Print one participant pack per person/pair, two spares and separate keys.",
+              "[ ] Check a test print for legibility and page order.",
+              "[ ] Save an offline route and clearly labelled prepared outputs.",
+              "[ ] Open the agenda and guide; keep completed instructor keys separate from participant cards."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "check2",
+        "title": "Arrival and closing checklist",
+        "kicker": "ON THE DAY | USE WITH THE AGENDA",
+        "summary": "A short readiness check prevents technical details from taking over the session.",
+        "blocks": [
+          {
+            "type": "h",
+            "text": "Thirty minutes before participants arrive"
+          },
+          {
+            "type": "list",
+            "items": [
+              "[ ] Open guide.html, calculators.html, sampling-lab.html and the app in separate tabs.",
+              "[ ] Enlarge the view and verify readability from the back of the room.",
+              "[ ] Place story and Cards 1-5 first; keep the second example and worked answers separate.",
+              "[ ] Explain how participants obtain digital resources and whether a shared app URL is available.",
+              "[ ] Check power, Wi-Fi only if needed, spare pencils and a visible clock.",
+              "[ ] Agree the fallback with the helper; do not troubleshoot a stalled run for several minutes in front of the room."
+            ]
+          },
+          {
+            "type": "h",
+            "text": "During delivery"
+          },
+          {
+            "type": "list",
+            "items": [
+              "[ ] Name saved weights and temporary working results at each card.",
+              "[ ] Pause at “prediction complete”; checking error also leaves weights fixed.",
+              "[ ] Mark Card 5 as a training extension and save the three updated weights.",
+              "[ ] Use the same input/settings for comparisons; reset input for repeatability examples.",
+              "[ ] Label any prepared output; clarify that next-piece probabilities are not truth scores.",
+              "[ ] Offer participants the option to calculate, check or follow."
+            ]
+          },
+          {
+            "type": "h",
+            "text": "After the workshop"
+          },
+          {
+            "type": "list",
+            "items": [
+              "[ ] Share take-home and calculator links; say how long app access remains available.",
+              "[ ] Note actual duration, confusing terms, technical interruptions and useful examples.",
+              "[ ] Note practical local adaptations that helped and what to adjust next time.",
+              "[ ] Replenish print supplies; close any shared access according to local arrangements."
+            ]
+          }
+        ]
+      }
+    ],
+    "printing-and-packing": [
+      {
+        "id": "print",
+        "title": "Printing and packing sheet",
+        "kicker": "ONE-PAGE LOGISTICS | A4 PORTRAIT",
+        "summary": "Print one core participant pack per person, or per pair if both people can view and write comfortably.",
+        "blocks": [
+          {
+            "type": "table",
+            "head": [
+              "File",
+              "Who / copies",
+              "When to use"
+            ],
+            "rows": [
+              [
+                "participant/participant-pack.pdf (13 pages)",
+                "N learners = N copies; or ceil(N/2) paired copies. Add 2 spares.",
+                "Distribute story + Cards 1-5 first. Keep later pages face down if desired."
+              ],
+              [
+                "instructor-keys/completed-cards.pdf",
+                "1 per instructor/helper.",
+                "Reference answers; keep separate until discussion."
+              ],
+              [
+                "instructor-keys/second-example.pdf",
+                "Project, or N copies.",
+                "Reveal after the first stretch's Card 5."
+              ],
+              [
+                "planning/90-minute-agenda.pdf",
+                "1 per instructor/helper.",
+                "Place beside teaching computer."
+              ],
+              [
+                "handouts/glossary.pdf",
+                "Optional digital link or copies.",
+                "Reference if participants want terminology."
+              ],
+              [
+                "tools/calculators.html + sampling-lab.html",
+                "Open locally or share portable kit.",
+                "No printing required. Browser calculations."
+              ]
+            ],
+            "widths": [
+              0.47,
+              0.27,
+              0.26
+            ]
+          },
+          {
+            "type": "h",
+            "text": "Pack in this order"
+          },
+          {
+            "type": "p",
+            "text": "Starting story → Cards 1-5 → numbers-and-bridge → generation-and-seeds → scientific-checks → take-home. The glossary is optional. The portal catalogue lists exact page counts for every PDF."
+          },
+          {
+            "type": "h",
+            "text": "Print and room checklist"
+          },
+          {
+            "type": "list",
+            "items": [
+              "[ ] A4 portrait; actual size or fit to printable area; inspect one test copy.",
+              "[ ] Prefer single-sided sheets so participants can handle each card. Black-and-white works.",
+              "[ ] Keep completed cards, second example and agenda in a separate instructor folder.",
+              "[ ] Bring pencils, spare paper, two spare packs, projector adapter and power leads.",
+              "[ ] Provide zoomable HTML or large-print copies if needed; cutting is optional."
+            ]
+          },
+          {
+            "type": "box",
+            "title": "Quick quantity rule",
+            "text": "For N core packs, print N x 13 single-sided sheets. Add instructor/reference sheets and two spare packs separately. For 12 participants: 14 packs x 13 = 182 sheets, plus instructor copies. Use the portal file list to check current page counts.",
+            "kind": "note"
+          }
+        ]
+      }
+    ],
+    "troubleshooting": [
+      {
+        "id": "trouble1",
+        "title": "Troubleshooting: numbers and explanations",
+        "kicker": "KEEP THE PROCESS CLEAR | PAGE 1",
+        "summary": "Distinguish a calculation mismatch from a misconception; not every decimal difference needs fixing.",
+        "blocks": [
+          {
+            "type": "table",
+            "head": [
+              "Problem",
+              "What to say / do"
+            ],
+            "rows": [
+              [
+                "Calculator shares differ from the card",
+                "Exact softmax gives slightly different decimals. For paper calculations use 4%, 18%, 78% and h = 2.74 throughout. Do not mix exact and rounded tracks."
+              ],
+              [
+                "A learner calls K a key weight",
+                "Point to wK = 0.5, the saved multiplier. Calculated K values are the temporary results after multiplying each token number."
+              ],
+              [
+                "“78% means a is likely to come next”",
+                "Those are attention mixing shares for visible tokens. Next-piece probabilities are calculated separately across candidate next pieces on Card 4."
+              ],
+              [
+                "“2.74 is the new saved value for a”",
+                "2.74 is our temporary summary of this stretch. The paper update saves three output weights, not this summary."
+              ],
+              [
+                "“Using the app changes weights”",
+                "Ordinary generation uses fixed saved weights. Explicit training or fine-tuning performs an update. Pause at the Card 5 boundary."
+              ],
+              [
+                "“There must be a row for every stretch”",
+                "The same shared multipliers are reused for different inputs; each input generates fresh working results."
+              ],
+              [
+                "Participants want to choose their own numbers",
+                "For this short route use the agreed numbers so keys match. Exploration with different numbers can follow, with a separate consistent worked track."
+              ]
+            ],
+            "widths": [
+              0.36,
+              0.64
+            ]
+          },
+          {
+            "type": "box",
+            "title": "Reset the pace",
+            "text": "If arithmetic is blocking understanding, work one row together, reveal the completed key and ask participants to identify saved versus temporary numbers. Their arithmetic speed is not the objective.",
+            "kind": "note"
+          }
+        ]
+      },
+      {
+        "id": "trouble2",
+        "title": "Troubleshooting: app, access and pace",
+        "kicker": "KEEP THE WORKSHOP MOVING | PAGE 2",
+        "summary": "Use the route selected during preparation and switch early to the fallback when a service is unavailable.",
+        "blocks": [
+          {
+            "type": "table",
+            "head": [
+              "Problem",
+              "Action"
+            ],
+            "rows": [
+              [
+                "Participant localhost link fails",
+                "localhost refers to their own computer. Use projection or a tested shared host URL; do not ask them to install the app during the session."
+              ],
+              [
+                "Full app will not open",
+                "Use tools/calculators.html, the printed bridge and prepared records. State that these outputs were generated earlier."
+              ],
+              [
+                "Larger-model generation is slow",
+                "Generate one piece or use saved output. Let queued work finish; do not repeatedly click. A prepared comparison is sufficient."
+              ],
+              [
+                "Fine-tuning takes too long",
+                "Switch to an existing saved adapted version. Explain the changed weights and source text without waiting for a live run."
+              ],
+              [
+                "Same text repeats at temperature 0.8",
+                "A fixed seed can repeat sampled choices; reset input and change the seed in the sampling companion. Different seeds may still give the same piece."
+              ],
+              [
+                "Output is awkward or scientifically wrong",
+                "Use it to discuss capacity and checking; do not hide the failure or present fluent text as proof."
+              ],
+              [
+                "People are lost in app controls",
+                "Return to the projected view and one shared input. Follow the seven stages without independent exploration."
+              ],
+              [
+                "Running out of time",
+                "Use worked numbers; skip live training and long continuations. Protect Card 5, the bridge and one scientific checking discussion."
+              ]
+            ],
+            "widths": [
+              0.36,
+              0.64
+            ]
+          },
+          {
+            "type": "h",
+            "text": "An accessible fallback"
+          },
+          {
+            "type": "p",
+            "text": "Invite participants to calculate, explain, check or observe. Provide verbal descriptions of diagrams, zoomable HTML, high contrast and a partner/scribe by choice. No one needs to cut cards, type code or complete every multiplication to follow the central logic."
+          },
+          {
+            "type": "box",
+            "title": "Decision rule",
+            "text": "1. Can everyone see the saved and temporary numbers? 2. Can you finish one explicit training update? 3. Can you bridge to the real model? If yes, the essential workshop can continue offline.",
+            "kind": "note"
+          }
+        ]
+      }
+    ]
+  }
+}

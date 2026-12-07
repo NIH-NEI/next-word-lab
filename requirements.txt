@@ -1,0 +1,8 @@
+# Original working AWS workshop versions. CPU Torch is installed in Dockerfile.
+numpy==2.5.4
+tokenizers==0.23.3
+transformers==5.22.1
+peft==0.21.0
+safetensors>=0.6,<1
+# Retained for the original optional Cloud Storage persistence helper.
+google-cloud-storage>=3,<4

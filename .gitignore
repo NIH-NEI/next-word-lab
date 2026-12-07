@@ -1,0 +1,38 @@
+# Local/runtime artifacts are restored from the pinned Docker image, never committed.
+/runtime/tiny/
+/runtime/uveitis-adapter/
+/reports/
+/build/
+/dist/
+.venv*/
+venv/
+__pycache__/
+*.py[cod]
+.DS_Store
+*.log
+*.pem
+*.key
+.env
+.env.*
+# Manuscript/participant data and working study inputs are private local inputs.
+/evaluation/outputs/
+/evaluation/private-data/
+/reproducibility/**/outputs/
+/reproducibility/**/runs/
+/reproducibility/**/private-inputs/
+/reproducibility/**/.cache/
+/reproducibility/**/data/raw/
+/reproducibility/**/data/organized/
+/reproducibility/**/sources/
+/workshop/build/outputs/
+/workshop/build/qa/
+/workshop/original-materials/**/__pycache__/
+*.pt
+*.safetensors
+# Distribution ZIPs belong in versioned release assets.
+*.zip
+
+# Omitted optional raster previews/reference screenshot; PDFs and HTML are retained.
+/workshop/original-materials/**/*preview*.png
+/workshop/build/inputs/references/model-flow.png
+/workshop/instructor-guide/references/model-flow.png

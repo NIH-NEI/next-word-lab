@@ -1,0 +1,30 @@
+{
+  "status": "PASS",
+  "checks": {
+    "all_utf8_bytes_scored": true,
+    "uniform_bytes_exact_8_bpb": true,
+    "padding_not_a_target": true,
+    "initial_adapter_identity": true,
+    "only_adapter_gradients": true,
+    "adaptation_changes_logits": true,
+    "frozen_parameters_unchanged": true,
+    "adapter_reload_equivalent": true,
+    "adapter_merge_equivalent": true,
+    "weighted_microbatch_gradient_equivalent": true,
+    "adapter_optimizer_resume_exact": true,
+    "batched_reference_loss_matches_serial": true,
+    "left_padded_greedy_generation_matches_serial": true,
+    "batched_chances_match_serial": true
+  },
+  "uniform_fixture": {
+    "sum_nll_nats": 16.63553237915039,
+    "tokens": 3,
+    "utf8_bytes": 3,
+    "cross_entropy_nats": 5.545177459716797,
+    "bits_per_byte": 8.000000021982682,
+    "top1_accuracy": 0.0,
+    "records": 1,
+    "execution_batch_size": 8
+  },
+  "scope": "Portability fixture validation on a tiny randomly initialized model; no full training or participant evaluation."
+}

@@ -1,0 +1,95 @@
+{
+  "guide.html": {
+    "title": "Run Your Own Transformer-in-Paper Workshop: An Instructor's Guide",
+    "description": "Interactive instructor walkthrough with fifteen teaching sections, collapsible worked answers, section timer, print estimator and practical facilitation prompts.",
+    "audience": "Instructor",
+    "used_for": "Read before teaching, then follow the guided delivery route.",
+    "generated_by": "scripts/01_build_guide.py"
+  },
+  "instructor-guide.pdf": {
+    "title": "Complete instructor manual",
+    "description": "Fifteen-page printable guide covering setup, logistics, every activity, worked explanations, fallbacks and 60/90/120-minute routes.",
+    "audience": "Instructor",
+    "used_for": "Preparation and facilitator reference.",
+    "generated_by": "scripts/01_build_guide.py",
+    "pages": 15
+  },
+  "content/instructor-content.json": {
+    "title": "Instructor guide source content",
+    "description": "Single source of truth for manual and planning-sheet prose, tables, prompts and answers.",
+    "audience": "Maintainer",
+    "used_for": "Edit this source and rebuild the matching HTML/PDF documents.",
+    "generated_by": "Editorial source"
+  },
+  "scripts/01_build_guide.py": {
+    "title": "Build instructor manual and planning documents",
+    "description": "Documented Python generator using ReportLab for printable PDFs and standalone HTML for interactive teaching resources.",
+    "audience": "Maintainer",
+    "used_for": "Rebuild five PDFs and five HTML files consistently.",
+    "generated_by": "Source script"
+  },
+  "planning/90-minute-agenda.html": {
+    "title": "90-minute instructor agenda",
+    "description": "One-page 90-minute workshop agenda, with 60/120-minute alternatives and time-saving priorities.",
+    "audience": "Instructor",
+    "used_for": "Keep beside the teaching computer.",
+    "generated_by": "scripts/01_build_guide.py",
+    "pages": null
+  },
+  "planning/90-minute-agenda.pdf": {
+    "title": "90-minute instructor agenda",
+    "description": "One-page 90-minute workshop agenda, with 60/120-minute alternatives and time-saving priorities.",
+    "audience": "Instructor",
+    "used_for": "Keep beside the teaching computer.",
+    "generated_by": "scripts/01_build_guide.py",
+    "pages": 1
+  },
+  "planning/preparation-checklist.html": {
+    "title": "Preparation checklist",
+    "description": "Two-page staged preparation and on-the-day checklist; HTML checkboxes are saved in this browser.",
+    "audience": "Instructor",
+    "used_for": "Use before and on the day.",
+    "generated_by": "scripts/01_build_guide.py",
+    "pages": null
+  },
+  "planning/preparation-checklist.pdf": {
+    "title": "Preparation checklist",
+    "description": "Two-page staged preparation and on-the-day checklist; HTML checkboxes are saved in this browser.",
+    "audience": "Instructor",
+    "used_for": "Use before and on the day.",
+    "generated_by": "scripts/01_build_guide.py",
+    "pages": 2
+  },
+  "planning/printing-and-packing.html": {
+    "title": "Printing and packing sheet",
+    "description": "One-page printing quantities, pack order, access resources and supplies checklist.",
+    "audience": "Instructor",
+    "used_for": "Print and assemble materials.",
+    "generated_by": "scripts/01_build_guide.py",
+    "pages": null
+  },
+  "planning/printing-and-packing.pdf": {
+    "title": "Printing and packing sheet",
+    "description": "One-page printing quantities, pack order, access resources and supplies checklist.",
+    "audience": "Instructor",
+    "used_for": "Print and assemble materials.",
+    "generated_by": "scripts/01_build_guide.py",
+    "pages": 1
+  },
+  "planning/troubleshooting.html": {
+    "title": "Troubleshooting: numbers and explanations",
+    "description": "Two-page practical response guide for numerical confusion, app access, slow generation, accessibility and limited time.",
+    "audience": "Instructor",
+    "used_for": "Resolve confusion or switch to the offline route.",
+    "generated_by": "scripts/01_build_guide.py",
+    "pages": null
+  },
+  "planning/troubleshooting.pdf": {
+    "title": "Troubleshooting: numbers and explanations",
+    "description": "Two-page practical response guide for numerical confusion, app access, slow generation, accessibility and limited time.",
+    "audience": "Instructor",
+    "used_for": "Resolve confusion or switch to the offline route.",
+    "generated_by": "scripts/01_build_guide.py",
+    "pages": 2
+  }
+}
